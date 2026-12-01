@@ -32,11 +32,11 @@ export const dailyEditions: DailyEdition[] = signalsJson as DailyEdition[];
 export const dailyState: DailyState = stateJson as DailyState;
 
 export function formatDailyDate(date: string): { label: string; weekday: string } {
-  const d = new Date(date + 'T00:00:00+08:00');
+  // 直接用字符串解析，避免浏览器本地时区把 +08:00 的零点回退成前一天
+  const [year, month, day] = date.split('-').map(Number);
   const weekdays = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
-  const m = d.getMonth() + 1;
-  const day = d.getDate();
-  return { label: `${d.getFullYear()} 年 ${m} 月 ${day} 日`, weekday: weekdays[d.getDay()] };
+  const weekday = weekdays[new Date(Date.UTC(year, month - 1, day)).getUTCDay()];
+  return { label: `${year} 年 ${month} 月 ${day} 日`, weekday };
 }
 
 export function formatSignalTime(iso: string): string {
