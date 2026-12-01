@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  @apply bg-white text-ink-900 antialiased;
+  font-feature-settings: 'cv11', 'ss01';
+}
+
+::selection {
+  @apply bg-brand-200 text-brand-900;
+}
+
+/* 细滚动条 */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d7dbe6 transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: #d7dbe6; border-radius: 999px; }
+*::-webkit-scrollbar-track { background: transparent; }
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8;
+  }
+  .card {
+    @apply rounded-2xl border border-ink-200/80 bg-white shadow-card;
+  }
+  .tag {
+    @apply inline-flex items-center rounded-md border border-ink-200 bg-ink-50 px-2 py-0.5 text-[11px] font-medium text-ink-600;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors;
+  }
+  .link-arrow {
+    @apply inline-flex items-center gap-1 text-sm font-medium text-brand-600 hover:text-brand-700;
+  }
+  .prose-map h2 {
+    @apply mb-3 mt-10 text-xl font-semibold tracking-tight text-ink-900;
+  }
+  .prose-map h3 {
+    @apply mb-2 mt-6 text-base font-semibold text-ink-900;
+  }
+  .prose-map p {
+    @apply my-3 text-[15px] leading-7 text-ink-600;
+  }
+  .prose-map ul {
+    @apply my-3 list-disc space-y-1.5 pl-5 text-[15px] leading-7 text-ink-600;
+  }
+  .prose-map a {
+    @apply text-brand-600 underline decoration-brand-200 underline-offset-2 hover:decoration-brand-500;
+  }
+}
+
+/* Mermaid 渲染容器 */
+.mermaid-wrap svg { max-width: 100%; height: auto; }
