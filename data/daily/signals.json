@@ -1,0 +1,1221 @@
+[
+  {
+    "date": "2026-12-01",
+    "count": 22,
+    "signals": [
+      {
+        "id": "arthas-arthas-all-4.3.6",
+        "toolId": "arthas",
+        "toolName": "Arthas",
+        "domain": "productivity",
+        "version": "arthas-all-4.3.6",
+        "published": "2026-12-01T03:59:04Z",
+        "url": "https://github.com/alibaba/arthas/releases/tag/arthas-all-4.3.6",
+        "repo": "alibaba/arthas"
+      },
+      {
+        "id": "llama-cpp-b12887",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12887",
+        "published": "2026-12-01T03:30:33Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12887",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12888",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12888",
+        "published": "2026-12-01T03:01:37Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12888",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "tidb-v8.5.4-20261201-76a5ec7",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.4-20261201-76a5ec7",
+        "published": "2026-12-01T02:03:41Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261201-76a5ec7",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "llama-cpp-b12886",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12886",
+        "published": "2026-11-30T23:50:42Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12886",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12885",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12885",
+        "published": "2026-11-30T23:27:09Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12885",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "nodejs-2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
+        "toolId": "nodejs",
+        "toolName": "Node.js",
+        "domain": "compute",
+        "version": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
+        "published": "2026-11-30T23:07:40Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
+        "repo": "nodejs/node"
+      },
+      {
+        "id": "nodejs-2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+        "toolId": "nodejs",
+        "toolName": "Node.js",
+        "domain": "compute",
+        "version": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+        "published": "2026-11-30T23:07:33Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+        "repo": "nodejs/node"
+      },
+      {
+        "id": "llama-cpp-b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387)",
+        "published": "2026-11-30T22:58:38Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12884",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12883: opencl: support scaled mm (#33240)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12883: opencl: support scaled mm (#33240)",
+        "published": "2026-11-30T22:39:33Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12883",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b61",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b61",
+        "published": "2026-11-30T21:31:43Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b61",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "ansible-v2.22.1",
+        "toolId": "ansible",
+        "toolName": "Ansible",
+        "domain": "cloud",
+        "version": "v2.22.1",
+        "published": "2026-11-30T18:59:45Z",
+        "url": "https://github.com/ansible/ansible/releases/tag/v2.22.1",
+        "repo": "ansible/ansible"
+      },
+      {
+        "id": "ansible-v2.21.7",
+        "toolId": "ansible",
+        "toolName": "Ansible",
+        "domain": "cloud",
+        "version": "v2.21.7",
+        "published": "2026-11-30T18:57:38Z",
+        "url": "https://github.com/ansible/ansible/releases/tag/v2.21.7",
+        "repo": "ansible/ansible"
+      },
+      {
+        "id": "ansible-v2.20.12",
+        "toolId": "ansible",
+        "toolName": "Ansible",
+        "domain": "cloud",
+        "version": "v2.20.12",
+        "published": "2026-11-30T18:55:54Z",
+        "url": "https://github.com/ansible/ansible/releases/tag/v2.20.12",
+        "repo": "ansible/ansible"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b60",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b60",
+        "published": "2026-11-30T18:48:53Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b60",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b92",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b92",
+        "published": "2026-11-30T18:48:34Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b92",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1-LATEST-STABLE",
+        "published": "2026-11-30T18:48:34Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "drawio-v32.7.10",
+        "toolId": "drawio",
+        "toolName": "draw.io / diagrams.net",
+        "domain": "productivity",
+        "version": "v32.7.10",
+        "published": "2026-11-30T18:26:19Z",
+        "url": "https://github.com/jgraph/drawio/releases/tag/v32.7.10",
+        "repo": "jgraph/drawio"
+      },
+      {
+        "id": "llama-cpp-b12881: vulkan: add fp8 and scaled matmul support (#29791)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12881: vulkan: add fp8 and scaled matmul support (#29791)",
+        "published": "2026-11-30T18:22:22Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12881",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12880: jinja : use python semantics for the modulo operator (#33336)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12880: jinja : use python semantics for the modulo operator (#33336)",
+        "published": "2026-11-30T18:15:12Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12880",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12879: llama: Fix the Clef-Flash model loading crash on arm cpus (#32962)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12879: llama: Fix the Clef-Flash model loading crash on arm cpus (#32962)",
+        "published": "2026-11-30T18:09:20Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12879",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12878",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12878",
+        "published": "2026-11-30T17:32:15Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12878",
+        "repo": "ggml-org/llama.cpp"
+      }
+    ],
+    "errors": 0
+  },
+  {
+    "date": "2026-11-30",
+    "count": 18,
+    "signals": [
+      {
+        "id": "yugabytedb-2026.2.0.0-b51",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b51",
+        "published": "2026-11-30T15:55:29Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b51",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2-LATEST-STABLE",
+        "published": "2026-11-30T15:55:29Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.3.76.2-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.3.76.2-lts",
+        "published": "2026-11-30T15:01:37Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.76.2-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "grafana-@grafana/plugin-compat@0.13.1",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "@grafana/plugin-compat@0.13.1",
+        "published": "2026-11-30T14:57:32Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.1",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "weaviate-v1.40.8 - RBAC & Module related Fixes",
+        "toolId": "weaviate",
+        "toolName": "Weaviate",
+        "domain": "database",
+        "version": "v1.40.8 - RBAC & Module related Fixes",
+        "published": "2026-11-30T14:53:11Z",
+        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.40.8",
+        "repo": "weaviate/weaviate"
+      },
+      {
+        "id": "clickhouse-Release v26.11.6.4-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.6.4-stable",
+        "published": "2026-11-30T14:09:39Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.6.4-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b59",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b59",
+        "published": "2026-11-30T13:42:01Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b59",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.10.18.3-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.18.3-stable",
+        "published": "2026-11-30T13:03:31Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.18.3-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "grpc-Release v1.86.0",
+        "toolId": "grpc",
+        "toolName": "gRPC",
+        "domain": "compute",
+        "version": "v1.86.0",
+        "published": "2026-11-30T11:45:50Z",
+        "url": "https://github.com/grpc/grpc/releases/tag/v1.86.0",
+        "repo": "grpc/grpc"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b91",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b91",
+        "published": "2026-11-30T11:42:47Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b91",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "tdengine-3.4.4.2",
+        "toolId": "tdengine",
+        "toolName": "TDengine",
+        "domain": "database",
+        "version": "3.4.4.2",
+        "published": "2026-11-30T08:52:25Z",
+        "url": "https://github.com/taosdata/TDengine/releases/tag/ver-3.4.4.2",
+        "repo": "taosdata/tdengine"
+      },
+      {
+        "id": "velero-v1.18.5",
+        "toolId": "velero",
+        "toolName": "Velero",
+        "domain": "storage",
+        "version": "v1.18.5",
+        "published": "2026-11-30T06:26:55Z",
+        "url": "https://github.com/velero-io/velero/releases/tag/v1.18.5",
+        "repo": "vmware-tanzu/velero"
+      },
+      {
+        "id": "flink-release-2.2.2-rc3",
+        "toolId": "flink",
+        "toolName": "Apache Flink",
+        "domain": "stream",
+        "version": "release-2.2.2-rc3",
+        "published": "2026-11-30T05:42:06Z",
+        "url": "https://github.com/apache/flink/releases/tag/release-2.2.2-rc3",
+        "repo": "apache/flink"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b50",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b50",
+        "published": "2026-11-30T05:11:15Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b50",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "milvus-milvus-3.0.7",
+        "toolId": "milvus",
+        "toolName": "Milvus",
+        "domain": "database",
+        "version": "milvus-3.0.7",
+        "published": "2026-11-30T03:56:50Z",
+        "url": "https://github.com/milvus-io/milvus/releases/tag/v3.0.7",
+        "repo": "milvus-io/milvus"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 984519cb4e67041bdf1517bd5183cc063aa203e8",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 984519cb4e67041bdf1517bd5183cc063aa203e8",
+        "published": "2026-11-30T03:17:25Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-984519cb4e67041bdf1517bd5183cc063aa203e8",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b90",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b90",
+        "published": "2026-11-30T03:13:06Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b90",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.9.42.15-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.42.15-stable",
+        "published": "2026-11-29T16:36:18Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.42.15-stable",
+        "repo": "clickhouse/clickhouse"
+      }
+    ],
+    "errors": 0
+  },
+  {
+    "date": "2026-11-29",
+    "count": 9,
+    "signals": [
+      {
+        "id": "clickhouse-Release v26.8.51.4-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.51.4-lts",
+        "published": "2026-11-29T15:19:41Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.51.4-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 777de3a540d48dd2b8747197b6a7f45c6be12fff",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 777de3a540d48dd2b8747197b6a7f45c6be12fff",
+        "published": "2026-11-29T15:00:22Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-777de3a540d48dd2b8747197b6a7f45c6be12fff",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "clickhouse-Release v26.3.75.5-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.3.75.5-lts",
+        "published": "2026-11-29T14:10:10Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.75.5-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.10.17.2-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.17.2-stable",
+        "published": "2026-11-29T13:04:27Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.17.2-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 287ff7a8a8ba603975390e2eb0044bcf1889a0b3",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 287ff7a8a8ba603975390e2eb0044bcf1889a0b3",
+        "published": "2026-11-29T04:01:16Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-287ff7a8a8ba603975390e2eb0044bcf1889a0b3",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "arangodb-v4.0.0-beta.1",
+        "toolId": "arangodb",
+        "toolName": "ArangoDB",
+        "domain": "database",
+        "version": "v4.0.0-beta.1",
+        "published": "2026-11-28T23:32:34Z",
+        "url": "https://github.com/arangodb/arangodb/releases/tag/v4.0.0-beta.1",
+        "repo": "arangodb/arangodb"
+      },
+      {
+        "id": "memcached-1.6.46",
+        "toolId": "memcached",
+        "toolName": "Memcached",
+        "domain": "cache",
+        "version": "1.6.46",
+        "published": "2026-11-28T23:24:00Z",
+        "url": "https://github.com/memcached/memcached/releases/tag/1.6.46",
+        "repo": "memcached/memcached"
+      },
+      {
+        "id": "ollama-v0.40.20",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.20",
+        "published": "2026-11-28T23:06:39Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "clickhouse-Release v26.8.50.9-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.50.9-lts",
+        "published": "2026-11-28T17:20:51Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.50.9-lts",
+        "repo": "clickhouse/clickhouse"
+      }
+    ],
+    "errors": 0
+  },
+  {
+    "date": "2026-11-28",
+    "count": 6,
+    "signals": [
+      {
+        "id": "clickhouse-Release v26.11.5.8-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.5.8-stable",
+        "published": "2026-11-28T13:49:51Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.5.8-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.10.16.15-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.16.15-stable",
+        "published": "2026-11-28T12:56:31Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.16.15-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "ollama-v0.40.19",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.19",
+        "published": "2026-11-27T21:47:32Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "linkerd-edge-26.11.3",
+        "toolId": "linkerd",
+        "toolName": "Linkerd",
+        "domain": "governance",
+        "version": "edge-26.11.3",
+        "published": "2026-11-27T20:07:23Z",
+        "url": "https://github.com/linkerd/linkerd2/releases/tag/edge-26.11.3",
+        "repo": "linkerd/linkerd2"
+      },
+      {
+        "id": "loki-v4.0.0-rc.6",
+        "toolId": "loki",
+        "toolName": "Grafana Loki",
+        "domain": "observability",
+        "version": "v4.0.0-rc.6",
+        "published": "2026-11-27T16:23:17Z",
+        "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6",
+        "repo": "grafana/loki"
+      },
+      {
+        "id": "loki-v4.0.0-rc.5",
+        "toolId": "loki",
+        "toolName": "Grafana Loki",
+        "domain": "observability",
+        "version": "v4.0.0-rc.5",
+        "published": "2026-11-27T16:23:02Z",
+        "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.5",
+        "repo": "grafana/loki"
+      }
+    ],
+    "errors": 0
+  },
+  {
+    "date": "2026-11-27",
+    "count": 17,
+    "signals": [
+      {
+        "id": "nats-Release v2.14.11-RC.1",
+        "toolId": "nats",
+        "toolName": "NATS",
+        "domain": "stream",
+        "version": "v2.14.11-RC.1",
+        "published": "2026-11-27T15:16:52Z",
+        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.14.11-RC.1",
+        "repo": "nats-io/nats-server"
+      },
+      {
+        "id": "loki-v3.7.11",
+        "toolId": "loki",
+        "toolName": "Grafana Loki",
+        "domain": "observability",
+        "version": "v3.7.11",
+        "published": "2026-11-27T15:07:01Z",
+        "url": "https://github.com/grafana/loki/releases/tag/v3.7.11",
+        "repo": "grafana/loki"
+      },
+      {
+        "id": "loki-v3.6.23",
+        "toolId": "loki",
+        "toolName": "Grafana Loki",
+        "domain": "observability",
+        "version": "v3.6.23",
+        "published": "2026-11-27T15:03:53Z",
+        "url": "https://github.com/grafana/loki/releases/tag/v3.6.23",
+        "repo": "grafana/loki"
+      },
+      {
+        "id": "nats-Release v2.15.4-RC.1",
+        "toolId": "nats",
+        "toolName": "NATS",
+        "domain": "stream",
+        "version": "v2.15.4-RC.1",
+        "published": "2026-11-27T14:23:07Z",
+        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.15.4-RC.1",
+        "repo": "nats-io/nats-server"
+      },
+      {
+        "id": "grafana-@grafana/plugin-compat@0.13.0",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "@grafana/plugin-compat@0.13.0",
+        "published": "2026-11-27T14:10:30Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.0",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "mermaid-@mermaid-js/tiny@12.4.0",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/tiny@12.4.0",
+        "published": "2026-11-27T13:50:12Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Ftiny%4012.4.0",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-mermaid@12.4.0",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "mermaid@12.4.0",
+        "published": "2026-11-27T13:50:10Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.0",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "tidb-v8.5.8-20261127-5638a38: planner: push virtual TEXT filters down on common-handle scans (#73887)",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.8-20261127-5638a38: planner: push virtual TEXT filters down on common-handl",
+        "published": "2026-11-27T12:21:41Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261127-5638a38",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "cassandra-6.0-alpha3-tentative",
+        "toolId": "cassandra",
+        "toolName": "Apache Cassandra",
+        "domain": "database",
+        "version": "6.0-alpha3-tentative",
+        "published": "2026-11-27T11:11:16Z",
+        "url": "https://github.com/apache/cassandra/releases/tag/6.0-alpha3-tentative",
+        "repo": "apache/cassandra"
+      },
+      {
+        "id": "cassandra-5.0.10-tentative",
+        "toolId": "cassandra",
+        "toolName": "Apache Cassandra",
+        "domain": "database",
+        "version": "5.0.10-tentative",
+        "published": "2026-11-27T10:57:43Z",
+        "url": "https://github.com/apache/cassandra/releases/tag/5.0.10-tentative",
+        "repo": "apache/cassandra"
+      },
+      {
+        "id": "milvus-pkg/v3.0.7",
+        "toolId": "milvus",
+        "toolName": "Milvus",
+        "domain": "database",
+        "version": "pkg/v3.0.7",
+        "published": "2026-11-27T10:36:13Z",
+        "url": "https://github.com/milvus-io/milvus/releases/tag/pkg%2Fv3.0.7",
+        "repo": "milvus-io/milvus"
+      },
+      {
+        "id": "cassandra-4.1.13-tentative",
+        "toolId": "cassandra",
+        "toolName": "Apache Cassandra",
+        "domain": "database",
+        "version": "4.1.13-tentative",
+        "published": "2026-11-27T09:23:27Z",
+        "url": "https://github.com/apache/cassandra/releases/tag/4.1.13-tentative",
+        "repo": "apache/cassandra"
+      },
+      {
+        "id": "cassandra-4.0.22-tentative",
+        "toolId": "cassandra",
+        "toolName": "Apache Cassandra",
+        "domain": "database",
+        "version": "4.0.22-tentative",
+        "published": "2026-11-27T08:45:55Z",
+        "url": "https://github.com/apache/cassandra/releases/tag/4.0.22-tentative",
+        "repo": "apache/cassandra"
+      },
+      {
+        "id": "nacos-3.3.1(Nov 27th, 2026)",
+        "toolId": "nacos",
+        "toolName": "Nacos",
+        "domain": "governance",
+        "version": "3.3.1(Nov 27th, 2026)",
+        "published": "2026-11-27T08:06:20Z",
+        "url": "https://github.com/alibaba/nacos/releases/tag/3.3.1",
+        "repo": "alibaba/nacos"
+      },
+      {
+        "id": "tidb-v26.3.27",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v26.3.27",
+        "published": "2026-11-27T06:10:06Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v26.3.27",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "tidb-v8.5.4-20261127-d31481e",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.4-20261127-d31481e",
+        "published": "2026-11-27T02:53:28Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261127-d31481e",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 04030dcdb1594d6e4ec8148ea888770f21f1cf44",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 04030dcdb1594d6e4ec8148ea888770f21f1cf44",
+        "published": "2026-11-26T18:35:38Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-04030dcdb1594d6e4ec8148ea888770f21f1cf44",
+        "repo": "fluent/fluent-bit"
+      }
+    ],
+    "errors": 0
+  },
+  {
+    "date": "2026-11-26",
+    "count": 17,
+    "signals": [
+      {
+        "id": "consul-troubleshoot/v0.10.2",
+        "toolId": "consul",
+        "toolName": "HashiCorp Consul",
+        "domain": "governance",
+        "version": "troubleshoot/v0.10.2",
+        "published": "2026-11-26T15:42:11Z",
+        "url": "https://github.com/hashicorp/consul/releases/tag/troubleshoot%2Fv0.10.2",
+        "repo": "hashicorp/consul"
+      },
+      {
+        "id": "consul-envoyextensions/v0.11.2",
+        "toolId": "consul",
+        "toolName": "HashiCorp Consul",
+        "domain": "governance",
+        "version": "envoyextensions/v0.11.2",
+        "published": "2026-11-26T15:35:56Z",
+        "url": "https://github.com/hashicorp/consul/releases/tag/envoyextensions%2Fv0.11.2",
+        "repo": "hashicorp/consul"
+      },
+      {
+        "id": "consul-api/v1.35.1",
+        "toolId": "consul",
+        "toolName": "HashiCorp Consul",
+        "domain": "governance",
+        "version": "api/v1.35.1",
+        "published": "2026-11-26T15:03:13Z",
+        "url": "https://github.com/hashicorp/consul/releases/tag/api%2Fv1.35.1",
+        "repo": "hashicorp/consul"
+      },
+      {
+        "id": "nestjs-v12.6.3",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v12.6.3",
+        "published": "2026-11-26T11:07:23Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v12.6.3",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "nodejs-2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+        "toolId": "nodejs",
+        "toolName": "Node.js",
+        "domain": "compute",
+        "version": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+        "published": "2026-11-26T10:29:06Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+        "repo": "nodejs/node"
+      },
+      {
+        "id": "consul-sdk/v0.19.1",
+        "toolId": "consul",
+        "toolName": "HashiCorp Consul",
+        "domain": "governance",
+        "version": "sdk/v0.19.1",
+        "published": "2026-11-26T08:54:35Z",
+        "url": "https://github.com/hashicorp/consul/releases/tag/sdk%2Fv0.19.1",
+        "repo": "hashicorp/consul"
+      },
+      {
+        "id": "consul-proto-public/v0.9.1",
+        "toolId": "consul",
+        "toolName": "HashiCorp Consul",
+        "domain": "governance",
+        "version": "proto-public/v0.9.1",
+        "published": "2026-11-26T08:54:35Z",
+        "url": "https://github.com/hashicorp/consul/releases/tag/proto-public%2Fv0.9.1",
+        "repo": "hashicorp/consul"
+      },
+      {
+        "id": "flink-release-2.3.1-rc3",
+        "toolId": "flink",
+        "toolName": "Apache Flink",
+        "domain": "stream",
+        "version": "release-2.3.1-rc3",
+        "published": "2026-11-26T07:30:05Z",
+        "url": "https://github.com/apache/flink/releases/tag/release-2.3.1-rc3",
+        "repo": "apache/flink"
+      },
+      {
+        "id": "ollama-v0.40.19-rc0",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.19-rc0",
+        "published": "2026-11-26T06:20:48Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "valkey-9.2.1",
+        "toolId": "valkey",
+        "toolName": "Valkey",
+        "domain": "cache",
+        "version": "9.2.1",
+        "published": "2026-11-26T06:15:51Z",
+        "url": "https://github.com/valkey-io/valkey/releases/tag/9.2.1",
+        "repo": "valkey-io/valkey"
+      },
+      {
+        "id": "velero-v1.18.5-rc.1",
+        "toolId": "velero",
+        "toolName": "Velero",
+        "domain": "storage",
+        "version": "v1.18.5-rc.1",
+        "published": "2026-11-26T06:02:06Z",
+        "url": "https://github.com/velero-io/velero/releases/tag/v1.18.5-rc.1",
+        "repo": "vmware-tanzu/velero"
+      },
+      {
+        "id": "tidb-v8.5.8-20261126-53c105c: planner: expand value-preserving virtual filters in MPP (#73827)",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.8-20261126-53c105c: planner: expand value-preserving virtual filters in MPP",
+        "published": "2026-11-26T04:18:51Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261126-53c105c",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "flink-release-1.20.6-rc4",
+        "toolId": "flink",
+        "toolName": "Apache Flink",
+        "domain": "stream",
+        "version": "release-1.20.6-rc4",
+        "published": "2026-11-25T23:02:25Z",
+        "url": "https://github.com/apache/flink/releases/tag/release-1.20.6-rc4",
+        "repo": "apache/flink"
+      },
+      {
+        "id": "cosign-v3.1.6",
+        "toolId": "cosign",
+        "toolName": "Cosign",
+        "domain": "security",
+        "version": "v3.1.6",
+        "published": "2026-11-25T22:06:06Z",
+        "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.6",
+        "repo": "sigstore/cosign"
+      },
+      {
+        "id": "haproxy-v3.5-dev14",
+        "toolId": "haproxy",
+        "toolName": "HAProxy",
+        "domain": "traffic",
+        "version": "v3.5-dev14",
+        "published": "2026-11-25T20:54:46Z",
+        "url": "https://github.com/haproxy/haproxy/releases/tag/v3.5-dev14",
+        "repo": "haproxy/haproxy"
+      },
+      {
+        "id": "drawio-v32.7.7",
+        "toolId": "drawio",
+        "toolName": "draw.io / diagrams.net",
+        "domain": "productivity",
+        "version": "v32.7.7",
+        "published": "2026-11-25T18:48:54Z",
+        "url": "https://github.com/jgraph/drawio/releases/tag/v32.7.7",
+        "repo": "jgraph/drawio"
+      },
+      {
+        "id": "jenkins-2.580.3",
+        "toolId": "jenkins",
+        "toolName": "Jenkins",
+        "domain": "cloud",
+        "version": "2.580.3",
+        "published": "2026-11-25T17:20:15Z",
+        "url": "https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.580.3",
+        "repo": "jenkinsci/jenkins"
+      }
+    ],
+    "errors": 0
+  },
+  {
+    "date": "2026-11-25",
+    "count": 28,
+    "signals": [
+      {
+        "id": "kubernetes-v1.35.11",
+        "toolId": "kubernetes",
+        "toolName": "Kubernetes",
+        "domain": "cloud",
+        "version": "v1.35.11",
+        "published": "2026-11-25T14:57:49Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11",
+        "repo": "kubernetes/kubernetes"
+      },
+      {
+        "id": "kubernetes-v1.36.7",
+        "toolId": "kubernetes",
+        "toolName": "Kubernetes",
+        "domain": "cloud",
+        "version": "v1.36.7",
+        "published": "2026-11-25T14:57:06Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.7",
+        "repo": "kubernetes/kubernetes"
+      },
+      {
+        "id": "kubernetes-v1.37.3",
+        "toolId": "kubernetes",
+        "toolName": "Kubernetes",
+        "domain": "cloud",
+        "version": "v1.37.3",
+        "published": "2026-11-25T14:55:41Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3",
+        "repo": "kubernetes/kubernetes"
+      },
+      {
+        "id": "nestjs-v12.6.2",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v12.6.2",
+        "published": "2026-11-25T14:05:56Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v12.6.2",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "pulumi-v3.278.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "v3.278.0",
+        "published": "2026-11-25T12:39:32Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/v3.278.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "vscode-1.148.0",
+        "toolId": "vscode",
+        "toolName": "Visual Studio Code",
+        "domain": "productivity",
+        "version": "1.148.0",
+        "published": "2026-11-25T09:44:02Z",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.148.0",
+        "repo": "microsoft/vscode"
+      },
+      {
+        "id": "nestjs-v11.2.12",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v11.2.12",
+        "published": "2026-11-25T08:40:38Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v11.2.12",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "nestjs-v12.6.1",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v12.6.1",
+        "published": "2026-11-25T08:37:29Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v12.6.1",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "tidb-v26.3.26",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v26.3.26",
+        "published": "2026-11-25T07:47:07Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v26.3.26",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "spring-boot-v4.2.0",
+        "toolId": "spring-boot",
+        "toolName": "Spring Boot",
+        "domain": "compute",
+        "version": "v4.2.0",
+        "published": "2026-11-25T07:37:06Z",
+        "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0",
+        "repo": "spring-projects/spring-boot"
+      },
+      {
+        "id": "fluentbit-Fluent Bit 5.2.1",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Fluent Bit 5.2.1",
+        "published": "2026-11-25T02:43:35Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.1",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "alertmanager-0.35.1 / 2026-11-24",
+        "toolId": "alertmanager",
+        "toolName": "Alertmanager",
+        "domain": "observability",
+        "version": "0.35.1 / 2026-11-24",
+        "published": "2026-11-24T22:47:20Z",
+        "url": "https://github.com/prometheus/alertmanager/releases/tag/v0.35.1",
+        "repo": "prometheus/alertmanager"
+      },
+      {
+        "id": "docker-v29.10.1",
+        "toolId": "docker",
+        "toolName": "Docker",
+        "domain": "cloud",
+        "version": "v29.10.1",
+        "published": "2026-11-24T21:49:50Z",
+        "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.1",
+        "repo": "moby/moby"
+      },
+      {
+        "id": "pulumi-sdk/v3.278.0: Update registry methods to use property.Map (#25850)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "sdk/v3.278.0: Update registry methods to use property.Map (#25850)",
+        "published": "2026-11-24T21:08:17Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.278.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "pulumi-pkg/v3.278.0: Update registry methods to use property.Map (#25850)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "pkg/v3.278.0: Update registry methods to use property.Map (#25850)",
+        "published": "2026-11-24T21:08:17Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.278.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "grafana-13.3.2",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "13.3.2",
+        "published": "2026-11-24T18:03:58Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v13.3.2",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "argocd-v3.5.9",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.5.9",
+        "published": "2026-11-24T17:59:43Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.9",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "grafana-13.0.14",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "13.0.14",
+        "published": "2026-11-24T17:58:17Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v13.0.14",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "argocd-v3.6.3",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.6.3",
+        "published": "2026-11-24T17:56:44Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "grafana-13.2.7",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "13.2.7",
+        "published": "2026-11-24T17:53:42Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v13.2.7",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "grafana-13.1.11",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "13.1.11",
+        "published": "2026-11-24T17:51:16Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v13.1.11",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "grafana-12.4.16",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "12.4.16",
+        "published": "2026-11-24T17:50:32Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v12.4.16",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "zookeeper-release-3.10.0",
+        "toolId": "zookeeper",
+        "toolName": "Apache ZooKeeper",
+        "domain": "governance",
+        "version": "release-3.10.0",
+        "published": "2026-11-24T17:01:26Z",
+        "url": "https://github.com/apache/zookeeper/releases/tag/release-3.10.0",
+        "repo": "apache/zookeeper"
+      },
+      {
+        "id": "podman-v6.2.1",
+        "toolId": "podman",
+        "toolName": "Podman",
+        "domain": "cloud",
+        "version": "v6.2.1",
+        "published": "2026-11-24T17:00:07Z",
+        "url": "https://github.com/podman-container-tools/podman/releases/tag/v6.2.1",
+        "repo": "containers/podman"
+      },
+      {
+        "id": "argocd-v3.4.15",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.4.15",
+        "published": "2026-11-24T16:51:51Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.15",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK d83ce705c6abae6526dfdeecbc736aa199eda339",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK d83ce705c6abae6526dfdeecbc736aa199eda339",
+        "published": "2026-11-24T16:46:16Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-d83ce705c6abae6526dfdeecbc736aa199eda339",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "podman-v5.8.11",
+        "toolId": "podman",
+        "toolName": "Podman",
+        "domain": "cloud",
+        "version": "v5.8.11",
+        "published": "2026-11-24T16:38:17Z",
+        "url": "https://github.com/podman-container-tools/podman/releases/tag/v5.8.11",
+        "repo": "containers/podman"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 2c3ad6783158a35105f805d03ef9b83fd7162b94",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 2c3ad6783158a35105f805d03ef9b83fd7162b94",
+        "published": "2026-11-24T16:02:07Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-2c3ad6783158a35105f805d03ef9b83fd7162b94",
+        "repo": "fluent/fluent-bit"
+      }
+    ],
+    "errors": 0
+  }
+]

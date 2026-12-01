@@ -7,6 +7,7 @@ import { domains } from '@/data/domains';
 import { tools, toolById } from '@/data/tools';
 import { comparisons } from '@/data/comparisons';
 import { learningPaths, papers } from '@/data/learning';
+import { dailyEditions } from '@/data/daily';
 
 const stats = [
   { n: domains.length, label: '技术域' },
@@ -47,6 +48,23 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
+
+          {dailyEditions.length > 0 && (
+            <div className="mx-auto mt-9 max-w-3xl">
+              <Link href="/daily" className="group flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-brand-200 bg-white/90 px-4 py-3 text-left shadow-sm transition-colors hover:border-brand-400 hover:bg-white">
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-700">
+                  <Icon name="Radio" className="h-3.5 w-3.5" />每日信号
+                </span>
+                <span className="text-sm font-medium text-ink-800">
+                  {dailyEditions[0].date} · {dailyEditions[0].count} 条版本发布
+                </span>
+                <span className="hidden text-xs text-ink-500 sm:inline">
+                  {dailyEditions[0].signals.slice(0, 3).map(s => s.toolName).join('、')}
+                </span>
+                <Icon name="ArrowRight" className="ml-auto h-4 w-4 text-brand-500 transition-transform group-hover:translate-x-0.5" />
+              </Link>
+            </div>
+          )}
 
           <div className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4">
             {stats.map(s => (

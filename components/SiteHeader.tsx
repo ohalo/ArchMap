@@ -7,6 +7,7 @@ import { Icon } from './Icon';
 import { SearchPalette } from './SearchPalette';
 
 const nav = [
+  { href: '/daily', label: '每日信号' },
   { href: '/domains', label: '技术域' },
   { href: '/scenarios', label: '场景选型' },
   { href: '/compare', label: '对比' },

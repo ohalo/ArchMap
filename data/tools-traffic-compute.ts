@@ -141,7 +141,7 @@ export const trafficComputeTools: Tool[] = [
     specs:[['语言','Java / WebFlux'],['配置','Java DSL / YAML'],['生态','Spring Cloud'],['复杂度','中']],
     license:'Apache-2.0', licenseRisk:'safe', maturity:{since:2018,stars:'~5k',latest:'4.x',activity:'活跃'},
     production:'Spring Cloud 微服务体系的常见入口层',
-    alternatives:['kong','apisix'], url:'https://spring.io/projects/spring-cloud-gateway', github:'spring-projects/spring-cloud-gateway', lastVerified:'2026-11', health:'active' },
+    alternatives:['kong','apisix'], url:'https://spring.io/projects/spring-cloud-gateway', github:'spring-cloud/spring-cloud-gateway', lastVerified:'2026-11', health:'active' },
 
   { id:'cloudflare-waf', name:'Cloudflare WAF', domain:'traffic', subgroup:'WAF 与边界防护',
     tagline:'边缘托管的 Web 应用防火墙',

@@ -7,6 +7,7 @@ import { ToolCard } from '@/components/ToolCard';
 import { tools, toolById } from '@/data/tools';
 import { domainById } from '@/data/domains';
 import { comparisons } from '@/data/comparisons';
+import { dailyEditions, formatSignalTime } from '@/data/daily';
 
 export function generateStaticParams() {
   return tools.map(t => ({ id: t.id }));
@@ -29,6 +30,9 @@ export default async function ToolPage({ params }: { params: Promise<{ id: strin
 
   const domain = domainById[t.domain];
   const related = tools.filter(x => x.domain === t.domain && x.id !== t.id).slice(0, 3);
+  const recentSignals = dailyEditions
+    .flatMap(ed => ed.signals.filter(s => s.toolId === t.id).map(s => ({ ...s, date: ed.date })))
+    .slice(0, 5);
   const cmpLinks = t.alternatives.map(altId => {
     const cmp = comparisons.find(c => (c.a === t.id && c.b === altId) || (c.b === t.id && c.a === altId));
     return { id: altId, name: toolById[altId]?.name ?? fmtId(altId), slug: cmp?.slug };
@@ -152,6 +156,24 @@ export default async function ToolPage({ params }: { params: Promise<{ id: strin
             <p className="mt-1.5 text-xs leading-6 text-ink-600">用 ADR 记录"为什么选它"和"什么时候改选别的"。</p>
             <Link href="/adr" className="link-arrow mt-3">查看 ADR 模板 →</Link>
           </div>
+
+          {recentSignals.length > 0 && (
+            <div className="card p-5">
+              <h3 className="mb-3 flex items-center gap-1.5 text-sm font-semibold text-ink-900">
+                <Icon name="Radio" className="h-4 w-4 text-brand-600" />最近版本信号
+              </h3>
+              <div className="space-y-2">
+                {recentSignals.map(s => (
+                  <a key={s.id} href={s.url} target="_blank" rel="noreferrer"
+                    className="flex items-center gap-2 text-xs text-ink-600 hover:text-brand-600">
+                    <span className="rounded bg-brand-50 px-1.5 py-0.5 font-mono text-[11px] text-brand-700">{s.version}</span>
+                    <span className="ml-auto text-[10px] text-ink-400">{s.date} · {formatSignalTime(s.published)}</span>
+                  </a>
+                ))}
+              </div>
+              <Link href="/daily" className="link-arrow mt-3">查看全部信号 →</Link>
+            </div>
+          )}
 
           <div className="card p-5">
             <h3 className="mb-2 text-sm font-semibold text-ink-900">同类工具</h3>

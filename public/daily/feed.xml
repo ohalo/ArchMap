@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>ArchMap · 每日信号</title>
+    <link>https://archmap.halo26812.eu.org/daily/</link>
+    <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
+    <language>zh-CN</language>
+    <generator>archmap/scripts/build_daily.py</generator>
+    <lastBuildDate>Tue, 01 Dec 2026 12:31:08 +0800</lastBuildDate>
+    <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-01（22 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-01</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Arthas arthas-all-4.3.6 — https://github.com/alibaba/arthas/releases/tag/arthas-all-4.3.6
+llama.cpp b12887 — https://github.com/ggml-org/llama.cpp/releases/tag/b12887
+llama.cpp b12888 — https://github.com/ggml-org/llama.cpp/releases/tag/b12888
+TiDB v8.5.4-20261201-76a5ec7 — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261201-76a5ec7
+llama.cpp b12886 — https://github.com/ggml-org/llama.cpp/releases/tag/b12886
+llama.cpp b12885 — https://github.com/ggml-org/llama.cpp/releases/tag/b12885
+Node.js 2026-11-30, Version 24.23.0 &apos;Krypton&apos; (LTS), @aduh95 — https://github.com/nodejs/node/releases/tag/v24.23.0
+Node.js 2026-11-30, Version 26.14.0 &apos;Lithium&apos; (LTS), @aduh95 — https://github.com/nodejs/node/releases/tag/v26.14.0
+llama.cpp b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387) — https://github.com/ggml-org/llama.cpp/releases/tag/b12884
+llama.cpp b12883: opencl: support scaled mm (#33240) — https://github.com/ggml-org/llama.cpp/releases/tag/b12883
+YugabyteDB 2025.2.10.0-b61 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b61
+Ansible v2.22.1 — https://github.com/ansible/ansible/releases/tag/v2.22.1
+Ansible v2.21.7 — https://github.com/ansible/ansible/releases/tag/v2.21.7
+Ansible v2.20.12 — https://github.com/ansible/ansible/releases/tag/v2.20.12
+YugabyteDB 2025.2.10.0-b60 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b60
+YugabyteDB 2026.1.4.0-b92 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b92
+YugabyteDB 2026.1-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE
+draw.io / diagrams.net v32.7.10 — https://github.com/jgraph/drawio/releases/tag/v32.7.10
+llama.cpp b12881: vulkan: add fp8 and scaled matmul support (#29791) — https://github.com/ggml-org/llama.cpp/releases/tag/b12881
+llama.cpp b12880: jinja : use python semantics for the modulo operator (#33336) — https://github.com/ggml-org/llama.cpp/releases/tag/b12880
+llama.cpp b12879: llama: Fix the Clef-Flash model loading crash on arm cpus (#32962) — https://github.com/ggml-org/llama.cpp/releases/tag/b12879
+llama.cpp b12878 — https://github.com/ggml-org/llama.cpp/releases/tag/b12878</description>
+      <category>架构选型</category>
+    </item>
+    <item>
+      <title>每日信号 · 2026-11-30（18 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-30</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>YugabyteDB 2026.2.0.0-b51 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b51
+YugabyteDB 2026.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2-LATEST-STABLE
+ClickHouse v26.3.76.2-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.76.2-lts
+Grafana @grafana/plugin-compat@0.13.1 — https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.1
+Weaviate v1.40.8 - RBAC &amp; Module related Fixes — https://github.com/weaviate/weaviate/releases/tag/v1.40.8
+ClickHouse v26.11.6.4-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.6.4-stable
+YugabyteDB 2025.2.10.0-b59 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b59
+ClickHouse v26.10.18.3-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.18.3-stable
+gRPC v1.86.0 — https://github.com/grpc/grpc/releases/tag/v1.86.0
+YugabyteDB 2026.1.4.0-b91 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b91
+TDengine 3.4.4.2 — https://github.com/taosdata/TDengine/releases/tag/ver-3.4.4.2
+Velero v1.18.5 — https://github.com/velero-io/velero/releases/tag/v1.18.5
+Apache Flink release-2.2.2-rc3 — https://github.com/apache/flink/releases/tag/release-2.2.2-rc3
+YugabyteDB 2026.2.0.0-b50 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b50
+Milvus milvus-3.0.7 — https://github.com/milvus-io/milvus/releases/tag/v3.0.7
+Fluent Bit Experimental browser SDK 984519cb4e67041bdf1517bd5183cc063aa203e8 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-984519cb4e67041bdf1517bd5183cc063aa203e8
+YugabyteDB 2026.1.4.0-b90 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b90
+ClickHouse v26.9.42.15-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.42.15-stable</description>
+      <category>架构选型</category>
+    </item>
+    <item>
+      <title>每日信号 · 2026-11-29（9 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-29</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+      <description>ClickHouse v26.8.51.4-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.51.4-lts
+Fluent Bit Experimental browser SDK 777de3a540d48dd2b8747197b6a7f45c6be12fff — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-777de3a540d48dd2b8747197b6a7f45c6be12fff
+ClickHouse v26.3.75.5-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.75.5-lts
+ClickHouse v26.10.17.2-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.17.2-stable
+Fluent Bit Experimental browser SDK 287ff7a8a8ba603975390e2eb0044bcf1889a0b3 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-287ff7a8a8ba603975390e2eb0044bcf1889a0b3
+ArangoDB v4.0.0-beta.1 — https://github.com/arangodb/arangodb/releases/tag/v4.0.0-beta.1
+Memcached 1.6.46 — https://github.com/memcached/memcached/releases/tag/1.6.46
+Ollama v0.40.20 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0
+ClickHouse v26.8.50.9-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.50.9-lts</description>
+      <category>架构选型</category>
+    </item>
+    <item>
+      <title>每日信号 · 2026-11-28（6 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-28</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
+      <description>ClickHouse v26.11.5.8-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.5.8-stable
+ClickHouse v26.10.16.15-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.16.15-stable
+Ollama v0.40.19 — https://github.com/ollama/ollama/releases/tag/v0.40.19
+Linkerd edge-26.11.3 — https://github.com/linkerd/linkerd2/releases/tag/edge-26.11.3
+Grafana Loki v4.0.0-rc.6 — https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6
+Grafana Loki v4.0.0-rc.5 — https://github.com/grafana/loki/releases/tag/v4.0.0-rc.5</description>
+      <category>架构选型</category>
+    </item>
+    <item>
+      <title>每日信号 · 2026-11-27（17 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-27</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-27</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>NATS v2.14.11-RC.1 — https://github.com/nats-io/nats-server/releases/tag/v2.14.11-RC.1
+Grafana Loki v3.7.11 — https://github.com/grafana/loki/releases/tag/v3.7.11
+Grafana Loki v3.6.23 — https://github.com/grafana/loki/releases/tag/v3.6.23
+NATS v2.15.4-RC.1 — https://github.com/nats-io/nats-server/releases/tag/v2.15.4-RC.1
+Grafana @grafana/plugin-compat@0.13.0 — https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.0
+Mermaid @mermaid-js/tiny@12.4.0 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Ftiny%4012.4.0
+Mermaid mermaid@12.4.0 — https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.0
+TiDB v8.5.8-20261127-5638a38: planner: push virtual TEXT filters down on common-handl — https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261127-5638a38
+Apache Cassandra 6.0-alpha3-tentative — https://github.com/apache/cassandra/releases/tag/6.0-alpha3-tentative
+Apache Cassandra 5.0.10-tentative — https://github.com/apache/cassandra/releases/tag/5.0.10-tentative
+Milvus pkg/v3.0.7 — https://github.com/milvus-io/milvus/releases/tag/pkg%2Fv3.0.7
+Apache Cassandra 4.1.13-tentative — https://github.com/apache/cassandra/releases/tag/4.1.13-tentative
+Apache Cassandra 4.0.22-tentative — https://github.com/apache/cassandra/releases/tag/4.0.22-tentative
+Nacos 3.3.1(Nov 27th, 2026) — https://github.com/alibaba/nacos/releases/tag/3.3.1
+TiDB v26.3.27 — https://github.com/pingcap/tidb/releases/tag/v26.3.27
+TiDB v8.5.4-20261127-d31481e — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261127-d31481e
+Fluent Bit Experimental browser SDK 04030dcdb1594d6e4ec8148ea888770f21f1cf44 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-04030dcdb1594d6e4ec8148ea888770f21f1cf44</description>
+      <category>架构选型</category>
+    </item>
+    <item>
+      <title>每日信号 · 2026-11-26（17 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-26</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-26</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+      <description>HashiCorp Consul troubleshoot/v0.10.2 — https://github.com/hashicorp/consul/releases/tag/troubleshoot%2Fv0.10.2
+HashiCorp Consul envoyextensions/v0.11.2 — https://github.com/hashicorp/consul/releases/tag/envoyextensions%2Fv0.11.2
+HashiCorp Consul api/v1.35.1 — https://github.com/hashicorp/consul/releases/tag/api%2Fv1.35.1
+NestJS v12.6.3 — https://github.com/nestjs/nest/releases/tag/v12.6.3
+Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95 — https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0
+HashiCorp Consul sdk/v0.19.1 — https://github.com/hashicorp/consul/releases/tag/sdk%2Fv0.19.1
+HashiCorp Consul proto-public/v0.9.1 — https://github.com/hashicorp/consul/releases/tag/proto-public%2Fv0.9.1
+Apache Flink release-2.3.1-rc3 — https://github.com/apache/flink/releases/tag/release-2.3.1-rc3
+Ollama v0.40.19-rc0 — https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0
+Valkey 9.2.1 — https://github.com/valkey-io/valkey/releases/tag/9.2.1
+Velero v1.18.5-rc.1 — https://github.com/velero-io/velero/releases/tag/v1.18.5-rc.1
+TiDB v8.5.8-20261126-53c105c: planner: expand value-preserving virtual filters in MPP — https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261126-53c105c
+Apache Flink release-1.20.6-rc4 — https://github.com/apache/flink/releases/tag/release-1.20.6-rc4
+Cosign v3.1.6 — https://github.com/sigstore/cosign/releases/tag/v3.1.6
+HAProxy v3.5-dev14 — https://github.com/haproxy/haproxy/releases/tag/v3.5-dev14
+draw.io / diagrams.net v32.7.7 — https://github.com/jgraph/drawio/releases/tag/v32.7.7
+Jenkins 2.580.3 — https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.580.3</description>
+      <category>架构选型</category>
+    </item>
+    <item>
+      <title>每日信号 · 2026-11-25（28 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-25</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-25</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+      <description>Kubernetes v1.35.11 — https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11
+Kubernetes v1.36.7 — https://github.com/kubernetes/kubernetes/releases/tag/v1.36.7
+Kubernetes v1.37.3 — https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3
+NestJS v12.6.2 — https://github.com/nestjs/nest/releases/tag/v12.6.2
+Pulumi v3.278.0 — https://github.com/pulumi/pulumi/releases/tag/v3.278.0
+Visual Studio Code 1.148.0 — https://github.com/microsoft/vscode/releases/tag/1.148.0
+NestJS v11.2.12 — https://github.com/nestjs/nest/releases/tag/v11.2.12
+NestJS v12.6.1 — https://github.com/nestjs/nest/releases/tag/v12.6.1
+TiDB v26.3.26 — https://github.com/pingcap/tidb/releases/tag/v26.3.26
+Spring Boot v4.2.0 — https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0
+Fluent Bit Fluent Bit 5.2.1 — https://github.com/fluent/fluent-bit/releases/tag/v5.2.1
+Alertmanager 0.35.1 / 2026-11-24 — https://github.com/prometheus/alertmanager/releases/tag/v0.35.1
+Docker v29.10.1 — https://github.com/moby/moby/releases/tag/docker-v29.10.1
+Pulumi sdk/v3.278.0: Update registry methods to use property.Map (#25850) — https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.278.0
+Pulumi pkg/v3.278.0: Update registry methods to use property.Map (#25850) — https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.278.0
+Grafana 13.3.2 — https://github.com/grafana/grafana/releases/tag/v13.3.2
+Argo CD v3.5.9 — https://github.com/argoproj/argo-cd/releases/tag/v3.5.9
+Grafana 13.0.14 — https://github.com/grafana/grafana/releases/tag/v13.0.14
+Argo CD v3.6.3 — https://github.com/argoproj/argo-cd/releases/tag/v3.6.3
+Grafana 13.2.7 — https://github.com/grafana/grafana/releases/tag/v13.2.7
+Grafana 13.1.11 — https://github.com/grafana/grafana/releases/tag/v13.1.11
+Grafana 12.4.16 — https://github.com/grafana/grafana/releases/tag/v12.4.16
+Apache ZooKeeper release-3.10.0 — https://github.com/apache/zookeeper/releases/tag/release-3.10.0
+Podman v6.2.1 — https://github.com/podman-container-tools/podman/releases/tag/v6.2.1
+Argo CD v3.4.15 — https://github.com/argoproj/argo-cd/releases/tag/v3.4.15
+Fluent Bit Experimental browser SDK d83ce705c6abae6526dfdeecbc736aa199eda339 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-d83ce705c6abae6526dfdeecbc736aa199eda339
+Podman v5.8.11 — https://github.com/podman-container-tools/podman/releases/tag/v5.8.11
+Fluent Bit Experimental browser SDK 2c3ad6783158a35105f805d03ef9b83fd7162b94 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-2c3ad6783158a35105f805d03ef9b83fd7162b94</description>
+      <category>架构选型</category>
+    </item>
+  </channel>
+</rss>
