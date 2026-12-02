@@ -1,0 +1,267 @@
+{
+  "generatedAt": "2026-12-02T15:45:53+08:00",
+  "queries": 8,
+  "errors": [],
+  "candidates": [
+    {
+      "repo": "supabase/supabase",
+      "name": "supabase",
+      "domain": "database",
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "url": "https://github.com/supabase/supabase",
+      "stars": 115746,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "alternative",
+        "auth",
+        "database",
+        "deno",
+        "embeddings",
+        "example",
+        "firebase"
+      ],
+      "pushedAt": "2026-12-02T07:09:37Z",
+      "reason": "topic:database",
+      "id": "auto-supabase"
+    },
+    {
+      "repo": "netdata/netdata",
+      "name": "netdata",
+      "domain": "database",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrati",
+      "url": "https://github.com/netdata/netdata",
+      "stars": 81734,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "anomaly-detection",
+        "dashboard",
+        "data-visualization",
+        "database",
+        "devops",
+        "docker",
+        "grafana"
+      ],
+      "pushedAt": "2026-12-02T07:22:35Z",
+      "reason": "topic:database",
+      "id": "auto-netdata"
+    },
+    {
+      "repo": "caddyserver/caddy",
+      "name": "caddy",
+      "domain": "security",
+      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+      "url": "https://github.com/caddyserver/caddy",
+      "stars": 79834,
+      "language": "Go",
+      "topics": [
+        "acme",
+        "automatic-https",
+        "caddy",
+        "caddyfile",
+        "go",
+        "golang",
+        "http",
+        "http-server"
+      ],
+      "pushedAt": "2026-12-02T00:03:28Z",
+      "reason": "topic:security",
+      "id": "auto-caddy"
+    },
+    {
+      "repo": "nektos/act",
+      "name": "act",
+      "domain": "cloud",
+      "description": "Run your GitHub Actions locally 🚀",
+      "url": "https://github.com/nektos/act",
+      "stars": 72855,
+      "language": "Go",
+      "topics": [
+        "ci",
+        "devops",
+        "github-actions",
+        "golang"
+      ],
+      "pushedAt": "2026-12-01T02:15:42Z",
+      "reason": "topic:devops",
+      "id": "auto-act"
+    },
+    {
+      "repo": "pathwaycom/pathway",
+      "name": "pathway",
+      "domain": "stream",
+      "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
+      "url": "https://github.com/pathwaycom/pathway",
+      "stars": 61933,
+      "language": "Python",
+      "topics": [
+        "batch-processing",
+        "data-analytics",
+        "data-pipelines",
+        "data-processing",
+        "dataflow",
+        "etl",
+        "etl-framework",
+        "iot-analytics"
+      ],
+      "pushedAt": "2026-12-01T16:26:26Z",
+      "reason": "topic:stream-processing",
+      "id": "auto-pathway"
+    },
+    {
+      "repo": "meilisearch/meilisearch",
+      "name": "meilisearch",
+      "domain": "database",
+      "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+      "url": "https://github.com/meilisearch/meilisearch",
+      "stars": 60083,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "api",
+        "app-search",
+        "database",
+        "enterprise-search",
+        "faceting",
+        "full-text-search",
+        "fuzzy-search"
+      ],
+      "pushedAt": "2026-12-01T17:56:04Z",
+      "reason": "topic:database",
+      "id": "auto-meilisearch"
+    },
+    {
+      "repo": "go-gitea/gitea",
+      "name": "gitea",
+      "domain": "cloud",
+      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+      "url": "https://github.com/go-gitea/gitea",
+      "stars": 59411,
+      "language": "Go",
+      "topics": [
+        "bitbucket",
+        "cicd",
+        "devops",
+        "docker-registry-v2",
+        "git",
+        "git-gui",
+        "git-lfs",
+        "git-server"
+      ],
+      "pushedAt": "2026-12-02T00:43:05Z",
+      "reason": "topic:devops",
+      "id": "auto-gitea"
+    },
+    {
+      "repo": "pathwaycom/serviette",
+      "name": "serviette",
+      "domain": "data-ai",
+      "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
+      "url": "https://github.com/pathwaycom/serviette",
+      "stars": 58651,
+      "language": "Python",
+      "topics": [
+        "chromadb",
+        "document-qa",
+        "document-search",
+        "duckdb",
+        "live-data",
+        "llm",
+        "milvus",
+        "mongodb"
+      ],
+      "pushedAt": "2026-11-10T17:46:00Z",
+      "reason": "topic:vector-database",
+      "id": "auto-serviette"
+    },
+    {
+      "repo": "run-llama/llama_index",
+      "name": "llama_index",
+      "domain": "data-ai",
+      "description": "LlamaIndex is the document processing platform for AI",
+      "url": "https://github.com/run-llama/llama_index",
+      "stars": 53101,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "application",
+        "data",
+        "fine-tuning",
+        "framework",
+        "llamaindex",
+        "llm",
+        "multi-agents"
+      ],
+      "pushedAt": "2026-12-01T23:23:17Z",
+      "reason": "topic:vector-database",
+      "id": "auto-llama-index"
+    },
+    {
+      "repo": "x64dbg/x64dbg",
+      "name": "x64dbg",
+      "domain": "security",
+      "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
+      "url": "https://github.com/x64dbg/x64dbg",
+      "stars": 50465,
+      "language": "C++",
+      "topics": [
+        "binary-analysis",
+        "ctf",
+        "cybersecurity",
+        "debugger",
+        "debugging",
+        "disassembler",
+        "dynamic-analysis",
+        "exploit-development"
+      ],
+      "pushedAt": "2026-12-01T12:29:00Z",
+      "reason": "topic:security",
+      "id": "auto-x64dbg"
+    },
+    {
+      "repo": "mitmproxy/mitmproxy",
+      "name": "mitmproxy",
+      "domain": "security",
+      "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "stars": 47292,
+      "language": "Python",
+      "topics": [
+        "debugging",
+        "http",
+        "http2",
+        "man-in-the-middle",
+        "mitmproxy",
+        "proxy",
+        "python",
+        "security"
+      ],
+      "pushedAt": "2026-12-01T22:23:19Z",
+      "reason": "topic:security",
+      "id": "auto-mitmproxy"
+    },
+    {
+      "repo": "getsentry/sentry",
+      "name": "sentry",
+      "domain": "cloud",
+      "description": "Developer-first error tracking and performance monitoring",
+      "url": "https://github.com/getsentry/sentry",
+      "stars": 45912,
+      "language": "Python",
+      "topics": [
+        "apm",
+        "crash-reporting",
+        "crash-reports",
+        "csp-report",
+        "devops",
+        "django",
+        "error-logging",
+        "error-monitoring"
+      ],
+      "pushedAt": "2026-12-02T06:18:08Z",
+      "reason": "topic:devops",
+      "id": "auto-sentry"
+    }
+  ]
+}

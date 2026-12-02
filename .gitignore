@@ -7,4 +7,5 @@ out
 .vercel
 
 *.tsbuildinfo
+__pycache__/
 .workbuddy/

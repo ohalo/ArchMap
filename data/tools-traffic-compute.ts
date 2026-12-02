@@ -282,7 +282,7 @@ export const trafficComputeTools: Tool[] = [
     specs:[['语言','Java/JS/Python/Ruby 等'],['模式','JIT / Native Image'],['基础','OpenJDK'],['复杂度','高']],
     license:'GPL-2.0+CPE（CE）', licenseRisk:'safe', maturity:{since:2019,stars:'~38k',latest:'25.x',activity:'活跃'},
     production:'GraalVM Native Image 用于 AWS Lambda、Spring Boot CLI 等',
-    alternatives:['temurin'], url:'https://www.graalvm.org/', github:'oracle/graalvm-ce', lastVerified:'2026-11', health:'active' },
+    alternatives:['temurin'], url:'https://www.graalvm.org/', github:'graalvm/graalvm-ce-builds', lastVerified:'2026-12', health:'active' },
 
   { id:'nodejs', name:'Node.js', domain:'compute', subgroup:'应用服务器与运行时',
     tagline:'事件驱动的 JavaScript 运行时',
