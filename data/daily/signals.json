@@ -1,5 +1,382 @@
 [
   {
+    "date": "2026-12-02",
+    "count": 37,
+    "signals": [
+      {
+        "id": "llama-cpp-b12911",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12911",
+        "published": "2026-12-02T02:28:01Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12911",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "tidb-v26.9.0",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v26.9.0",
+        "published": "2026-12-02T01:57:20Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v26.9.0",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "llama-cpp-b12910",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12910",
+        "published": "2026-12-02T01:22:37Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12910",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "argocd-v3.6.4: chore: bump version to 3.6.4 on release-3.6 branch (#31418)",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.6.4: chore: bump version to 3.6.4 on release-3.6 branch (#31418)",
+        "published": "2026-12-01T22:34:28Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "llama-cpp-b12909",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12909",
+        "published": "2026-12-01T22:17:35Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12909",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12907",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12907",
+        "published": "2026-12-01T21:58:21Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12907",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "argocd-v3.5.10",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.5.10",
+        "published": "2026-12-01T21:53:35Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.10",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "argocd-v3.4.16",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.4.16",
+        "published": "2026-12-01T21:52:39Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.16",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "llama-cpp-b12905",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12905",
+        "published": "2026-12-01T21:18:43Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12905",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12904",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12904",
+        "published": "2026-12-01T20:16:45Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12904",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12903",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12903",
+        "published": "2026-12-01T19:37:13Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12903",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12902",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12902",
+        "published": "2026-12-01T19:16:58Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12902",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b55",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b55",
+        "published": "2026-12-01T18:49:58Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b55",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "vllm-v0.35.0rc0",
+        "toolId": "vllm",
+        "toolName": "vLLM",
+        "domain": "data-ai",
+        "version": "v0.35.0rc0",
+        "published": "2026-12-01T18:27:20Z",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "id": "flink-release-2.3.1",
+        "toolId": "flink",
+        "toolName": "Apache Flink",
+        "domain": "stream",
+        "version": "release-2.3.1",
+        "published": "2026-12-01T18:22:49Z",
+        "url": "https://github.com/apache/flink/releases/tag/release-2.3.1",
+        "repo": "apache/flink"
+      },
+      {
+        "id": "flink-release-1.20.6",
+        "toolId": "flink",
+        "toolName": "Apache Flink",
+        "domain": "stream",
+        "version": "release-1.20.6",
+        "published": "2026-12-01T18:22:48Z",
+        "url": "https://github.com/apache/flink/releases/tag/release-1.20.6",
+        "repo": "apache/flink"
+      },
+      {
+        "id": "consul-v2.1.1",
+        "toolId": "consul",
+        "toolName": "HashiCorp Consul",
+        "domain": "governance",
+        "version": "v2.1.1",
+        "published": "2026-12-01T16:53:19Z",
+        "url": "https://github.com/hashicorp/consul/releases/tag/v2.1.1",
+        "repo": "hashicorp/consul"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b54",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b54",
+        "published": "2026-12-01T16:42:21Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b54",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.9.43.13-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.43.13-stable",
+        "published": "2026-12-01T16:29:54Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.43.13-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "mermaid-@mermaid-js/tiny@12.4.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/tiny@12.4.1",
+        "published": "2026-12-01T15:41:29Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Ftiny%4012.4.1",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-mermaid@12.4.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "mermaid@12.4.1",
+        "published": "2026-12-01T15:41:26Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.1",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b95",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b95",
+        "published": "2026-12-01T15:22:39Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b95",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.8.52.10-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.52.10-lts",
+        "published": "2026-12-01T15:09:52Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.52.10-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "prometheus-v0.317.0-rc.0",
+        "toolId": "prometheus",
+        "toolName": "Prometheus",
+        "domain": "observability",
+        "version": "v0.317.0-rc.0",
+        "published": "2026-12-01T14:58:08Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.0",
+        "repo": "prometheus/prometheus"
+      },
+      {
+        "id": "prometheus-3.17.0-rc.0 / 2026-11-30",
+        "toolId": "prometheus",
+        "toolName": "Prometheus",
+        "domain": "observability",
+        "version": "3.17.0-rc.0 / 2026-11-30",
+        "published": "2026-12-01T14:55:51Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0",
+        "repo": "prometheus/prometheus"
+      },
+      {
+        "id": "llama-cpp-b12912: metal : detect Neural Accelerators without hardcoding chips (#33272)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12912: metal : detect Neural Accelerators without hardcoding chips (#33272)",
+        "published": "2026-12-01T14:48:04Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12912",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.3.77.6-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.3.77.6-lts",
+        "published": "2026-12-01T14:03:28Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.77.6-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "qdrant-v1.20.3",
+        "toolId": "qdrant",
+        "toolName": "Qdrant",
+        "domain": "database",
+        "version": "v1.20.3",
+        "published": "2026-12-01T13:41:03Z",
+        "url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.3",
+        "repo": "qdrant/qdrant"
+      },
+      {
+        "id": "llama-cpp-b12901: server: background tasks for the built-in shell tool (#33391)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12901: server: background tasks for the built-in shell tool (#33391)",
+        "published": "2026-12-01T13:12:38Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12901",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.11.7.10-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.7.10-stable",
+        "published": "2026-12-01T13:00:20Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.7.10-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b64",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b64",
+        "published": "2026-12-01T12:57:24Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b64",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2-LATEST-STABLE",
+        "published": "2026-12-01T12:57:24Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "jenkins-2.593",
+        "toolId": "jenkins",
+        "toolName": "Jenkins",
+        "domain": "cloud",
+        "version": "2.593",
+        "published": "2026-12-01T11:26:29Z",
+        "url": "https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.593",
+        "repo": "jenkinsci/jenkins"
+      },
+      {
+        "id": "trivy-v0.77.0",
+        "toolId": "trivy",
+        "toolName": "Trivy",
+        "domain": "security",
+        "version": "v0.77.0",
+        "published": "2026-12-01T11:14:35Z",
+        "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0",
+        "repo": "aquasecurity/trivy"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b63",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b63",
+        "published": "2026-12-01T10:45:29Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b63",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b94",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b94",
+        "published": "2026-12-01T08:40:32Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b94",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b62",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b62",
+        "published": "2026-12-01T05:03:42Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b62",
+        "repo": "yugabyte/yugabyte-db"
+      }
+    ],
+    "errors": 0
+  },
+  {
     "date": "2026-12-01",
     "count": 22,
     "signals": [

@@ -6,8 +6,52 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 12:31:08 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:38:27 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-02（37 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-02</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp b12911 — https://github.com/ggml-org/llama.cpp/releases/tag/b12911
+TiDB v26.9.0 — https://github.com/pingcap/tidb/releases/tag/v26.9.0
+llama.cpp b12910 — https://github.com/ggml-org/llama.cpp/releases/tag/b12910
+Argo CD v3.6.4: chore: bump version to 3.6.4 on release-3.6 branch (#31418) — https://github.com/argoproj/argo-cd/releases/tag/v3.6.4
+llama.cpp b12909 — https://github.com/ggml-org/llama.cpp/releases/tag/b12909
+llama.cpp b12907 — https://github.com/ggml-org/llama.cpp/releases/tag/b12907
+Argo CD v3.5.10 — https://github.com/argoproj/argo-cd/releases/tag/v3.5.10
+Argo CD v3.4.16 — https://github.com/argoproj/argo-cd/releases/tag/v3.4.16
+llama.cpp b12905 — https://github.com/ggml-org/llama.cpp/releases/tag/b12905
+llama.cpp b12904 — https://github.com/ggml-org/llama.cpp/releases/tag/b12904
+llama.cpp b12903 — https://github.com/ggml-org/llama.cpp/releases/tag/b12903
+llama.cpp b12902 — https://github.com/ggml-org/llama.cpp/releases/tag/b12902
+YugabyteDB 2026.2.0.0-b55 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b55
+vLLM v0.35.0rc0 — https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0
+Apache Flink release-2.3.1 — https://github.com/apache/flink/releases/tag/release-2.3.1
+Apache Flink release-1.20.6 — https://github.com/apache/flink/releases/tag/release-1.20.6
+HashiCorp Consul v2.1.1 — https://github.com/hashicorp/consul/releases/tag/v2.1.1
+YugabyteDB 2026.2.0.0-b54 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b54
+ClickHouse v26.9.43.13-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.43.13-stable
+Mermaid @mermaid-js/tiny@12.4.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Ftiny%4012.4.1
+Mermaid mermaid@12.4.1 — https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.1
+YugabyteDB 2026.1.4.0-b95 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b95
+ClickHouse v26.8.52.10-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.52.10-lts
+Prometheus v0.317.0-rc.0 — https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.0
+Prometheus 3.17.0-rc.0 / 2026-11-30 — https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0
+llama.cpp b12912: metal : detect Neural Accelerators without hardcoding chips (#33272) — https://github.com/ggml-org/llama.cpp/releases/tag/b12912
+ClickHouse v26.3.77.6-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.77.6-lts
+Qdrant v1.20.3 — https://github.com/qdrant/qdrant/releases/tag/v1.20.3
+llama.cpp b12901: server: background tasks for the built-in shell tool (#33391) — https://github.com/ggml-org/llama.cpp/releases/tag/b12901
+ClickHouse v26.11.7.10-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.7.10-stable
+YugabyteDB 2025.2.10.0-b64 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b64
+YugabyteDB 2025.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE
+Jenkins 2.593 — https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.593
+Trivy v0.77.0 — https://github.com/aquasecurity/trivy/releases/tag/v0.77.0
+YugabyteDB 2025.2.10.0-b63 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b63
+YugabyteDB 2026.1.4.0-b94 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b94
+YugabyteDB 2025.2.10.0-b62 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b62</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-01（22 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-01</link>
