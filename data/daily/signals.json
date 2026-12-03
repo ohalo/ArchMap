@@ -1,5 +1,512 @@
 [
   {
+    "date": "2026-12-03",
+    "count": 50,
+    "signals": [
+      {
+        "id": "llama-cpp-b12935",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12935",
+        "published": "2026-12-03T01:40:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12935",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12934",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12934",
+        "published": "2026-12-03T01:24:39Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12934",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12932",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12932",
+        "published": "2026-12-03T01:07:19Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12932",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "cockroachdb-v26.2.13: parser: support LIKE operators in OPERATOR() syntax",
+        "toolId": "cockroachdb",
+        "toolName": "CockroachDB",
+        "domain": "database",
+        "version": "v26.2.13: parser: support LIKE operators in OPERATOR() syntax",
+        "published": "2026-12-02T23:45:12Z",
+        "url": "https://github.com/cockroachdb/cockroach/releases/tag/v26.2.13",
+        "repo": "cockroachdb/cockroach"
+      },
+      {
+        "id": "cockroachdb-v25.4.22: parser: support LIKE operators in OPERATOR() syntax",
+        "toolId": "cockroachdb",
+        "toolName": "CockroachDB",
+        "domain": "database",
+        "version": "v25.4.22: parser: support LIKE operators in OPERATOR() syntax",
+        "published": "2026-12-02T23:31:01Z",
+        "url": "https://github.com/cockroachdb/cockroach/releases/tag/v25.4.22",
+        "repo": "cockroachdb/cockroach"
+      },
+      {
+        "id": "auto-sentry-scraps@0.8.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "scraps@0.8.0",
+        "published": "2026-12-02T23:11:06Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/scraps%400.8.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK ce0a03aeed7d2c9a4cef293258db256a042bedb1",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK ce0a03aeed7d2c9a4cef293258db256a042bedb1",
+        "published": "2026-12-02T22:52:15Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-ce0a03aeed7d2c9a4cef293258db256a042bedb1",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "rocksdb-RocksDB 11.12",
+        "toolId": "rocksdb",
+        "toolName": "RocksDB",
+        "domain": "database",
+        "version": "RocksDB 11.12",
+        "published": "2026-12-02T22:36:45Z",
+        "url": "https://github.com/meta/rocksdb/releases/tag/v11.12",
+        "repo": "facebook/rocksdb"
+      },
+      {
+        "id": "auto-sentry-scraps@0.7.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "scraps@0.7.0",
+        "published": "2026-12-02T21:55:07Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/scraps%400.7.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 64ca18d5ec8bf197b5abc60872dffc7d7b9c301d",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 64ca18d5ec8bf197b5abc60872dffc7d7b9c301d",
+        "published": "2026-12-02T21:51:03Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-64ca18d5ec8bf197b5abc60872dffc7d7b9c301d",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "llama-cpp-b12931",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12931",
+        "published": "2026-12-02T21:26:40Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12931",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "drawio-v32.8.0",
+        "toolId": "drawio",
+        "toolName": "draw.io / diagrams.net",
+        "domain": "productivity",
+        "version": "v32.8.0",
+        "published": "2026-12-02T20:41:16Z",
+        "url": "https://github.com/jgraph/drawio/releases/tag/v32.8.0",
+        "repo": "jgraph/drawio"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b98",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b98",
+        "published": "2026-12-02T19:51:39Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b98",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b1",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b1",
+        "published": "2026-12-02T19:33:13Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b1",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b12930",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12930",
+        "published": "2026-12-02T18:35:50Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12930",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b70",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b70",
+        "published": "2026-12-02T18:20:15Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b70",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b12929",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12929",
+        "published": "2026-12-02T18:14:38Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12929",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12928",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12928",
+        "published": "2026-12-02T17:52:02Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12928",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "rocksdb-RocksDB 11.14.0",
+        "toolId": "rocksdb",
+        "toolName": "RocksDB",
+        "domain": "database",
+        "version": "RocksDB 11.14.0",
+        "published": "2026-12-02T17:10:46Z",
+        "url": "https://github.com/meta/rocksdb/releases/tag/v11.14.0",
+        "repo": "facebook/rocksdb"
+      },
+      {
+        "id": "clickhouse-Release v26.9.44.6-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.44.6-stable",
+        "published": "2026-12-02T16:48:33Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.44.6-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "haproxy-v3.6-dev0",
+        "toolId": "haproxy",
+        "toolName": "HAProxy",
+        "domain": "traffic",
+        "version": "v3.6-dev0",
+        "published": "2026-12-02T15:36:16Z",
+        "url": "https://github.com/haproxy/haproxy/releases/tag/v3.6-dev0",
+        "repo": "haproxy/haproxy"
+      },
+      {
+        "id": "istio-Istio 1.32.1",
+        "toolId": "istio",
+        "toolName": "Istio",
+        "domain": "governance",
+        "version": "Istio 1.32.1",
+        "published": "2026-12-02T15:26:36Z",
+        "url": "https://github.com/istio/istio/releases/tag/1.32.1",
+        "repo": "istio/istio"
+      },
+      {
+        "id": "istio-Istio 1.31.5",
+        "toolId": "istio",
+        "toolName": "Istio",
+        "domain": "governance",
+        "version": "Istio 1.31.5",
+        "published": "2026-12-02T15:26:18Z",
+        "url": "https://github.com/istio/istio/releases/tag/1.31.5",
+        "repo": "istio/istio"
+      },
+      {
+        "id": "istio-Istio 1.30.9",
+        "toolId": "istio",
+        "toolName": "Istio",
+        "domain": "governance",
+        "version": "Istio 1.30.9",
+        "published": "2026-12-02T15:25:57Z",
+        "url": "https://github.com/istio/istio/releases/tag/1.30.9",
+        "repo": "istio/istio"
+      },
+      {
+        "id": "haproxy-v3.5.0",
+        "toolId": "haproxy",
+        "toolName": "HAProxy",
+        "domain": "traffic",
+        "version": "v3.5.0",
+        "published": "2026-12-02T15:18:55Z",
+        "url": "https://github.com/haproxy/haproxy/releases/tag/v3.5.0",
+        "repo": "haproxy/haproxy"
+      },
+      {
+        "id": "clickhouse-Release v26.8.53.10-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.53.10-lts",
+        "published": "2026-12-02T15:15:24Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.53.10-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "vscode-1.149.0",
+        "toolId": "vscode",
+        "toolName": "Visual Studio Code",
+        "domain": "productivity",
+        "version": "1.149.0",
+        "published": "2026-12-02T14:32:49Z",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.149.0",
+        "repo": "microsoft/vscode"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b69",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b69",
+        "published": "2026-12-02T14:32:02Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b69",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "nats-Release v2.14.11-RC.2",
+        "toolId": "nats",
+        "toolName": "NATS",
+        "domain": "stream",
+        "version": "v2.14.11-RC.2",
+        "published": "2026-12-02T14:14:47Z",
+        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.14.11-RC.2",
+        "repo": "nats-io/nats-server"
+      },
+      {
+        "id": "clickhouse-Release v26.11.8.18-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.8.18-stable",
+        "published": "2026-12-02T14:13:22Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.8.18-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b12927",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12927",
+        "published": "2026-12-02T14:11:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12927",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "nats-Release v2.15.4-RC.2",
+        "toolId": "nats",
+        "toolName": "NATS",
+        "domain": "stream",
+        "version": "v2.15.4-RC.2",
+        "published": "2026-12-02T14:05:41Z",
+        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.15.4-RC.2",
+        "repo": "nats-io/nats-server"
+      },
+      {
+        "id": "terraform-v1.17.3",
+        "toolId": "terraform",
+        "toolName": "Terraform",
+        "domain": "cloud",
+        "version": "v1.17.3",
+        "published": "2026-12-02T13:43:10Z",
+        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+        "repo": "hashicorp/terraform"
+      },
+      {
+        "id": "llama-cpp-b12926",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12926",
+        "published": "2026-12-02T13:25:51Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12926",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "pulumi-v3.279.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "v3.279.0",
+        "published": "2026-12-02T13:25:02Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/v3.279.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "clickhouse-Release v26.10.19.24-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.19.24-stable",
+        "published": "2026-12-02T13:14:10Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.19.24-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "cockroachdb-v24.3.38: build: backport Go idna fix for CVE-2026-39821",
+        "toolId": "cockroachdb",
+        "toolName": "CockroachDB",
+        "domain": "database",
+        "version": "v24.3.38: build: backport Go idna fix for CVE-2026-39821",
+        "published": "2026-12-02T12:00:18Z",
+        "url": "https://github.com/cockroachdb/cockroach/releases/tag/v24.3.38",
+        "repo": "cockroachdb/cockroach"
+      },
+      {
+        "id": "django-5.2.20",
+        "toolId": "django",
+        "toolName": "Django",
+        "domain": "compute",
+        "version": "5.2.20",
+        "published": "2026-12-02T11:50:11Z",
+        "url": "https://github.com/django/django/releases/tag/5.2.20",
+        "repo": "django/django"
+      },
+      {
+        "id": "django-6.0.11",
+        "toolId": "django",
+        "toolName": "Django",
+        "domain": "compute",
+        "version": "6.0.11",
+        "published": "2026-12-02T11:41:21Z",
+        "url": "https://github.com/django/django/releases/tag/6.0.11",
+        "repo": "django/django"
+      },
+      {
+        "id": "django-6.1.4",
+        "toolId": "django",
+        "toolName": "Django",
+        "domain": "compute",
+        "version": "6.1.4",
+        "published": "2026-12-02T11:34:38Z",
+        "url": "https://github.com/django/django/releases/tag/6.1.4",
+        "repo": "django/django"
+      },
+      {
+        "id": "llama-cpp-b12936",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12936",
+        "published": "2026-12-02T11:11:27Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12936",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b57",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b57",
+        "published": "2026-12-02T10:48:16Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b57",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b97",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b97",
+        "published": "2026-12-02T09:56:45Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b97",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b68",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b68",
+        "published": "2026-12-02T09:42:21Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b68",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "pulumi-sdk/v3.279.0: stop engine from hanging when resource fails (#25842)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "sdk/v3.279.0: stop engine from hanging when resource fails (#25842)",
+        "published": "2026-12-02T09:21:57Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.279.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "pulumi-pkg/v3.279.0: stop engine from hanging when resource fails (#25842)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "pkg/v3.279.0: stop engine from hanging when resource fails (#25842)",
+        "published": "2026-12-02T09:21:57Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.279.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b67",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b67",
+        "published": "2026-12-02T06:43:12Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b67",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "tidb-v8.5.4-20261202-b7eaa47",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.4-20261202-b7eaa47",
+        "published": "2026-12-02T06:38:14Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261202-b7eaa47",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "cockroachdb-v25.2.30: parser: support LIKE operators in OPERATOR() syntax",
+        "toolId": "cockroachdb",
+        "toolName": "CockroachDB",
+        "domain": "database",
+        "version": "v25.2.30: parser: support LIKE operators in OPERATOR() syntax",
+        "published": "2026-12-01T21:23:25Z",
+        "url": "https://github.com/cockroachdb/cockroach/releases/tag/v25.2.30",
+        "repo": "cockroachdb/cockroach"
+      },
+      {
+        "id": "cockroachdb-v24.1.35: batcheval: clear stale IgnoredSeqNums when PushTxn forwards the epoch",
+        "toolId": "cockroachdb",
+        "toolName": "CockroachDB",
+        "domain": "database",
+        "version": "v24.1.35: batcheval: clear stale IgnoredSeqNums when PushTxn forwards the epoch",
+        "published": "2026-12-01T21:17:51Z",
+        "url": "https://github.com/cockroachdb/cockroach/releases/tag/v24.1.35",
+        "repo": "cockroachdb/cockroach"
+      }
+    ],
+    "errors": 0
+  },
+  {
     "date": "2026-12-02",
     "count": 37,
     "signals": [

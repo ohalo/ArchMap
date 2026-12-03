@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 15:46:17 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:01:06 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-03（50 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-03</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp b12935 — https://github.com/ggml-org/llama.cpp/releases/tag/b12935
+llama.cpp b12934 — https://github.com/ggml-org/llama.cpp/releases/tag/b12934
+llama.cpp b12932 — https://github.com/ggml-org/llama.cpp/releases/tag/b12932
+CockroachDB v26.2.13: parser: support LIKE operators in OPERATOR() syntax — https://github.com/cockroachdb/cockroach/releases/tag/v26.2.13
+CockroachDB v25.4.22: parser: support LIKE operators in OPERATOR() syntax — https://github.com/cockroachdb/cockroach/releases/tag/v25.4.22
+sentry scraps@0.8.0 — https://github.com/getsentry/sentry/releases/tag/scraps%400.8.0
+Fluent Bit Experimental browser SDK ce0a03aeed7d2c9a4cef293258db256a042bedb1 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-ce0a03aeed7d2c9a4cef293258db256a042bedb1
+RocksDB RocksDB 11.12 — https://github.com/meta/rocksdb/releases/tag/v11.12
+sentry scraps@0.7.0 — https://github.com/getsentry/sentry/releases/tag/scraps%400.7.0
+Fluent Bit Experimental browser SDK 64ca18d5ec8bf197b5abc60872dffc7d7b9c301d — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-64ca18d5ec8bf197b5abc60872dffc7d7b9c301d
+llama.cpp b12931 — https://github.com/ggml-org/llama.cpp/releases/tag/b12931
+draw.io / diagrams.net v32.8.0 — https://github.com/jgraph/drawio/releases/tag/v32.8.0
+YugabyteDB 2026.1.4.0-b98 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b98
+YugabyteDB 2026.2.1.0-b1 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b1
+llama.cpp b12930 — https://github.com/ggml-org/llama.cpp/releases/tag/b12930
+YugabyteDB 2025.2.10.0-b70 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b70
+llama.cpp b12929 — https://github.com/ggml-org/llama.cpp/releases/tag/b12929
+llama.cpp b12928 — https://github.com/ggml-org/llama.cpp/releases/tag/b12928
+RocksDB RocksDB 11.14.0 — https://github.com/meta/rocksdb/releases/tag/v11.14.0
+ClickHouse v26.9.44.6-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.44.6-stable
+HAProxy v3.6-dev0 — https://github.com/haproxy/haproxy/releases/tag/v3.6-dev0
+Istio Istio 1.32.1 — https://github.com/istio/istio/releases/tag/1.32.1
+Istio Istio 1.31.5 — https://github.com/istio/istio/releases/tag/1.31.5
+Istio Istio 1.30.9 — https://github.com/istio/istio/releases/tag/1.30.9
+HAProxy v3.5.0 — https://github.com/haproxy/haproxy/releases/tag/v3.5.0
+ClickHouse v26.8.53.10-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.53.10-lts
+Visual Studio Code 1.149.0 — https://github.com/microsoft/vscode/releases/tag/1.149.0
+YugabyteDB 2025.2.10.0-b69 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b69
+NATS v2.14.11-RC.2 — https://github.com/nats-io/nats-server/releases/tag/v2.14.11-RC.2
+ClickHouse v26.11.8.18-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.8.18-stable
+llama.cpp b12927 — https://github.com/ggml-org/llama.cpp/releases/tag/b12927
+NATS v2.15.4-RC.2 — https://github.com/nats-io/nats-server/releases/tag/v2.15.4-RC.2
+Terraform v1.17.3 — https://github.com/hashicorp/terraform/releases/tag/v1.17.3
+llama.cpp b12926 — https://github.com/ggml-org/llama.cpp/releases/tag/b12926
+Pulumi v3.279.0 — https://github.com/pulumi/pulumi/releases/tag/v3.279.0
+ClickHouse v26.10.19.24-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.19.24-stable
+CockroachDB v24.3.38: build: backport Go idna fix for CVE-2026-39821 — https://github.com/cockroachdb/cockroach/releases/tag/v24.3.38
+Django 5.2.20 — https://github.com/django/django/releases/tag/5.2.20
+Django 6.0.11 — https://github.com/django/django/releases/tag/6.0.11
+Django 6.1.4 — https://github.com/django/django/releases/tag/6.1.4
+llama.cpp b12936 — https://github.com/ggml-org/llama.cpp/releases/tag/b12936
+YugabyteDB 2026.2.0.0-b57 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b57
+YugabyteDB 2026.1.4.0-b97 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b97
+YugabyteDB 2025.2.10.0-b68 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b68
+Pulumi sdk/v3.279.0: stop engine from hanging when resource fails (#25842) — https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.279.0
+Pulumi pkg/v3.279.0: stop engine from hanging when resource fails (#25842) — https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.279.0
+YugabyteDB 2025.2.10.0-b67 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b67
+TiDB v8.5.4-20261202-b7eaa47 — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261202-b7eaa47
+CockroachDB v25.2.30: parser: support LIKE operators in OPERATOR() syntax — https://github.com/cockroachdb/cockroach/releases/tag/v25.2.30
+CockroachDB v24.1.35: batcheval: clear stale IgnoredSeqNums when PushTxn forwards the epoch — https://github.com/cockroachdb/cockroach/releases/tag/v24.1.35</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-02（37 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-02</link>
