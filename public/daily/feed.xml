@@ -6,8 +6,38 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 10:01:06 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:59:44 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-04（23 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-04</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Ollama v0.40.21-rc0 — https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0
+TiDB v8.5.8-20261204-2541795 — https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261204-2541795
+Ollama v0.40.20-rc3 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3
+YugabyteDB 2025.2.10.0-b73 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b73
+YugabyteDB 2026.1.4.0-b101 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b101
+YugabyteDB 2026.2.1.0-b4 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b4
+Ollama v0.40.20-rc2 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2
+Cosign v2.6.6 — https://github.com/sigstore/cosign/releases/tag/v2.6.6
+Prometheus 3.13.6 / 2026-12-02 — https://github.com/prometheus/prometheus/releases/tag/v3.13.6
+YugabyteDB 2026.2.1.0-b3 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b3
+YugabyteDB 2026.1.4.0-b100 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b100
+Prometheus v0.313.6 — https://github.com/prometheus/prometheus/releases/tag/v0.313.6
+YugabyteDB 2025.2.10.0-b72 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b72
+YugabyteDB 2026.1.4.0-b99 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b99
+YugabyteDB 2026.2.1.0-b2 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b2
+TiDB v8.5.4-20261203-ee39593: executor, planner: preserve string extrema during MV re — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261203-ee39593
+Ollama v0.40.20-rc1 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1
+Mermaid @mermaid-js/shared@13.0.0-alpha.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-alpha.1
+Mermaid @mermaid-js/plugin-math@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-alpha.4
+Mermaid @mermaid-js/plugin-interactions@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-alpha.4
+Mermaid @mermaid-js/plugin-icons@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0-alpha.4
+Mermaid @mermaid-js/plugin-hand-drawn@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-hand-drawn%4013.0.0-alpha.4
+Mermaid @mermaid-js/plugin-autoload@13.0.0-alpha.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-autoload%4013.0.0-alpha.1</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-03（50 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-03</link>

@@ -1,5 +1,242 @@
 [
   {
+    "date": "2026-12-04",
+    "count": 23,
+    "signals": [
+      {
+        "id": "ollama-v0.40.21-rc0",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.21-rc0",
+        "published": "2026-12-04T00:29:06Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "tidb-v8.5.8-20261204-2541795",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.8-20261204-2541795",
+        "published": "2026-12-03T20:39:46Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261204-2541795",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "ollama-v0.40.20-rc3",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.20-rc3",
+        "published": "2026-12-03T19:31:14Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b73",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b73",
+        "published": "2026-12-03T19:27:04Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b73",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b101",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b101",
+        "published": "2026-12-03T19:27:01Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b101",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b4",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b4",
+        "published": "2026-12-03T19:27:00Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b4",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "ollama-v0.40.20-rc2",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.20-rc2",
+        "published": "2026-12-03T16:46:00Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "cosign-v2.6.6",
+        "toolId": "cosign",
+        "toolName": "Cosign",
+        "domain": "security",
+        "version": "v2.6.6",
+        "published": "2026-12-03T15:47:56Z",
+        "url": "https://github.com/sigstore/cosign/releases/tag/v2.6.6",
+        "repo": "sigstore/cosign"
+      },
+      {
+        "id": "prometheus-3.13.6 / 2026-12-02",
+        "toolId": "prometheus",
+        "toolName": "Prometheus",
+        "domain": "observability",
+        "version": "3.13.6 / 2026-12-02",
+        "published": "2026-12-03T09:50:22Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
+        "repo": "prometheus/prometheus"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b3",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b3",
+        "published": "2026-12-03T08:08:21Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b3",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b100",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b100",
+        "published": "2026-12-03T08:08:13Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b100",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "prometheus-v0.313.6",
+        "toolId": "prometheus",
+        "toolName": "Prometheus",
+        "domain": "observability",
+        "version": "v0.313.6",
+        "published": "2026-12-03T07:47:59Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.6",
+        "repo": "prometheus/prometheus"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b72",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b72",
+        "published": "2026-12-03T06:38:45Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b72",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b99",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b99",
+        "published": "2026-12-03T02:13:32Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b99",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b2",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b2",
+        "published": "2026-12-03T02:13:25Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b2",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "tidb-v8.5.4-20261203-ee39593: executor, planner: preserve string extrema during MV refresh (#74046)",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.4-20261203-ee39593: executor, planner: preserve string extrema during MV re",
+        "published": "2026-12-03T01:14:13Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261203-ee39593",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "ollama-v0.40.20-rc1",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.20-rc1",
+        "published": "2026-12-02T02:51:56Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "mermaid-@mermaid-js/shared@13.0.0-alpha.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/shared@13.0.0-alpha.1",
+        "published": "2026-11-26T11:47:41Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-alpha.1",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-math@13.0.0-alpha.4",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-math@13.0.0-alpha.4",
+        "published": "2026-11-26T11:47:41Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-alpha.4",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-interactions@13.0.0-alpha.4",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-interactions@13.0.0-alpha.4",
+        "published": "2026-11-26T11:47:41Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-alpha.4",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-icons@13.0.0-alpha.4",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-icons@13.0.0-alpha.4",
+        "published": "2026-11-26T11:47:41Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0-alpha.4",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-hand-drawn@13.0.0-alpha.4",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-hand-drawn@13.0.0-alpha.4",
+        "published": "2026-11-26T11:47:41Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-hand-drawn%4013.0.0-alpha.4",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-autoload@13.0.0-alpha.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-autoload@13.0.0-alpha.1",
+        "published": "2026-11-26T11:47:41Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-autoload%4013.0.0-alpha.1",
+        "repo": "mermaid-js/mermaid"
+      }
+    ],
+    "errors": 71
+  },
+  {
     "date": "2026-12-03",
     "count": 50,
     "signals": [
