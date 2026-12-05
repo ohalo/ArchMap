@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-04T02:59:44.693217+00:00",
+  "lastRun": "2026-12-05T01:26:02.991211+00:00",
   "reposTotal": 145,
-  "reposFetched": 74,
+  "reposFetched": 116,
   "errors": [
     {
       "repo": "alibaba/arthas",
@@ -37,31 +37,19 @@
     },
     {
       "repo": "apache/cassandra",
-      "error": "<urlopen error timed out>"
+      "error": "The read operation timed out"
     },
     {
       "repo": "apache/dolphinscheduler",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/doris",
-      "error": "<urlopen error timed out>"
+      "error": "The read operation timed out"
     },
     {
       "repo": "apache/druid",
-      "error": "<urlopen error timed out>"
+      "error": "The read operation timed out"
     },
     {
       "repo": "apache/dubbo",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/flink",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/hadoop",
-      "error": "<urlopen error timed out>"
+      "error": "The read operation timed out"
     },
     {
       "repo": "apache/hbase",
@@ -81,6 +69,18 @@
     },
     {
       "repo": "apache/parquet-java",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/pulsar",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/rocketmq",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/skywalking",
       "error": "<urlopen error timed out>"
     }
   ],

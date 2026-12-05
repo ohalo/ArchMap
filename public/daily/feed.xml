@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 10:59:44 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:26:02 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-05（59 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-05</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp b13002 — https://github.com/ggml-org/llama.cpp/releases/tag/b13002
+llama.cpp b13001 — https://github.com/ggml-org/llama.cpp/releases/tag/b13001
+llama.cpp b13000 — https://github.com/ggml-org/llama.cpp/releases/tag/b13000
+llama.cpp b12999 — https://github.com/ggml-org/llama.cpp/releases/tag/b12999
+llama.cpp b12997 — https://github.com/ggml-org/llama.cpp/releases/tag/b12997
+Delta Lake v4.5.0rc1 — https://github.com/delta-io/delta/releases/tag/v4.5.0rc1
+SQLite version-3.53.7: Version 3.53.7 — https://github.com/sqlite/sqlite/releases/tag/version-3.53.7
+Dagster 1.13.32 (core) / 0.29.32 (libraries) — https://github.com/dagster-io/dagster/releases/tag/1.13.32
+llama.cpp b12995 — https://github.com/ggml-org/llama.cpp/releases/tag/b12995
+Weaviate v1.41.1 - HFresh queues naming Fix, Module BaseURL validation Fix, Reference han — https://github.com/weaviate/weaviate/releases/tag/v1.41.1
+YugabyteDB 2025.2.10.0-b78 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b78
+YugabyteDB 2026.2.1.0-b7 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b7
+llama.cpp b12994 — https://github.com/ggml-org/llama.cpp/releases/tag/b12994
+Mermaid @mermaid-js/shared@13.0.0-beta.2 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.2
+Mermaid @mermaid-js/plugin-math@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.5
+Mermaid @mermaid-js/plugin-interactions@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.5
+Mermaid @mermaid-js/plugin-icons@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0-beta.5
+Mermaid @mermaid-js/plugin-html-labels@13.0.0-beta.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-html-labels%4013.0.0-beta.1
+Mermaid @mermaid-js/plugin-hand-drawn@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-hand-drawn%4013.0.0-beta.5
+Mermaid @mermaid-js/plugin-autoload@13.0.0-beta.2 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-autoload%4013.0.0-beta.2
+Mermaid @mermaid-js/layout-elk@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flayout-elk%4013.0.0-beta.5
+Mermaid @mermaid-js/language-service-monaco@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flanguage-service-monaco%4013.0.0-beta.5
+Mermaid @mermaid-js/language-service-codemirror@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flanguage-service-codemirror%4013.0.0-beta.5
+vLLM v0.35.0rc1 — https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1
+ClickHouse v26.9.46.12-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.46.12-stable
+llama.cpp b12992 — https://github.com/ggml-org/llama.cpp/releases/tag/b12992
+Weaviate v1.40.10 - HFresh queues naming Fix — https://github.com/weaviate/weaviate/releases/tag/v1.40.10
+llama.cpp b12991 — https://github.com/ggml-org/llama.cpp/releases/tag/b12991
+Kubernetes v1.38.0-rc.0 — https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0
+Redis 8.12.1 — https://github.com/redis/redis/releases/tag/8.12.1
+Redis 8.10.4 — https://github.com/redis/redis/releases/tag/8.10.4
+Redis 8.8.5 — https://github.com/redis/redis/releases/tag/8.8.5
+Redis 8.4.9 — https://github.com/redis/redis/releases/tag/8.4.9
+Redis 8.6.9 — https://github.com/redis/redis/releases/tag/8.6.9
+YugabyteDB 2026.1.4.0-b103 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b103
+Redis 8.2.12 — https://github.com/redis/redis/releases/tag/8.2.12
+Linkerd edge-26.12.1 — https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.1
+ClickHouse v26.8.55.16-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.55.16-lts
+YugabyteDB 2025.2.10.0-b77 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b77
+ClickHouse v26.11.10.7-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.10.7-stable
+Kubernetes v1.39.0-alpha.0 — https://github.com/kubernetes/kubernetes/releases/tag/v1.39.0-alpha.0
+ClickHouse v26.10.21.9-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.21.9-stable
+YugabyteDB 2026.2.1.0-b6 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b6
+llama.cpp v1.1.1 — https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1
+Weaviate v1.40.9 - Module BaseURL validation Fix, Reference handling related Fixes — https://github.com/weaviate/weaviate/releases/tag/v1.40.9
+YugabyteDB 2026.2.0.0-b58 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b58
+Ollama v0.40.21 — https://github.com/ollama/ollama/releases/tag/v0.40.21
+YugabyteDB 2026.1.4.0-b102 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b102
+YugabyteDB 2026.2.1.0-b5 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b5
+TiDB v26.3.28 — https://github.com/pingcap/tidb/releases/tag/v26.3.28</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-04（23 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-04</link>

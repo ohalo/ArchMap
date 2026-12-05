@@ -1,5 +1,602 @@
 [
   {
+    "date": "2026-12-05",
+    "count": 59,
+    "signals": [
+      {
+        "id": "llama-cpp-b13002",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13002",
+        "published": "2026-12-04T23:39:55Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13002",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13001",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13001",
+        "published": "2026-12-04T23:10:12Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13001",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13000",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13000",
+        "published": "2026-12-04T21:58:20Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13000",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12999",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12999",
+        "published": "2026-12-04T21:43:14Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12999",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b12997",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12997",
+        "published": "2026-12-04T21:26:14Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12997",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "delta-lake-v4.5.0rc1",
+        "toolId": "delta-lake",
+        "toolName": "Delta Lake",
+        "domain": "data-ai",
+        "version": "v4.5.0rc1",
+        "published": "2026-12-04T21:04:39Z",
+        "url": "https://github.com/delta-io/delta/releases/tag/v4.5.0rc1",
+        "repo": "delta-io/delta"
+      },
+      {
+        "id": "sqlite-version-3.53.7: Version 3.53.7",
+        "toolId": "sqlite",
+        "toolName": "SQLite",
+        "domain": "database",
+        "version": "version-3.53.7: Version 3.53.7",
+        "published": "2026-12-04T21:01:11Z",
+        "url": "https://github.com/sqlite/sqlite/releases/tag/version-3.53.7",
+        "repo": "sqlite/sqlite"
+      },
+      {
+        "id": "dagster-1.13.32 (core) / 0.29.32 (libraries)",
+        "toolId": "dagster",
+        "toolName": "Dagster",
+        "domain": "data-ai",
+        "version": "1.13.32 (core) / 0.29.32 (libraries)",
+        "published": "2026-12-04T20:38:45Z",
+        "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.32",
+        "repo": "dagster-io/dagster"
+      },
+      {
+        "id": "llama-cpp-b12995",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12995",
+        "published": "2026-12-04T20:17:06Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12995",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "weaviate-v1.41.1 - HFresh queues naming Fix, Module BaseURL validation Fix, Reference handling related Fixes",
+        "toolId": "weaviate",
+        "toolName": "Weaviate",
+        "domain": "database",
+        "version": "v1.41.1 - HFresh queues naming Fix, Module BaseURL validation Fix, Reference han",
+        "published": "2026-12-04T20:05:48Z",
+        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.41.1",
+        "repo": "weaviate/weaviate"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b78",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b78",
+        "published": "2026-12-04T20:01:38Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b78",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b7",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b7",
+        "published": "2026-12-04T20:01:17Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b7",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b12994",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12994",
+        "published": "2026-12-04T18:53:10Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12994",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "mermaid-@mermaid-js/shared@13.0.0-beta.2",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/shared@13.0.0-beta.2",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.2",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-math@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-math@13.0.0-beta.5",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-interactions@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-interactions@13.0.0-beta.5",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-icons@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-icons@13.0.0-beta.5",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-html-labels@13.0.0-beta.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-html-labels@13.0.0-beta.1",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-html-labels%4013.0.0-beta.1",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-hand-drawn@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-hand-drawn@13.0.0-beta.5",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-hand-drawn%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-autoload@13.0.0-beta.2",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-autoload@13.0.0-beta.2",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-autoload%4013.0.0-beta.2",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/layout-elk@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/layout-elk@13.0.0-beta.5",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flayout-elk%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/language-service-monaco@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/language-service-monaco@13.0.0-beta.5",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flanguage-service-monaco%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/language-service-codemirror@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/language-service-codemirror@13.0.0-beta.5",
+        "published": "2026-12-04T17:46:07Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flanguage-service-codemirror%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "vllm-v0.35.0rc1",
+        "toolId": "vllm",
+        "toolName": "vLLM",
+        "domain": "data-ai",
+        "version": "v0.35.0rc1",
+        "published": "2026-12-04T17:25:36Z",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "id": "clickhouse-Release v26.9.46.12-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.46.12-stable",
+        "published": "2026-12-04T17:14:44Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.46.12-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b12992",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12992",
+        "published": "2026-12-04T16:47:06Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12992",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "weaviate-v1.40.10 - HFresh queues naming Fix",
+        "toolId": "weaviate",
+        "toolName": "Weaviate",
+        "domain": "database",
+        "version": "v1.40.10 - HFresh queues naming Fix",
+        "published": "2026-12-04T16:45:47Z",
+        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.40.10",
+        "repo": "weaviate/weaviate"
+      },
+      {
+        "id": "llama-cpp-b12991",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b12991",
+        "published": "2026-12-04T16:26:00Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12991",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "kubernetes-v1.38.0-rc.0",
+        "toolId": "kubernetes",
+        "toolName": "Kubernetes",
+        "domain": "cloud",
+        "version": "v1.38.0-rc.0",
+        "published": "2026-12-04T16:19:04Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0",
+        "repo": "kubernetes/kubernetes"
+      },
+      {
+        "id": "redis-8.12.1",
+        "toolId": "redis",
+        "toolName": "Redis",
+        "domain": "cache",
+        "version": "8.12.1",
+        "published": "2026-12-04T15:56:18Z",
+        "url": "https://github.com/redis/redis/releases/tag/8.12.1",
+        "repo": "redis/redis"
+      },
+      {
+        "id": "redis-8.10.4",
+        "toolId": "redis",
+        "toolName": "Redis",
+        "domain": "cache",
+        "version": "8.10.4",
+        "published": "2026-12-04T15:54:46Z",
+        "url": "https://github.com/redis/redis/releases/tag/8.10.4",
+        "repo": "redis/redis"
+      },
+      {
+        "id": "redis-8.8.5",
+        "toolId": "redis",
+        "toolName": "Redis",
+        "domain": "cache",
+        "version": "8.8.5",
+        "published": "2026-12-04T15:52:35Z",
+        "url": "https://github.com/redis/redis/releases/tag/8.8.5",
+        "repo": "redis/redis"
+      },
+      {
+        "id": "redis-8.4.9",
+        "toolId": "redis",
+        "toolName": "Redis",
+        "domain": "cache",
+        "version": "8.4.9",
+        "published": "2026-12-04T15:51:12Z",
+        "url": "https://github.com/redis/redis/releases/tag/8.4.9",
+        "repo": "redis/redis"
+      },
+      {
+        "id": "redis-8.6.9",
+        "toolId": "redis",
+        "toolName": "Redis",
+        "domain": "cache",
+        "version": "8.6.9",
+        "published": "2026-12-04T15:49:09Z",
+        "url": "https://github.com/redis/redis/releases/tag/8.6.9",
+        "repo": "redis/redis"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b103",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b103",
+        "published": "2026-12-04T15:46:34Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b103",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "redis-8.2.12",
+        "toolId": "redis",
+        "toolName": "Redis",
+        "domain": "cache",
+        "version": "8.2.12",
+        "published": "2026-12-04T15:36:46Z",
+        "url": "https://github.com/redis/redis/releases/tag/8.2.12",
+        "repo": "redis/redis"
+      },
+      {
+        "id": "linkerd-edge-26.12.1",
+        "toolId": "linkerd",
+        "toolName": "Linkerd",
+        "domain": "governance",
+        "version": "edge-26.12.1",
+        "published": "2026-12-04T15:33:06Z",
+        "url": "https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.1",
+        "repo": "linkerd/linkerd2"
+      },
+      {
+        "id": "clickhouse-Release v26.8.55.16-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.55.16-lts",
+        "published": "2026-12-04T15:20:23Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.55.16-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b77",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b77",
+        "published": "2026-12-04T15:16:43Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b77",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.11.10.7-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.10.7-stable",
+        "published": "2026-12-04T14:17:07Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.10.7-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "kubernetes-v1.39.0-alpha.0",
+        "toolId": "kubernetes",
+        "toolName": "Kubernetes",
+        "domain": "cloud",
+        "version": "v1.39.0-alpha.0",
+        "published": "2026-12-04T13:48:51Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.39.0-alpha.0",
+        "repo": "kubernetes/kubernetes"
+      },
+      {
+        "id": "clickhouse-Release v26.10.21.9-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.21.9-stable",
+        "published": "2026-12-04T13:08:36Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.21.9-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b6",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b6",
+        "published": "2026-12-04T11:35:44Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b6",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-v1.1.1",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "v1.1.1",
+        "published": "2026-12-04T08:27:51Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "weaviate-v1.40.9 - Module BaseURL validation Fix, Reference handling related Fixes",
+        "toolId": "weaviate",
+        "toolName": "Weaviate",
+        "domain": "database",
+        "version": "v1.40.9 - Module BaseURL validation Fix, Reference handling related Fixes",
+        "published": "2026-12-04T08:13:00Z",
+        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.40.9",
+        "repo": "weaviate/weaviate"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b58",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b58",
+        "published": "2026-12-04T06:19:55Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b58",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "ollama-v0.40.21",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.21",
+        "published": "2026-12-04T05:22:25Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b102",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b102",
+        "published": "2026-12-04T03:56:45Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b102",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b5",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b5",
+        "published": "2026-12-04T03:43:28Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b5",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "tidb-v26.3.28",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v26.3.28",
+        "published": "2026-12-04T03:42:36Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v26.3.28",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "delta-lake-dbi-20261204-dc7a18dd0",
+        "toolId": "delta-lake",
+        "toolName": "Delta Lake",
+        "domain": "data-ai",
+        "version": "dbi-20261204-dc7a18dd0",
+        "published": "2026-12-04T01:38:17Z",
+        "url": "https://github.com/delta-io/delta/releases/tag/dbi-20261204-dc7a18dd0",
+        "repo": "delta-io/delta"
+      },
+      {
+        "id": "clickhouse-Release v26.9.45.22-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.45.22-stable",
+        "published": "2026-12-03T16:42:16Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.45.22-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.8.54.12-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.54.12-lts",
+        "published": "2026-12-03T15:22:03Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.54.12-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.11.9.22-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.9.22-stable",
+        "published": "2026-12-03T14:11:58Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.9.22-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 3f825899ae8201721bc7f8ed96ab75da4b3802c5",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 3f825899ae8201721bc7f8ed96ab75da4b3802c5",
+        "published": "2026-12-03T13:39:02Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-3f825899ae8201721bc7f8ed96ab75da4b3802c5",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "clickhouse-Release v26.10.20.19-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.20.19-stable",
+        "published": "2026-12-03T13:11:44Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.20.19-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "fastapi-0.165.1",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.165.1",
+        "published": "2026-12-03T13:10:50Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.1",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "auto-sentry-scraps@0.9.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "scraps@0.9.0",
+        "published": "2026-12-03T12:08:38Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/scraps%400.9.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 56897ce0c2dbf7f36746be8f748def0b24712710",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 56897ce0c2dbf7f36746be8f748def0b24712710",
+        "published": "2026-12-03T02:27:46Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-56897ce0c2dbf7f36746be8f748def0b24712710",
+        "repo": "fluent/fluent-bit"
+      }
+    ],
+    "errors": 29
+  },
+  {
     "date": "2026-12-04",
     "count": 23,
     "signals": [
