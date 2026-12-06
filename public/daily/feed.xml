@@ -6,8 +6,51 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 09:26:02 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:25:37 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-06（36 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-06</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp b13023 — https://github.com/ggml-org/llama.cpp/releases/tag/b13023
+YugabyteDB 2026.1.4.0-b105 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b105
+llama.cpp b13019 — https://github.com/ggml-org/llama.cpp/releases/tag/b13019
+llama.cpp b13018 — https://github.com/ggml-org/llama.cpp/releases/tag/b13018
+llama.cpp b13017 — https://github.com/ggml-org/llama.cpp/releases/tag/b13017
+ClickHouse v26.9.47.10-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.47.10-stable
+Ollama v0.40.22 — https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0
+YugabyteDB 2026.2.0.0-b60 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b60
+llama.cpp b13016 — https://github.com/ggml-org/llama.cpp/releases/tag/b13016
+YugabyteDB 2.33.0.0-b132 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b132
+ClickHouse v26.8.56.12-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.56.12-lts
+llama.cpp b13015: model : apply control vectors in qwen4exp (#33786) — https://github.com/ggml-org/llama.cpp/releases/tag/b13015
+llama.cpp b13014 — https://github.com/ggml-org/llama.cpp/releases/tag/b13014
+ClickHouse v26.11.11.13-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.11.13-stable
+Apache Doris 4.2.0-rc05 — https://github.com/apache/doris/releases/tag/4.2.0-rc05
+Apache Airflow providers-trino/7.0.1rc1 — https://github.com/apache/airflow/releases/tag/providers-trino%2F7.0.1rc1
+Apache Airflow providers-standard/1.22.1rc1 — https://github.com/apache/airflow/releases/tag/providers-standard%2F1.22.1rc1
+Apache Airflow providers-snowflake/6.22.0rc1 — https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.0rc1
+Apache Airflow providers-openlineage/2.21.2rc1 — https://github.com/apache/airflow/releases/tag/providers-openlineage%2F2.21.2rc1
+Apache Airflow providers-openai/3.0.0rc1 — https://github.com/apache/airflow/releases/tag/providers-openai%2F3.0.0rc1
+Apache Airflow providers-odbc/4.13.2rc1 — https://github.com/apache/airflow/releases/tag/providers-odbc%2F4.13.2rc1
+Apache Airflow providers-mysql/6.8.1rc1 — https://github.com/apache/airflow/releases/tag/providers-mysql%2F6.8.1rc1
+Apache Airflow providers-modal/0.2.0rc1 — https://github.com/apache/airflow/releases/tag/providers-modal%2F0.2.0rc1
+llama.cpp b13013: mtmd: enforce no_realloc (#33377) — https://github.com/ggml-org/llama.cpp/releases/tag/b13013
+ClickHouse v26.10.22.17-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.22.17-stable
+FastAPI 0.165.2 — https://github.com/fastapi/fastapi/releases/tag/0.165.2
+llama.cpp b13012 — https://github.com/ggml-org/llama.cpp/releases/tag/b13012
+llama.cpp b13011: rpc : add rdma_cm setup path for IB and iWARP (#28494) — https://github.com/ggml-org/llama.cpp/releases/tag/b13011
+StarRocks 4.2.0 — https://github.com/StarRocks/starrocks/releases/tag/4.2.0
+YugabyteDB 2.33.0.0-b131 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b131
+Apache Airflow task-sdk/1.4.1rc1 — https://github.com/apache/airflow/releases/tag/task-sdk%2F1.4.1rc1
+Apache Airflow 3.4.1rc1 — https://github.com/apache/airflow/releases/tag/3.4.1rc1
+YugabyteDB 2.33.0.0-b130 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b130
+YugabyteDB 2026.2.1.0-b8 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b8
+CAS v8.1.0-RC4 — https://github.com/apereo/cas/releases/tag/v8.1.0-RC4
+ArangoDB v3.11.14.7 — https://github.com/arangodb/arangodb/releases/tag/v3.11.14.7</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-05（59 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-05</link>

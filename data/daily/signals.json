@@ -1,5 +1,372 @@
 [
   {
+    "date": "2026-12-06",
+    "count": 36,
+    "signals": [
+      {
+        "id": "llama-cpp-b13023",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13023",
+        "published": "2026-12-05T22:54:47Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b105",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b105",
+        "published": "2026-12-05T18:51:32Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b105",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b13019",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13019",
+        "published": "2026-12-05T18:31:01Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13018",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13018",
+        "published": "2026-12-05T18:12:52Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13017",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13017",
+        "published": "2026-12-05T17:46:40Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.9.47.10-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.47.10-stable",
+        "published": "2026-12-05T17:31:04Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.47.10-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "ollama-v0.40.22",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.22",
+        "published": "2026-12-05T16:41:42Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b60",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b60",
+        "published": "2026-12-05T16:29:07Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b60",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b13016",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13016",
+        "published": "2026-12-05T16:24:00Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b132",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b132",
+        "published": "2026-12-05T16:20:03Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b132",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.8.56.12-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.56.12-lts",
+        "published": "2026-12-05T15:47:10Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.56.12-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13015: model : apply control vectors in qwen4exp (#33786)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13015: model : apply control vectors in qwen4exp (#33786)",
+        "published": "2026-12-05T15:04:09Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13014",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13014",
+        "published": "2026-12-05T14:43:26Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13014",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.11.11.13-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.11.13-stable",
+        "published": "2026-12-05T14:27:58Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.11.13-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "apache-doris-4.2.0-rc05",
+        "toolId": "apache-doris",
+        "toolName": "Apache Doris",
+        "domain": "database",
+        "version": "4.2.0-rc05",
+        "published": "2026-12-05T14:27:38Z",
+        "url": "https://github.com/apache/doris/releases/tag/4.2.0-rc05",
+        "repo": "apache/doris"
+      },
+      {
+        "id": "airflow-providers-trino/7.0.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-trino/7.0.1rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-trino%2F7.0.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-standard/1.22.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-standard/1.22.1rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-standard%2F1.22.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-snowflake/6.22.0rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-snowflake/6.22.0rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.0rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-openlineage/2.21.2rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-openlineage/2.21.2rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-openlineage%2F2.21.2rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-openai/3.0.0rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-openai/3.0.0rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-openai%2F3.0.0rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-odbc/4.13.2rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-odbc/4.13.2rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-odbc%2F4.13.2rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-mysql/6.8.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-mysql/6.8.1rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-mysql%2F6.8.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-modal/0.2.0rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-modal/0.2.0rc1",
+        "published": "2026-12-05T14:03:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-modal%2F0.2.0rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "llama-cpp-b13013: mtmd: enforce no_realloc (#33377)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13013: mtmd: enforce no_realloc (#33377)",
+        "published": "2026-12-05T13:06:40Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13013",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.10.22.17-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.22.17-stable",
+        "published": "2026-12-05T13:02:40Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.22.17-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "fastapi-0.165.2",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.165.2",
+        "published": "2026-12-05T12:53:02Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "llama-cpp-b13012",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13012",
+        "published": "2026-12-05T11:06:10Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13012",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13011: rpc : add rdma_cm setup path for IB and iWARP (#28494)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13011: rpc : add rdma_cm setup path for IB and iWARP (#28494)",
+        "published": "2026-12-05T10:37:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13011",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "starrocks-4.2.0",
+        "toolId": "starrocks",
+        "toolName": "StarRocks",
+        "domain": "database",
+        "version": "4.2.0",
+        "published": "2026-12-05T08:36:50Z",
+        "url": "https://github.com/StarRocks/starrocks/releases/tag/4.2.0",
+        "repo": "starrocks/starrocks"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b131",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b131",
+        "published": "2026-12-05T07:45:41Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b131",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "airflow-task-sdk/1.4.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "task-sdk/1.4.1rc1",
+        "published": "2026-12-05T04:06:50Z",
+        "url": "https://github.com/apache/airflow/releases/tag/task-sdk%2F1.4.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-3.4.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "3.4.1rc1",
+        "published": "2026-12-05T04:06:45Z",
+        "url": "https://github.com/apache/airflow/releases/tag/3.4.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b130",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b130",
+        "published": "2026-12-05T03:02:07Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b130",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b8",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b8",
+        "published": "2026-12-04T23:16:51Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b8",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "cas-v8.1.0-RC4",
+        "toolId": "cas",
+        "toolName": "CAS",
+        "domain": "security",
+        "version": "v8.1.0-RC4",
+        "published": "2026-12-04T17:44:31Z",
+        "url": "https://github.com/apereo/cas/releases/tag/v8.1.0-RC4",
+        "repo": "apereo/cas"
+      },
+      {
+        "id": "arangodb-v3.11.14.7",
+        "toolId": "arangodb",
+        "toolName": "ArangoDB",
+        "domain": "database",
+        "version": "v3.11.14.7",
+        "published": "2026-12-04T15:25:00Z",
+        "url": "https://github.com/arangodb/arangodb/releases/tag/v3.11.14.7",
+        "repo": "arangodb/arangodb"
+      }
+    ],
+    "errors": 0
+  },
+  {
     "date": "2026-12-05",
     "count": 59,
     "signals": [
