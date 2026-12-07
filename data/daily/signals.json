@@ -1,5 +1,102 @@
 [
   {
+    "date": "2026-12-07",
+    "count": 9,
+    "signals": [
+      {
+        "id": "vllm-v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+        "toolId": "vllm",
+        "toolName": "vLLM",
+        "domain": "data-ai",
+        "version": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+        "published": "2026-12-06T19:43:58Z",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b80",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b80",
+        "published": "2026-12-06T05:28:49Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b80",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2-LATEST-STABLE",
+        "published": "2026-12-06T05:28:49Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b10",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b10",
+        "published": "2026-12-06T05:28:40Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b10",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2-LATEST-STABLE",
+        "published": "2026-12-06T05:28:40Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b106",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b106",
+        "published": "2026-12-06T04:49:48Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b106",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1-LATEST-STABLE",
+        "published": "2026-12-06T04:49:48Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b134",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b134",
+        "published": "2026-12-05T23:15:28Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b134",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b9",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b9",
+        "published": "2026-12-05T16:29:36Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b9",
+        "repo": "yugabyte/yugabyte-db"
+      }
+    ],
+    "errors": 79
+  },
+  {
     "date": "2026-12-06",
     "count": 36,
     "signals": [

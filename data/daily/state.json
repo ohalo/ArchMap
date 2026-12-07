@@ -1,7 +1,88 @@
 {
-  "lastRun": "2026-12-06T01:25:37.132874+00:00",
+  "lastRun": "2026-12-07T03:25:28.443211+00:00",
   "reposTotal": 145,
-  "reposFetched": 145,
-  "errors": [],
+  "reposFetched": 66,
+  "errors": [
+    {
+      "repo": "alibaba/arthas",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "alibaba/canal",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "alibaba/nacos",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "alibaba/sentinel",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "allegro/bigcache",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "ansible/ansible",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/airflow",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/apisix",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/cassandra",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/dolphinscheduler",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/doris",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/druid",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/dubbo",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/flink",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hadoop",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hbase",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hudi",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/iceberg",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/kafka",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/parquet-java",
+      "error": "<urlopen error timed out>"
+    }
+  ],
   "baseline": false
 }

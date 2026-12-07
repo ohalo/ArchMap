@@ -6,8 +6,24 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 09:25:37 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:25:28 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-07（9 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-07</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+      <description>vLLM v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451) — https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2
+YugabyteDB 2025.2.10.0-b80 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b80
+YugabyteDB 2025.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE
+YugabyteDB 2026.2.1.0-b10 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b10
+YugabyteDB 2026.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2-LATEST-STABLE
+YugabyteDB 2026.1.4.0-b106 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b106
+YugabyteDB 2026.1-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE
+YugabyteDB 2.33.0.0-b134 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b134
+YugabyteDB 2026.2.1.0-b9 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b9</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-06（36 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-06</link>
