@@ -1,7 +1,70 @@
 {
-  "generatedAt": "2026-12-07T11:14:11+08:00",
-  "queries": 8,
+  "generatedAt": "2026-12-07T11:32:29+08:00",
+  "queries": 12,
+  "queryTopics": [
+    "tracing",
+    "database",
+    "observability",
+    "stream-processing",
+    "vector-database",
+    "llm-inference",
+    "cloud-native",
+    "devops",
+    "security",
+    "message-queue",
+    "distributed-database",
+    "monitoring"
+  ],
   "errors": [],
+  "seen": [
+    "alibaba/spring-cloud-alibaba",
+    "alibaba/transmittable-thread-local",
+    "apache/shardingsphere",
+    "apple/foundationdb",
+    "bentoml/bentoml",
+    "bentoml/openllm",
+    "bpftrace/bpftrace",
+    "cilium/cilium",
+    "dgtlmoon/changedetection.io",
+    "dokku/dokku",
+    "dokploy/dokploy",
+    "emqx/emqx",
+    "gitleaks/gitleaks",
+    "glanceapp/glance",
+    "go-kratos/kratos",
+    "gofr-dev/gofr",
+    "gogf/gf",
+    "google-ai-edge/mediapipe",
+    "gyulyvgc/sniffnet",
+    "highlight/highlight",
+    "lightning-ai/litgpt",
+    "liguodongiot/llm-action",
+    "lissy93/web-check",
+    "louislam/uptime-kuma",
+    "metabase/metabase",
+    "neuml/txtai",
+    "nsqio/nsq",
+    "openobserve/openobserve",
+    "openvinotoolkit/openvino",
+    "openzipkin/zipkin",
+    "optimalbits/bull",
+    "pgmq/pgmq",
+    "pinpoint-apm/pinpoint",
+    "prefecthq/prefect",
+    "prisma/orm",
+    "ray-project/ray",
+    "redpanda-data/connect",
+    "rqlite/rqlite",
+    "rustfs/rustfs",
+    "surrealdb/surrealdb",
+    "the-vibe-company/quivr",
+    "threedotslabs/watermill",
+    "tiiny-ai/powerinfer",
+    "unitech/pm2",
+    "vectordotdev/vector",
+    "vernemq/vernemq",
+    "zeromicro/go-zero"
+  ],
   "candidates": [
     {
       "repo": "supabase/supabase",
@@ -23,7 +86,33 @@
       ],
       "pushedAt": "2026-12-02T07:09:37Z",
       "reason": "topic:database",
-      "id": "auto-supabase"
+      "id": "auto-supabase",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "louislam/uptime-kuma",
+      "name": "uptime-kuma",
+      "domain": "observability",
+      "description": "A fancy self-hosted monitoring tool",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "stars": 95275,
+      "language": "JavaScript",
+      "topics": [
+        "docker",
+        "monitor",
+        "monitoring",
+        "responsive",
+        "self-hosted",
+        "selfhosted",
+        "single-page-app",
+        "socket-io"
+      ],
+      "pushedAt": "2026-12-07T00:04:44Z",
+      "reason": "topic:monitoring",
+      "id": "auto-uptime-kuma",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "netdata/netdata",
@@ -45,7 +134,9 @@
       ],
       "pushedAt": "2026-12-02T07:22:35Z",
       "reason": "topic:database",
-      "id": "auto-netdata"
+      "id": "auto-netdata",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "caddyserver/caddy",
@@ -67,7 +158,9 @@
       ],
       "pushedAt": "2026-12-02T00:03:28Z",
       "reason": "topic:security",
-      "id": "auto-caddy"
+      "id": "auto-caddy",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "nektos/act",
@@ -85,7 +178,9 @@
       ],
       "pushedAt": "2026-12-01T02:15:42Z",
       "reason": "topic:devops",
-      "id": "auto-act"
+      "id": "auto-act",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "pathwaycom/pathway",
@@ -107,7 +202,9 @@
       ],
       "pushedAt": "2026-12-01T16:26:26Z",
       "reason": "topic:stream-processing",
-      "id": "auto-pathway"
+      "id": "auto-pathway",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "meilisearch/meilisearch",
@@ -129,7 +226,9 @@
       ],
       "pushedAt": "2026-12-01T17:56:04Z",
       "reason": "topic:database",
-      "id": "auto-meilisearch"
+      "id": "auto-meilisearch",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "go-gitea/gitea",
@@ -151,7 +250,9 @@
       ],
       "pushedAt": "2026-12-02T00:43:05Z",
       "reason": "topic:devops",
-      "id": "auto-gitea"
+      "id": "auto-gitea",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "pathwaycom/serviette",
@@ -173,7 +274,9 @@
       ],
       "pushedAt": "2026-11-10T17:46:00Z",
       "reason": "topic:vector-database",
-      "id": "auto-serviette"
+      "id": "auto-serviette",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "run-llama/llama_index",
@@ -195,7 +298,33 @@
       ],
       "pushedAt": "2026-12-01T23:23:17Z",
       "reason": "topic:vector-database",
-      "id": "auto-llama-index"
+      "id": "auto-llama-index",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "metabase/metabase",
+      "name": "metabase",
+      "domain": "database",
+      "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+      "url": "https://github.com/metabase/metabase",
+      "stars": 50819,
+      "language": "Clojure",
+      "topics": [
+        "analytics",
+        "bi",
+        "business-intelligence",
+        "businessintelligence",
+        "clojure",
+        "dashboard",
+        "data",
+        "data-analysis"
+      ],
+      "pushedAt": "2026-12-07T03:31:59Z",
+      "reason": "topic:database",
+      "id": "auto-metabase",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "x64dbg/x64dbg",
@@ -217,7 +346,33 @@
       ],
       "pushedAt": "2026-12-01T12:29:00Z",
       "reason": "topic:security",
-      "id": "auto-x64dbg"
+      "id": "auto-x64dbg",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "prisma/orm",
+      "name": "orm",
+      "domain": "database",
+      "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
+      "url": "https://github.com/prisma/orm",
+      "stars": 47836,
+      "language": "TypeScript",
+      "topics": [
+        "cockroachdb",
+        "database",
+        "javascript",
+        "loggy-core",
+        "loggy-terminal",
+        "mariadb",
+        "mongodb",
+        "mssql"
+      ],
+      "pushedAt": "2026-12-06T22:29:16Z",
+      "reason": "topic:database",
+      "id": "auto-orm",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "mitmproxy/mitmproxy",
@@ -239,7 +394,9 @@
       ],
       "pushedAt": "2026-12-01T22:23:19Z",
       "reason": "topic:security",
-      "id": "auto-mitmproxy"
+      "id": "auto-mitmproxy",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     },
     {
       "repo": "getsentry/sentry",
@@ -261,7 +418,225 @@
       ],
       "pushedAt": "2026-12-02T06:18:08Z",
       "reason": "topic:devops",
-      "id": "auto-sentry"
+      "id": "auto-sentry",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "ray-project/ray",
+      "name": "ray",
+      "domain": "data-ai",
+      "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
+      "url": "https://github.com/ray-project/ray",
+      "stars": 44469,
+      "language": "Python",
+      "topics": [
+        "data-science",
+        "deep-learning",
+        "deployment",
+        "distributed",
+        "hyperparameter-optimization",
+        "hyperparameter-search",
+        "large-language-models",
+        "llm"
+      ],
+      "pushedAt": "2026-12-07T03:06:59Z",
+      "reason": "topic:llm-inference",
+      "id": "auto-ray",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "GyulyVGC/sniffnet",
+      "name": "sniffnet",
+      "domain": "security",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "stars": 43642,
+      "language": "Rust",
+      "topics": [
+        "app",
+        "application",
+        "cybersecurity",
+        "gui",
+        "iced",
+        "ip-geolocation",
+        "ipfix",
+        "linux"
+      ],
+      "pushedAt": "2026-12-05T03:13:22Z",
+      "reason": "topic:security",
+      "id": "auto-sniffnet",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "Unitech/pm2",
+      "name": "pm2",
+      "domain": "observability",
+      "description": "Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.",
+      "url": "https://github.com/Unitech/pm2",
+      "stars": 43342,
+      "language": "JavaScript",
+      "topics": [
+        "command-line",
+        "command-line-tool",
+        "deploy",
+        "load-balancer",
+        "monitoring",
+        "node",
+        "nodejs",
+        "pm2"
+      ],
+      "pushedAt": "2026-12-04T08:16:47Z",
+      "reason": "topic:monitoring",
+      "id": "auto-pm2",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "The-Vibe-Company/quivr",
+      "name": "quivr",
+      "domain": "security",
+      "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
+      "url": "https://github.com/The-Vibe-Company/quivr",
+      "stars": 39673,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "api",
+        "chatbot",
+        "chatgpt",
+        "database",
+        "docker",
+        "framework",
+        "frontend"
+      ],
+      "pushedAt": "2026-12-06T17:56:03Z",
+      "reason": "topic:security",
+      "id": "auto-quivr",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "Dokploy/dokploy",
+      "name": "dokploy",
+      "domain": "cloud",
+      "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
+      "url": "https://github.com/Dokploy/dokploy",
+      "stars": 38931,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "backend",
+        "backups",
+        "databases",
+        "deployment",
+        "deployments",
+        "devops"
+      ],
+      "pushedAt": "2026-12-04T15:46:37Z",
+      "reason": "topic:devops",
+      "id": "auto-dokploy",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "glanceapp/glance",
+      "name": "glance",
+      "domain": "observability",
+      "description": "A self-hosted dashboard that puts all your feeds in one place",
+      "url": "https://github.com/glanceapp/glance",
+      "stars": 38520,
+      "language": "Go",
+      "topics": [
+        "aggregator",
+        "dashboard",
+        "docker",
+        "feed-reader",
+        "go",
+        "homelab",
+        "homepage",
+        "monitoring"
+      ],
+      "pushedAt": "2026-11-29T21:54:07Z",
+      "reason": "topic:monitoring",
+      "id": "auto-glance",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "google-ai-edge/mediapipe",
+      "name": "mediapipe",
+      "domain": "stream",
+      "description": "Cross-platform, customizable ML solutions for live and streaming media.",
+      "url": "https://github.com/google-ai-edge/mediapipe",
+      "stars": 38049,
+      "language": "C++",
+      "topics": [
+        "android",
+        "audio-processing",
+        "c-plus-plus",
+        "calculator",
+        "computer-vision",
+        "deep-learning",
+        "framework",
+        "graph-based"
+      ],
+      "pushedAt": "2026-12-05T06:55:59Z",
+      "reason": "topic:stream-processing",
+      "id": "auto-mediapipe",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "rustfs/rustfs",
+      "name": "rustfs",
+      "domain": "cloud",
+      "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+      "url": "https://github.com/rustfs/rustfs",
+      "stars": 36972,
+      "language": "Rust",
+      "topics": [
+        "ai-native",
+        "ai-storage",
+        "amazon-s3",
+        "bigdata",
+        "cloud-native",
+        "filesystem",
+        "minio",
+        "multi-cloud"
+      ],
+      "pushedAt": "2026-12-07T03:32:33Z",
+      "reason": "topic:cloud-native",
+      "id": "auto-rustfs",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
+    },
+    {
+      "repo": "dgtlmoon/changedetection.io",
+      "name": "changedetection.io",
+      "domain": "observability",
+      "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "stars": 36260,
+      "language": "Python",
+      "topics": [
+        "back-in-stock",
+        "change-alert",
+        "change-detection",
+        "change-monitoring",
+        "monitoring",
+        "notifications",
+        "restock-monitor",
+        "rss"
+      ],
+      "pushedAt": "2026-12-07T03:27:24Z",
+      "reason": "topic:monitoring",
+      "id": "auto-changedetection-io",
+      "firstSeen": "2026-12-07T11:32:29+08:00",
+      "poolSince": "2026-12-07T11:32:29+08:00"
     }
   ]
 }

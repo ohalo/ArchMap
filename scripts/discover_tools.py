@@ -27,8 +27,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT = os.path.join(ROOT, 'data', 'daily', 'discovered.json')
 CN_TZ = timezone(timedelta(hours=8))
 
-# 站点一级域 → GitHub topic 查询（8 个，避开未认证 10 次/分钟限流）
-TOPIC_QUERIES = [
+# 站点一级域 → GitHub topic 查询池。
+# 每天轮转一部分查询，避免每次都返回同一批高星仓库、候选池长期不更新。
+TOPIC_POOL = [
     ('database', 'database'),
     ('observability', 'observability'),
     ('stream-processing', 'stream'),
@@ -37,7 +38,26 @@ TOPIC_QUERIES = [
     ('cloud-native', 'cloud'),
     ('devops', 'cloud'),
     ('security', 'security'),
+    ('message-queue', 'stream'),
+    ('distributed-database', 'database'),
+    ('monitoring', 'observability'),
+    ('key-value-store', 'database'),
+    ('containers', 'cloud'),
+    ('data-pipeline', 'stream'),
+    ('search-engine', 'database'),
+    ('kubernetes', 'cloud'),
+    ('etl', 'stream'),
+    ('tracing', 'observability'),
 ]
+# 每轮实际查询数（未认证 Search API 限流 10 次/分钟，间隔 6.5 秒）
+QUERIES_PER_RUN = 12
+
+
+def topic_queries_for_today():
+    """按日期轮转 topic，保证每天覆盖不同角落。"""
+    offset = datetime.now(CN_TZ).timetuple().tm_yday % len(TOPIC_POOL)
+    return [TOPIC_POOL[(offset + i) % len(TOPIC_POOL)]
+            for i in range(QUERIES_PER_RUN)]
 
 # 明显不是可选型基础设施的仓库，直接过滤
 JUNK_WORDS = (
@@ -52,25 +72,37 @@ AGENT_WORDS = ('agent', 'skills', 'prompt', 'chatbot', 'assistant', 'harness',
 
 MIN_STARS = 1500
 MAX_STARS = 120000
-MAX_PER_QUERY = 8
-MAX_CANDIDATES = 12
+MAX_PER_QUERY = 10
+MAX_CANDIDATES = 24       # 候选池上限（原 12，长期被同一批高星项目占满）
+RETAIN_PREVIOUS = 12      # 每轮保留多少个老候选，其余名额留给新发现的项目
 
 
-def load_tracked_repos():
-    """读取已收录（含人工目录与已发现候选）的仓库，避免重复发现。"""
-    repos = set()
-    for path in glob.glob(os.path.join(ROOT, 'data', 'tools-*.ts')):
-        text = open(path, encoding='utf-8').read()
-        for m in re.finditer(r"\bgithub:\s*'([^']+)'", text):
-            repos.add(m.group(1).strip().lower())
+def load_saved_state():
+    """读取上次发现结果：候选 + 历史见过仓库。"""
+    candidates, seen = {}, set()
     if os.path.exists(OUTPUT):
         try:
             data = json.load(open(OUTPUT, encoding='utf-8'))
             for c in data.get('candidates', []):
                 if c.get('repo'):
-                    repos.add(c['repo'].strip().lower())
+                    candidates[c['repo'].strip().lower()] = c
+            for repo in data.get('seen', []):
+                seen.add(str(repo).strip().lower())
         except Exception:
             pass
+    return candidates, seen
+
+
+def load_tracked_repos():
+    """读取人工目录、当前候选与历史候选，避免重复发现。"""
+    repos = set()
+    for path in glob.glob(os.path.join(ROOT, 'data', 'tools-*.ts')):
+        text = open(path, encoding='utf-8').read()
+        for m in re.finditer(r"\bgithub:\s*'([^']+)'", text):
+            repos.add(m.group(1).strip().lower())
+    candidates, seen = load_saved_state()
+    repos.update(candidates)
+    repos.update(seen)
     return repos
 
 
@@ -133,10 +165,14 @@ def search_repos(topic, domain):
 
 
 def run_discovery(verbose=True):
+    queries = topic_queries_for_today()
     tracked = load_tracked_repos()
+    existing, seen_before = load_saved_state()
     found = {}
     errors = []
-    for i, (topic, domain) in enumerate(TOPIC_QUERIES):
+    now_iso = datetime.now(CN_TZ).isoformat(timespec='seconds')
+
+    for i, (topic, domain) in enumerate(queries):
         if i:
             time.sleep(6.5)  # Search API 未认证限流 10 次/分钟
         try:
@@ -145,36 +181,48 @@ def run_discovery(verbose=True):
                 if key in tracked or key in found:
                     continue
                 item['id'] = 'auto-' + slugify(item['name'])
+                item['firstSeen'] = now_iso
                 found[key] = item
         except Exception as e:
             errors.append({'query': topic, 'error': str(e)[:120]})
 
-    # 合并已有候选：限流或网络失败时不丢掉上一次的发现结果
-    existing = {}
-    if os.path.exists(OUTPUT):
-        try:
-            old = json.load(open(OUTPUT, encoding='utf-8'))
-            for c in old.get('candidates', []):
-                if c.get('repo'):
-                    existing[c['repo'].lower()] = c
-        except Exception:
-            pass
-    for c in found.values():
-        existing.setdefault(c['repo'].lower(), c)
-    ranked = sorted(existing.values(), key=lambda x: (x.get('stars', 0), x.get('pushedAt', '')), reverse=True)
-    candidates = ranked[:MAX_CANDIDATES]
+    # 本次搜到的仓库全部记为「见过」，即使没入选也不再重复引入
+    seen = set(seen_before)
+    seen.update(found)
+
+    # 新候选按星数取前 N，其余老候选保留，池子始终维持在 MAX_CANDIDATES 以内
+    fresh = sorted(found.values(),
+                   key=lambda x: (x.get('stars', 0), x.get('pushedAt', '')),
+                   reverse=True)[:max(0, MAX_CANDIDATES - RETAIN_PREVIOUS)]
+    for c in fresh:
+        c['poolSince'] = now_iso
+
+    for c in existing.values():
+        c.setdefault('firstSeen', now_iso)
+        c.setdefault('poolSince', now_iso)
+    keep = max(0, MAX_CANDIDATES - len(fresh))
+    retained = sorted(existing.values(),
+                      key=lambda x: (x.get('poolSince', ''), x.get('firstSeen', ''), x.get('stars', 0)),
+                      reverse=True)[:keep]
+
+    merged = {c['repo'].lower(): c for c in fresh + retained}
+    candidates = sorted(merged.values(),
+                        key=lambda x: (x.get('stars', 0), x.get('pushedAt', '')),
+                        reverse=True)
     payload = {
-        'generatedAt': datetime.now(CN_TZ).isoformat(timespec='seconds'),
-        'queries': len(TOPIC_QUERIES),
+        'generatedAt': now_iso,
+        'queries': len(queries),
+        'queryTopics': [t for t, _ in queries],
         'errors': errors,
+        'seen': sorted(seen),
         'candidates': candidates,
     }
     os.makedirs(os.path.dirname(OUTPUT), exist_ok=True)
     json.dump(payload, open(OUTPUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 
     if verbose:
-        print('[ArchMap] 自动发现：查询 %d 个 topic，候选 %d 个，失败 %d' %
-              (len(TOPIC_QUERIES), len(candidates), len(errors)))
+        print('[ArchMap] 自动发现：查询 %d 个 topic，候选 %d 个（新增 %d），失败 %d' %
+              (len(queries), len(candidates), len(fresh), len(errors)))
         for c in candidates[:5]:
             print('  + %s (%d★, %s)' % (c['repo'], c['stars'], c['domain']))
         if errors:

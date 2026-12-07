@@ -1,100 +1,170 @@
 [
   {
     "date": "2026-12-07",
-    "count": 9,
+    "count": 16,
     "signals": [
       {
-        "id": "vllm-v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
-        "toolId": "vllm",
-        "toolName": "vLLM",
+        "id": "llama-cpp-b13042",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
         "domain": "data-ai",
-        "version": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
-        "published": "2026-12-06T19:43:58Z",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
-        "repo": "vllm-project/vllm"
+        "version": "b13042",
+        "published": "2026-12-07T03:17:09Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+        "repo": "ggml-org/llama.cpp"
       },
       {
-        "id": "yugabytedb-2025.2.10.0-b80",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2025.2.10.0-b80",
-        "published": "2026-12-06T05:28:49Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b80",
-        "repo": "yugabyte/yugabyte-db"
+        "id": "llama-cpp-b13041",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13041",
+        "published": "2026-12-07T00:14:40Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+        "repo": "ggml-org/llama.cpp"
       },
       {
-        "id": "yugabytedb-2025.2-LATEST-STABLE",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2025.2-LATEST-STABLE",
-        "published": "2026-12-06T05:28:49Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE",
-        "repo": "yugabyte/yugabyte-db"
+        "id": "llama-cpp-b13040",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13040",
+        "published": "2026-12-06T23:56:13Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+        "repo": "ggml-org/llama.cpp"
       },
       {
-        "id": "yugabytedb-2026.2.1.0-b10",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.2.1.0-b10",
-        "published": "2026-12-06T05:28:40Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b10",
-        "repo": "yugabyte/yugabyte-db"
+        "id": "llama-cpp-b13039",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13039",
+        "published": "2026-12-06T23:37:16Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039",
+        "repo": "ggml-org/llama.cpp"
       },
       {
-        "id": "yugabytedb-2026.2-LATEST-STABLE",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.2-LATEST-STABLE",
-        "published": "2026-12-06T05:28:40Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2-LATEST-STABLE",
-        "repo": "yugabyte/yugabyte-db"
+        "id": "llama-cpp-b13037",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13037",
+        "published": "2026-12-06T22:51:47Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
+        "repo": "ggml-org/llama.cpp"
       },
       {
-        "id": "yugabytedb-2026.1.4.0-b106",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.1.4.0-b106",
-        "published": "2026-12-06T04:49:48Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b106",
-        "repo": "yugabyte/yugabyte-db"
+        "id": "llama-cpp-b13036",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13036",
+        "published": "2026-12-06T22:38:01Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
+        "repo": "ggml-org/llama.cpp"
       },
       {
-        "id": "yugabytedb-2026.1-LATEST-STABLE",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.1-LATEST-STABLE",
-        "published": "2026-12-06T04:49:48Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE",
-        "repo": "yugabyte/yugabyte-db"
+        "id": "llama-cpp-b13035",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13035",
+        "published": "2026-12-06T22:19:51Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+        "repo": "ggml-org/llama.cpp"
       },
       {
-        "id": "yugabytedb-2.33.0.0-b134",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2.33.0.0-b134",
-        "published": "2026-12-05T23:15:28Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b134",
-        "repo": "yugabyte/yugabyte-db"
+        "id": "drawio-v32.8.2",
+        "toolId": "drawio",
+        "toolName": "draw.io / diagrams.net",
+        "domain": "productivity",
+        "version": "v32.8.2",
+        "published": "2026-12-06T20:43:00Z",
+        "url": "https://github.com/jgraph/drawio/releases/tag/v32.8.2",
+        "repo": "jgraph/drawio"
       },
       {
-        "id": "yugabytedb-2026.2.1.0-b9",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
+        "id": "llama-cpp-b13034",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13034",
+        "published": "2026-12-06T19:16:19Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13033",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13033",
+        "published": "2026-12-06T18:56:22Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.9.48.3-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
         "domain": "database",
-        "version": "2026.2.1.0-b9",
-        "published": "2026-12-05T16:29:36Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b9",
-        "repo": "yugabyte/yugabyte-db"
+        "version": "v26.9.48.3-stable",
+        "published": "2026-12-06T16:54:05Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.48.3-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13032",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13032",
+        "published": "2026-12-06T15:29:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.8.57.3-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.57.3-lts",
+        "published": "2026-12-06T15:06:55Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.57.3-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.11.12.3-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.12.3-stable",
+        "published": "2026-12-06T14:02:03Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.12.3-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.10.23.6-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.23.6-stable",
+        "published": "2026-12-06T13:03:20Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.23.6-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "kafka-connect-3.9.3-rc0",
+        "toolId": "kafka-connect",
+        "toolName": "Kafka Connect",
+        "domain": "stream",
+        "version": "3.9.3-rc0",
+        "published": "2026-12-06T01:04:00Z",
+        "url": "https://github.com/apache/kafka/releases/tag/3.9.3-rc0",
+        "repo": "apache/kafka"
       }
     ],
-    "errors": 79
+    "errors": 1
   },
   {
     "date": "2026-12-06",
