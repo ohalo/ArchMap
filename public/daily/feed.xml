@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 10:44:28 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:52:56 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-09（90 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-09</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp b13086 — https://github.com/ggml-org/llama.cpp/releases/tag/b13086
+Valkey 9.2.2 — https://github.com/valkey-io/valkey/releases/tag/9.2.2
+Valkey 8.1.13 — https://github.com/valkey-io/valkey/releases/tag/8.1.13
+Valkey 7.2.17 — https://github.com/valkey-io/valkey/releases/tag/7.2.17
+Valkey 8.0.14 — https://github.com/valkey-io/valkey/releases/tag/8.0.14
+llama.cpp b13085 — https://github.com/ggml-org/llama.cpp/releases/tag/b13085
+MongoDB r7.0.50 — https://github.com/mongodb/mongo/releases/tag/r7.0.50
+MongoDB r8.3.18 — https://github.com/mongodb/mongo/releases/tag/r8.3.18
+llama.cpp b13084 — https://github.com/ggml-org/llama.cpp/releases/tag/b13084
+Kubernetes v1.35.12 — https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12
+Kubernetes v1.36.8 — https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8
+Kubernetes v1.37.4 — https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4
+FastAPI 0.166.0 — https://github.com/fastapi/fastapi/releases/tag/0.166.0
+Apache Flink release-2.2.2 — https://github.com/apache/flink/releases/tag/release-2.2.2
+draw.io / diagrams.net v32.8.3 — https://github.com/jgraph/drawio/releases/tag/v32.8.3
+llama.cpp b13083 — https://github.com/ggml-org/llama.cpp/releases/tag/b13083
+llama.cpp b13082 — https://github.com/ggml-org/llama.cpp/releases/tag/b13082
+llama.cpp b13081 — https://github.com/ggml-org/llama.cpp/releases/tag/b13081
+metabase Metabase 65.9 — https://github.com/metabase/metabase/releases/tag/v0.65.9
+llama.cpp b13079 — https://github.com/ggml-org/llama.cpp/releases/tag/b13079
+Grafana 13.4.0 — https://github.com/grafana/grafana/releases/tag/v13.4.0
+Grafana 13.3.3 — https://github.com/grafana/grafana/releases/tag/v13.3.3
+Grafana 13.2.8 — https://github.com/grafana/grafana/releases/tag/v13.2.8
+Grafana 13.0.15 — https://github.com/grafana/grafana/releases/tag/v13.0.15
+Grafana 13.1.12 — https://github.com/grafana/grafana/releases/tag/v13.1.12
+Apache Airflow providers-trino/7.0.1 — https://github.com/apache/airflow/releases/tag/providers-trino%2F7.0.1
+Apache Airflow providers-standard/1.22.1 — https://github.com/apache/airflow/releases/tag/providers-standard%2F1.22.1
+Apache Airflow providers-snowflake/6.22.0 — https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.0
+Apache Airflow providers-openlineage/2.21.2 — https://github.com/apache/airflow/releases/tag/providers-openlineage%2F2.21.2
+Apache Airflow providers-openai/3.0.0 — https://github.com/apache/airflow/releases/tag/providers-openai%2F3.0.0
+Apache Airflow providers-odbc/4.13.2 — https://github.com/apache/airflow/releases/tag/providers-odbc%2F4.13.2
+Apache Airflow providers-mysql/6.8.1 — https://github.com/apache/airflow/releases/tag/providers-mysql%2F6.8.1
+Apache Airflow providers-microsoft-mssql/4.8.0 — https://github.com/apache/airflow/releases/tag/providers-microsoft-mssql%2F4.8.0
+Grafana 12.4.17 — https://github.com/grafana/grafana/releases/tag/v12.4.17
+metabase v0.66.0.5-beta — https://github.com/metabase/metabase/releases/tag/v0.66.0.5-beta
+metabase v0.66.0.x — https://github.com/metabase/metabase/releases/tag/v0.66.0.x
+metabase v0.66.x — https://github.com/metabase/metabase/releases/tag/v0.66.x
+Visual Studio Code 1.149.1 — https://github.com/microsoft/vscode/releases/tag/1.149.1
+pathway v0.34.0 — https://github.com/pathwaycom/pathway/releases/tag/v0.34.0
+YugabyteDB 2025.2.10.0-b86 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b86
+YugabyteDB 2026.1.4.0-b112 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b112
+Fluent Bit Experimental browser SDK bec20b14b6acd1d87a0305bfbd6e5a85d85495c2 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-bec20b14b6acd1d87a0305bfbd6e5a85d85495c2
+ClickHouse v26.9.50.8-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.50.8-stable
+Prometheus 3.17.0-rc.1 / 2026-12-08 — https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1
+TiDB v8.5.4-20261209-bb2beab: client-go: fix batch request memory retention in v8.5.4 — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261209-bb2beab
+Weaviate v1.41.2 - New DigitalOcean reranker module — https://github.com/weaviate/weaviate/releases/tag/v1.41.2
+Weaviate v1.40.11 - New DigitalOcean reranker module — https://github.com/weaviate/weaviate/releases/tag/v1.40.11
+llama.cpp b13077 — https://github.com/ggml-org/llama.cpp/releases/tag/b13077
+meilisearch prototype-v1.60.0-profiles.2 — https://github.com/meilisearch/meilisearch/releases/tag/prototype-v1.60.0-profiles.2
+meilisearch prototype-v1.60.0-profiles.1 — https://github.com/meilisearch/meilisearch/releases/tag/prototype-v1.60.0-profiles.1</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-08（53 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-08</link>
