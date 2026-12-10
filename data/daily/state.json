@@ -1,12 +1,7 @@
 {
-  "lastRun": "2026-12-09T02:52:56.543030+00:00",
+  "lastRun": "2026-12-10T03:06:17.753547+00:00",
   "reposTotal": 157,
-  "reposFetched": 156,
-  "errors": [
-    {
-      "repo": "graalvm/graalvm-ce-builds",
-      "error": "HTTP Error 403: rate limit exceeded"
-    }
-  ],
+  "reposFetched": 157,
+  "errors": [],
   "baseline": false
 }
