@@ -6,7 +6,7 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 11:06:17 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:32:21 +0800</lastBuildDate>
     <ttl>1440</ttl>
     <item>
       <title>每日信号 · 2026-12-10（76 条）</title>
