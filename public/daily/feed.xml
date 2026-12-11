@@ -6,8 +6,37 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 11:32:21 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:26:51 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-11（22 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-11</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>snowplow snowplow-rdb-loader/6.10.1 — https://github.com/snowplow/snowplow/releases/tag/snowplow-rdb-loader%2F6.10.1
+Docker v29.10.2 — https://github.com/moby/moby/releases/tag/docker-v29.10.2
+sentry api@3.26.0 — https://github.com/getsentry/sentry/releases/tag/api%403.26.0
+sentry api@3.25.0 — https://github.com/getsentry/sentry/releases/tag/api%403.25.0
+sentry api@3.24.0 — https://github.com/getsentry/sentry/releases/tag/api%403.24.0
+Traefik v3.8.2 — https://github.com/traefik/traefik/releases/tag/v3.8.2
+Traefik v3.7.22 — https://github.com/traefik/traefik/releases/tag/v3.7.22
+Traefik v2.11.66 — https://github.com/traefik/traefik/releases/tag/v2.11.66
+sentry api@3.23.0 — https://github.com/getsentry/sentry/releases/tag/api%403.23.0
+sentry api@3.22.0 — https://github.com/getsentry/sentry/releases/tag/api%403.22.0
+Docker client/v0.6.4 — https://github.com/moby/moby/releases/tag/client%2Fv0.6.4
+Weaviate v1.41.3 - Aggregation on references performance improvement — https://github.com/weaviate/weaviate/releases/tag/v1.41.3
+Weaviate v1.40.12 - Aggregation on references performance improvement — https://github.com/weaviate/weaviate/releases/tag/v1.40.12
+Docker api/v1.57.1 — https://github.com/moby/moby/releases/tag/api%2Fv1.57.1
+sentry icons@0.2.0 — https://github.com/getsentry/sentry/releases/tag/icons%400.2.0
+sentry api@3.21.0 — https://github.com/getsentry/sentry/releases/tag/api%403.21.0
+YugabyteDB 2026.2.0.0-b65 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b65
+YugabyteDB 2026.2.1.0-b18 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b18
+YugabyteDB 2025.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE
+YugabyteDB 2026.1-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE
+Neo4j 2026.11.0 — https://github.com/neo4j/neo4j/releases/tag/2026.11.0
+Ollama v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182) — https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-10（76 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-10</link>

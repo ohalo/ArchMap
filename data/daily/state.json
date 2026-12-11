@@ -1,7 +1,88 @@
 {
-  "lastRun": "2026-12-10T03:32:21.040814+00:00",
+  "lastRun": "2026-12-11T01:26:51.706543+00:00",
   "reposTotal": 157,
-  "reposFetched": 157,
-  "errors": [],
+  "reposFetched": 68,
+  "errors": [
+    {
+      "repo": "alibaba/arthas",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "alibaba/canal",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "allegro/bigcache",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "ansible/ansible",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/airflow",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/dolphinscheduler",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/doris",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/druid",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/dubbo",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/flink",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/flink-cdc",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hadoop",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hbase",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hudi",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/iceberg",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/kafka",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/parquet-java",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/pulsar",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/rocketmq",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/skywalking",
+      "error": "<urlopen error timed out>"
+    }
+  ],
   "baseline": false
 }

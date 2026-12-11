@@ -1,5 +1,232 @@
 [
   {
+    "date": "2026-12-11",
+    "count": 22,
+    "signals": [
+      {
+        "id": "auto-snowplow-snowplow-rdb-loader/6.10.1",
+        "toolId": "auto-snowplow",
+        "toolName": "snowplow",
+        "domain": "stream",
+        "version": "snowplow-rdb-loader/6.10.1",
+        "published": "2026-12-11T00:17:05Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/snowplow-rdb-loader%2F6.10.1",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "docker-v29.10.2",
+        "toolId": "docker",
+        "toolName": "Docker",
+        "domain": "cloud",
+        "version": "v29.10.2",
+        "published": "2026-12-10T21:46:02Z",
+        "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2",
+        "repo": "moby/moby"
+      },
+      {
+        "id": "auto-sentry-api@3.26.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.26.0",
+        "published": "2026-12-10T21:32:18Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.26.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "auto-sentry-api@3.25.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.25.0",
+        "published": "2026-12-10T19:57:45Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.25.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "auto-sentry-api@3.24.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.24.0",
+        "published": "2026-12-10T19:05:09Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.24.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "traefik-v3.8.2",
+        "toolId": "traefik",
+        "toolName": "Traefik",
+        "domain": "traffic",
+        "version": "v3.8.2",
+        "published": "2026-12-10T17:54:55Z",
+        "url": "https://github.com/traefik/traefik/releases/tag/v3.8.2",
+        "repo": "traefik/traefik"
+      },
+      {
+        "id": "traefik-v3.7.22",
+        "toolId": "traefik",
+        "toolName": "Traefik",
+        "domain": "traffic",
+        "version": "v3.7.22",
+        "published": "2026-12-10T17:51:16Z",
+        "url": "https://github.com/traefik/traefik/releases/tag/v3.7.22",
+        "repo": "traefik/traefik"
+      },
+      {
+        "id": "traefik-v2.11.66",
+        "toolId": "traefik",
+        "toolName": "Traefik",
+        "domain": "traffic",
+        "version": "v2.11.66",
+        "published": "2026-12-10T17:49:12Z",
+        "url": "https://github.com/traefik/traefik/releases/tag/v2.11.66",
+        "repo": "traefik/traefik"
+      },
+      {
+        "id": "auto-sentry-api@3.23.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.23.0",
+        "published": "2026-12-10T15:24:23Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.23.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "auto-sentry-api@3.22.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.22.0",
+        "published": "2026-12-10T11:35:50Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.22.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "docker-client/v0.6.4",
+        "toolId": "docker",
+        "toolName": "Docker",
+        "domain": "cloud",
+        "version": "client/v0.6.4",
+        "published": "2026-12-10T10:59:10Z",
+        "url": "https://github.com/moby/moby/releases/tag/client%2Fv0.6.4",
+        "repo": "moby/moby"
+      },
+      {
+        "id": "weaviate-v1.41.3 - Aggregation on references performance improvement",
+        "toolId": "weaviate",
+        "toolName": "Weaviate",
+        "domain": "database",
+        "version": "v1.41.3 - Aggregation on references performance improvement",
+        "published": "2026-12-10T10:41:05Z",
+        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.41.3",
+        "repo": "weaviate/weaviate"
+      },
+      {
+        "id": "weaviate-v1.40.12 - Aggregation on references performance improvement",
+        "toolId": "weaviate",
+        "toolName": "Weaviate",
+        "domain": "database",
+        "version": "v1.40.12 - Aggregation on references performance improvement",
+        "published": "2026-12-10T10:40:31Z",
+        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.40.12",
+        "repo": "weaviate/weaviate"
+      },
+      {
+        "id": "docker-api/v1.57.1",
+        "toolId": "docker",
+        "toolName": "Docker",
+        "domain": "cloud",
+        "version": "api/v1.57.1",
+        "published": "2026-12-10T10:36:01Z",
+        "url": "https://github.com/moby/moby/releases/tag/api%2Fv1.57.1",
+        "repo": "moby/moby"
+      },
+      {
+        "id": "auto-sentry-icons@0.2.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "icons@0.2.0",
+        "published": "2026-12-10T09:15:55Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/icons%400.2.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "auto-sentry-api@3.21.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.21.0",
+        "published": "2026-12-10T07:14:40Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.21.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b65",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b65",
+        "published": "2026-12-09T21:46:30Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b65",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b18",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b18",
+        "published": "2026-12-09T20:59:22Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b18",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2-LATEST-STABLE",
+        "published": "2026-12-09T19:49:11Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1-LATEST-STABLE",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1-LATEST-STABLE",
+        "published": "2026-12-09T19:49:02Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "neo4j-2026.11.0",
+        "toolId": "neo4j",
+        "toolName": "Neo4j",
+        "domain": "database",
+        "version": "2026.11.0",
+        "published": "2026-12-08T12:08:36Z",
+        "url": "https://github.com/neo4j/neo4j/releases/tag/2026.11.0",
+        "repo": "neo4j/neo4j"
+      },
+      {
+        "id": "ollama-v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)",
+        "published": "2026-12-08T04:56:11Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+        "repo": "ollama/ollama"
+      }
+    ],
+    "errors": 89
+  },
+  {
     "date": "2026-12-10",
     "count": 76,
     "signals": [
