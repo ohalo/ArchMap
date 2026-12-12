@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-11T09:08:19+08:00",
+  "generatedAt": "2026-12-12T10:06:28+08:00",
   "queries": 12,
   "queryTopics": [
-    "vector-database",
     "llm-inference",
     "cloud-native",
     "devops",
@@ -13,7 +12,8 @@
     "key-value-store",
     "containers",
     "data-pipeline",
-    "search-engine"
+    "search-engine",
+    "kubernetes"
   ],
   "errors": [],
   "seen": [
@@ -40,12 +40,14 @@
     "firecracker-microvm/firecracker",
     "fjall-rs/fjall",
     "getsentry/sentry",
+    "githubdaily/githubdaily",
     "gitleaks/gitleaks",
     "glanceapp/glance",
     "go-gitea/gitea",
     "go-kratos/kratos",
     "gofr-dev/gofr",
     "gogf/gf",
+    "gogs/gogs",
     "google-ai-edge/mediapipe",
     "gyulyvgc/sniffnet",
     "highlight/highlight",
@@ -312,6 +314,54 @@
       "id": "auto-x64dbg",
       "firstSeen": "2026-12-10T11:30:00+08:00",
       "poolSince": "2026-12-10T11:30:00+08:00"
+    },
+    {
+      "repo": "GitHubDaily/GitHubDaily",
+      "name": "GitHubDaily",
+      "domain": "cloud",
+      "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
+      "url": "https://github.com/GitHubDaily/GitHubDaily",
+      "stars": 48670,
+      "language": "",
+      "topics": [
+        "ai",
+        "algorithms-and-data-structures",
+        "backend",
+        "developer-tools",
+        "development",
+        "frontend",
+        "github",
+        "java"
+      ],
+      "pushedAt": "2025-12-31T18:59:20Z",
+      "reason": "topic:kubernetes",
+      "id": "auto-githubdaily",
+      "firstSeen": "2026-12-12T10:06:28+08:00",
+      "poolSince": "2026-12-12T10:06:28+08:00"
+    },
+    {
+      "repo": "gogs/gogs",
+      "name": "gogs",
+      "domain": "cloud",
+      "description": "The painless way to host your own Git service",
+      "url": "https://github.com/gogs/gogs",
+      "stars": 48040,
+      "language": "Go",
+      "topics": [
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "docker",
+        "git",
+        "go",
+        "gogs",
+        "kubernetes"
+      ],
+      "pushedAt": "2026-12-01T23:33:50Z",
+      "reason": "topic:kubernetes",
+      "id": "auto-gogs",
+      "firstSeen": "2026-12-12T10:06:28+08:00",
+      "poolSince": "2026-12-12T10:06:28+08:00"
     },
     {
       "repo": "mitmproxy/mitmproxy",
@@ -614,54 +664,6 @@
       "pushedAt": "2026-12-10T00:52:27Z",
       "reason": "topic:data-pipeline",
       "id": "auto-dagu",
-      "firstSeen": "2026-12-10T11:04:29+08:00",
-      "poolSince": "2026-12-10T11:04:29+08:00"
-    },
-    {
-      "repo": "rudderlabs/rudder-server",
-      "name": "rudder-server",
-      "domain": "stream",
-      "description": "Privacy and Security focused Segment-alternative, in Golang and React  ",
-      "url": "https://github.com/rudderlabs/rudder-server",
-      "stars": 4521,
-      "language": "Go",
-      "topics": [
-        "bigquery",
-        "cdp",
-        "customer-data",
-        "customer-data-lake",
-        "customer-data-pipeline",
-        "customer-data-platform",
-        "data-engineering",
-        "data-integration"
-      ],
-      "pushedAt": "2026-12-10T02:48:16Z",
-      "reason": "topic:data-pipeline",
-      "id": "auto-rudder-server",
-      "firstSeen": "2026-12-10T11:04:29+08:00",
-      "poolSince": "2026-12-10T11:04:29+08:00"
-    },
-    {
-      "repo": "bruin-data/ingestr",
-      "name": "ingestr",
-      "domain": "stream",
-      "description": "ingestr is a CLI tool to copy data between any databases with a single command seamlessly.",
-      "url": "https://github.com/bruin-data/ingestr",
-      "stars": 4062,
-      "language": "Go",
-      "topics": [
-        "bigquery",
-        "copy-database",
-        "data-ingestion",
-        "data-integration",
-        "data-pipeline",
-        "duckdb",
-        "ingestion-pipeline",
-        "mssql"
-      ],
-      "pushedAt": "2026-12-09T12:55:46Z",
-      "reason": "topic:data-pipeline",
-      "id": "auto-ingestr",
       "firstSeen": "2026-12-10T11:04:29+08:00",
       "poolSince": "2026-12-10T11:04:29+08:00"
     }

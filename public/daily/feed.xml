@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 09:26:51 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:09:08 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-12（71 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-12</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Fluent Bit Experimental browser SDK be0588a21786db20cf0f2fd2e0cf0950a19401cb — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-be0588a21786db20cf0f2fd2e0cf0950a19401cb
+Fluent Bit Experimental browser SDK 0508b46516ce823be250c303d78df11bf41690a1 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-0508b46516ce823be250c303d78df11bf41690a1
+Linkerd edge-26.12.3 — https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.3
+Delta Lake v4.5.0: [Build][4.5] Make Spark 4.3 the default version (#8508) — https://github.com/delta-io/delta/releases/tag/v4.5.0
+FastAPI 0.168.0 — https://github.com/fastapi/fastapi/releases/tag/0.168.0
+Fluent Bit Experimental browser SDK 7b9a074b32f44dd164a0a50167b55392885aee87 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-7b9a074b32f44dd164a0a50167b55392885aee87
+sentry api@3.34.0 — https://github.com/getsentry/sentry/releases/tag/api%403.34.0
+Linkerd edge-26.12.2 — https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.2
+Fluent Bit Experimental browser SDK 8dafbb0524a6fd86ba6753e70cd59827a037ab3f — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-8dafbb0524a6fd86ba6753e70cd59827a037ab3f
+Fluent Bit Experimental browser SDK 4fd2940f0bc30eedecf257bb3ca8ef2dbe5654d8 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-4fd2940f0bc30eedecf257bb3ca8ef2dbe5654d8
+Mermaid @mermaid-js/shared@13.0.0-beta.3 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.3
+Mermaid @mermaid-js/plugin-math@13.0.0-beta.6 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.6
+Mermaid @mermaid-js/plugin-interactions@13.0.0-beta.6 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.6
+Mermaid @mermaid-js/plugin-icons@13.0.0-beta.6 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0-beta.6
+Mermaid @mermaid-js/plugin-html-labels@13.0.0-beta.2 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-html-labels%4013.0.0-beta.2
+Mermaid @mermaid-js/plugin-hand-drawn@13.0.0-beta.6 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-hand-drawn%4013.0.0-beta.6
+Mermaid @mermaid-js/plugin-autoload@13.0.0-beta.3 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-autoload%4013.0.0-beta.3
+Mermaid @mermaid-js/mermaid-max@13.0.0-beta.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fmermaid-max%4013.0.0-beta.1
+Mermaid @mermaid-js/mermaid-base@13.0.0-beta.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fmermaid-base%4013.0.0-beta.1
+Mermaid @mermaid-js/layout-tidy-tree@13.0.0-beta.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flayout-tidy-tree%4013.0.0-beta.1
+sentry api@3.33.0 — https://github.com/getsentry/sentry/releases/tag/api%403.33.0
+sentry api@3.32.0 — https://github.com/getsentry/sentry/releases/tag/api%403.32.0
+Fluent Bit Experimental browser SDK 6e753472c1709141e4974d84ebf9cd639365aab9 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-6e753472c1709141e4974d84ebf9cd639365aab9
+sentry api@3.31.0 — https://github.com/getsentry/sentry/releases/tag/api%403.31.0
+sentry api@3.30.0 — https://github.com/getsentry/sentry/releases/tag/api%403.30.0
+Fluent Bit Experimental browser SDK 5ba2cdf3929be9d3cd558babb0ce6d76374a5bae — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-5ba2cdf3929be9d3cd558babb0ce6d76374a5bae
+sentry api@3.29.1 — https://github.com/getsentry/sentry/releases/tag/api%403.29.1
+ClickHouse v26.9.53.10-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.53.10-stable
+sentry api@3.29.0 — https://github.com/getsentry/sentry/releases/tag/api%403.29.0
+ClickHouse v26.8.62.8-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.62.8-lts
+Grafana @grafana/ui@100.0.0 — https://github.com/grafana/grafana/releases/tag/%40grafana%2Fui%40100.0.0
+Grafana @grafana/plugin-compat@0.13.3 — https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.3
+sentry api@3.28.0 — https://github.com/getsentry/sentry/releases/tag/api%403.28.0
+Apache HBase 3.0.1RC0 — https://github.com/apache/hbase/releases/tag/3.0.1RC0
+ClickHouse v26.11.17.11-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.17.11-stable
+Grafana @grafana/ui@99.0.0 — https://github.com/grafana/grafana/releases/tag/%40grafana%2Fui%4099.0.0
+ClickHouse v26.10.28.11-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.28.11-stable
+sentry api@3.27.0 — https://github.com/getsentry/sentry/releases/tag/api%403.27.0
+Apache Airflow task-sdk/1.4.1 — https://github.com/apache/airflow/releases/tag/task-sdk%2F1.4.1
+Apache Airflow 3.4.1 — https://github.com/apache/airflow/releases/tag/3.4.1
+Apache Airflow constraints-3.4.1 — https://github.com/apache/airflow/releases/tag/constraints-3.4.1
+llama.cpp b13190: release : remove macos-cpu x64 job (#34402) — https://github.com/ggml-org/llama.cpp/releases/tag/b13190
+QuestDB 10.3.0 — https://github.com/questdb/questdb/releases/tag/10.3.0
+Apache Doris 4.1.6-rc01 — https://github.com/apache/doris/releases/tag/4.1.6-rc01
+Prometheus 3.17.0 / 2026-12-10 — https://github.com/prometheus/prometheus/releases/tag/v3.17.0
+Prometheus v0.317.0 — https://github.com/prometheus/prometheus/releases/tag/v0.317.0
+llama.cpp b13171 — https://github.com/ggml-org/llama.cpp/releases/tag/b13171
+llama.cpp b13170 — https://github.com/ggml-org/llama.cpp/releases/tag/b13170
+Fluent Bit Experimental browser SDK 26af7778b95dcdd148e4abe7afdddc94a7a2dcd7 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-26af7778b95dcdd148e4abe7afdddc94a7a2dcd7
+Fluent Bit Experimental browser SDK 8e931c3e5b827f22d3fbe4f03a97c7e06117e95f — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-8e931c3e5b827f22d3fbe4f03a97c7e06117e95f</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-11（22 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-11</link>

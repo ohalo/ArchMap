@@ -1,5 +1,722 @@
 [
   {
+    "date": "2026-12-12",
+    "count": 71,
+    "signals": [
+      {
+        "id": "fluentbit-Experimental browser SDK be0588a21786db20cf0f2fd2e0cf0950a19401cb",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK be0588a21786db20cf0f2fd2e0cf0950a19401cb",
+        "published": "2026-12-12T01:49:47Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-be0588a21786db20cf0f2fd2e0cf0950a19401cb",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 0508b46516ce823be250c303d78df11bf41690a1",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 0508b46516ce823be250c303d78df11bf41690a1",
+        "published": "2026-12-12T00:04:13Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-0508b46516ce823be250c303d78df11bf41690a1",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "linkerd-edge-26.12.3",
+        "toolId": "linkerd",
+        "toolName": "Linkerd",
+        "domain": "governance",
+        "version": "edge-26.12.3",
+        "published": "2026-12-11T23:26:15Z",
+        "url": "https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.3",
+        "repo": "linkerd/linkerd2"
+      },
+      {
+        "id": "delta-lake-v4.5.0: [Build][4.5] Make Spark 4.3 the default version (#8508)",
+        "toolId": "delta-lake",
+        "toolName": "Delta Lake",
+        "domain": "data-ai",
+        "version": "v4.5.0: [Build][4.5] Make Spark 4.3 the default version (#8508)",
+        "published": "2026-12-11T23:22:06Z",
+        "url": "https://github.com/delta-io/delta/releases/tag/v4.5.0",
+        "repo": "delta-io/delta"
+      },
+      {
+        "id": "fastapi-0.168.0",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.168.0",
+        "published": "2026-12-11T22:44:55Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.0",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 7b9a074b32f44dd164a0a50167b55392885aee87",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 7b9a074b32f44dd164a0a50167b55392885aee87",
+        "published": "2026-12-11T20:43:58Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-7b9a074b32f44dd164a0a50167b55392885aee87",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "auto-sentry-api@3.34.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.34.0",
+        "published": "2026-12-11T20:12:28Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.34.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "linkerd-edge-26.12.2",
+        "toolId": "linkerd",
+        "toolName": "Linkerd",
+        "domain": "governance",
+        "version": "edge-26.12.2",
+        "published": "2026-12-11T20:10:55Z",
+        "url": "https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.2",
+        "repo": "linkerd/linkerd2"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 8dafbb0524a6fd86ba6753e70cd59827a037ab3f",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 8dafbb0524a6fd86ba6753e70cd59827a037ab3f",
+        "published": "2026-12-11T20:09:55Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-8dafbb0524a6fd86ba6753e70cd59827a037ab3f",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 4fd2940f0bc30eedecf257bb3ca8ef2dbe5654d8",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 4fd2940f0bc30eedecf257bb3ca8ef2dbe5654d8",
+        "published": "2026-12-11T19:43:19Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-4fd2940f0bc30eedecf257bb3ca8ef2dbe5654d8",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "mermaid-@mermaid-js/shared@13.0.0-beta.3",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/shared@13.0.0-beta.3",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.3",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-math@13.0.0-beta.6",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-math@13.0.0-beta.6",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.6",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-interactions@13.0.0-beta.6",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-interactions@13.0.0-beta.6",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.6",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-icons@13.0.0-beta.6",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-icons@13.0.0-beta.6",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0-beta.6",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-html-labels@13.0.0-beta.2",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-html-labels@13.0.0-beta.2",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-html-labels%4013.0.0-beta.2",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-hand-drawn@13.0.0-beta.6",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-hand-drawn@13.0.0-beta.6",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-hand-drawn%4013.0.0-beta.6",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-autoload@13.0.0-beta.3",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-autoload@13.0.0-beta.3",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-autoload%4013.0.0-beta.3",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/mermaid-max@13.0.0-beta.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/mermaid-max@13.0.0-beta.1",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fmermaid-max%4013.0.0-beta.1",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/mermaid-base@13.0.0-beta.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/mermaid-base@13.0.0-beta.1",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fmermaid-base%4013.0.0-beta.1",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/layout-tidy-tree@13.0.0-beta.1",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/layout-tidy-tree@13.0.0-beta.1",
+        "published": "2026-12-11T19:27:59Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Flayout-tidy-tree%4013.0.0-beta.1",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "auto-sentry-api@3.33.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.33.0",
+        "published": "2026-12-11T19:23:00Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.33.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "auto-sentry-api@3.32.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.32.0",
+        "published": "2026-12-11T19:14:27Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.32.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 6e753472c1709141e4974d84ebf9cd639365aab9",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 6e753472c1709141e4974d84ebf9cd639365aab9",
+        "published": "2026-12-11T19:00:31Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-6e753472c1709141e4974d84ebf9cd639365aab9",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "auto-sentry-api@3.31.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.31.0",
+        "published": "2026-12-11T18:27:15Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.31.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "auto-sentry-api@3.30.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.30.0",
+        "published": "2026-12-11T18:19:05Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.30.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 5ba2cdf3929be9d3cd558babb0ce6d76374a5bae",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 5ba2cdf3929be9d3cd558babb0ce6d76374a5bae",
+        "published": "2026-12-11T17:56:36Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-5ba2cdf3929be9d3cd558babb0ce6d76374a5bae",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "auto-sentry-api@3.29.1",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.29.1",
+        "published": "2026-12-11T17:53:30Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.29.1",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "clickhouse-Release v26.9.53.10-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.53.10-stable",
+        "published": "2026-12-11T17:18:36Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.53.10-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "auto-sentry-api@3.29.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.29.0",
+        "published": "2026-12-11T16:57:13Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.29.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "clickhouse-Release v26.8.62.8-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.62.8-lts",
+        "published": "2026-12-11T15:45:35Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.62.8-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "grafana-@grafana/ui@100.0.0",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "@grafana/ui@100.0.0",
+        "published": "2026-12-11T15:34:02Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fui%40100.0.0",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "grafana-@grafana/plugin-compat@0.13.3",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "@grafana/plugin-compat@0.13.3",
+        "published": "2026-12-11T15:34:01Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.3",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "auto-sentry-api@3.28.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.28.0",
+        "published": "2026-12-11T15:11:15Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.28.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "hbase-3.0.1RC0",
+        "toolId": "hbase",
+        "toolName": "Apache HBase",
+        "domain": "database",
+        "version": "3.0.1RC0",
+        "published": "2026-12-11T15:03:54Z",
+        "url": "https://github.com/apache/hbase/releases/tag/3.0.1RC0",
+        "repo": "apache/hbase"
+      },
+      {
+        "id": "clickhouse-Release v26.11.17.11-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.17.11-stable",
+        "published": "2026-12-11T14:32:58Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.17.11-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "grafana-@grafana/ui@99.0.0",
+        "toolId": "grafana",
+        "toolName": "Grafana",
+        "domain": "observability",
+        "version": "@grafana/ui@99.0.0",
+        "published": "2026-12-11T13:58:18Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fui%4099.0.0",
+        "repo": "grafana/grafana"
+      },
+      {
+        "id": "clickhouse-Release v26.10.28.11-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.28.11-stable",
+        "published": "2026-12-11T13:30:28Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.28.11-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "auto-sentry-api@3.27.0",
+        "toolId": "auto-sentry",
+        "toolName": "sentry",
+        "domain": "cloud",
+        "version": "api@3.27.0",
+        "published": "2026-12-11T12:11:50Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.27.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "airflow-task-sdk/1.4.1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "task-sdk/1.4.1",
+        "published": "2026-12-11T11:39:43Z",
+        "url": "https://github.com/apache/airflow/releases/tag/task-sdk%2F1.4.1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-3.4.1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "3.4.1",
+        "published": "2026-12-11T11:39:32Z",
+        "url": "https://github.com/apache/airflow/releases/tag/3.4.1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-constraints-3.4.1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "constraints-3.4.1",
+        "published": "2026-12-11T11:37:57Z",
+        "url": "https://github.com/apache/airflow/releases/tag/constraints-3.4.1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "llama-cpp-b13190: release : remove macos-cpu x64 job (#34402)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13190: release : remove macos-cpu x64 job (#34402)",
+        "published": "2026-12-11T11:33:09Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "questdb-10.3.0",
+        "toolId": "questdb",
+        "toolName": "QuestDB",
+        "domain": "database",
+        "version": "10.3.0",
+        "published": "2026-12-11T10:48:46Z",
+        "url": "https://github.com/questdb/questdb/releases/tag/10.3.0",
+        "repo": "questdb/questdb"
+      },
+      {
+        "id": "apache-doris-4.1.6-rc01",
+        "toolId": "apache-doris",
+        "toolName": "Apache Doris",
+        "domain": "database",
+        "version": "4.1.6-rc01",
+        "published": "2026-12-11T10:09:12Z",
+        "url": "https://github.com/apache/doris/releases/tag/4.1.6-rc01",
+        "repo": "apache/doris"
+      },
+      {
+        "id": "prometheus-3.17.0 / 2026-12-10",
+        "toolId": "prometheus",
+        "toolName": "Prometheus",
+        "domain": "observability",
+        "version": "3.17.0 / 2026-12-10",
+        "published": "2026-12-11T09:08:54Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+        "repo": "prometheus/prometheus"
+      },
+      {
+        "id": "prometheus-v0.317.0",
+        "toolId": "prometheus",
+        "toolName": "Prometheus",
+        "domain": "observability",
+        "version": "v0.317.0",
+        "published": "2026-12-11T08:19:59Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0",
+        "repo": "prometheus/prometheus"
+      },
+      {
+        "id": "llama-cpp-b13171",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13171",
+        "published": "2026-12-11T06:54:11Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13170",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13170",
+        "published": "2026-12-11T06:02:23Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 26af7778b95dcdd148e4abe7afdddc94a7a2dcd7",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 26af7778b95dcdd148e4abe7afdddc94a7a2dcd7",
+        "published": "2026-12-11T04:41:42Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-26af7778b95dcdd148e4abe7afdddc94a7a2dcd7",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 8e931c3e5b827f22d3fbe4f03a97c7e06117e95f",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 8e931c3e5b827f22d3fbe4f03a97c7e06117e95f",
+        "published": "2026-12-11T03:32:31Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-8e931c3e5b827f22d3fbe4f03a97c7e06117e95f",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 41628afa1a332f66505d07130cad47e581e08e2c",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 41628afa1a332f66505d07130cad47e581e08e2c",
+        "published": "2026-12-11T02:31:30Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-41628afa1a332f66505d07130cad47e581e08e2c",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "llama-cpp-b13186",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13186",
+        "published": "2026-12-11T00:51:42Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13186",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "ollama-v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
+        "published": "2026-12-10T23:47:56Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "fastapi-0.167.0",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.167.0",
+        "published": "2026-12-10T18:06:57Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.167.0",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "dagster-1.13.33 (core) / 0.29.33 (libraries)",
+        "toolId": "dagster",
+        "toolName": "Dagster",
+        "domain": "data-ai",
+        "version": "1.13.33 (core) / 0.29.33 (libraries)",
+        "published": "2026-12-10T17:46:55Z",
+        "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.33",
+        "repo": "dagster-io/dagster"
+      },
+      {
+        "id": "llama-cpp-b13178: model: add Dspark Spark2.5 support (#34316)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13178: model: add Dspark Spark2.5 support (#34316)",
+        "published": "2026-12-10T17:23:13Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13178",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13177: server: add service mode, control endpoint via .sock (#31489)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13177: server: add service mode, control endpoint via .sock (#31489)",
+        "published": "2026-12-10T17:19:22Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13177",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-meilisearch-v1.60.1 🐦‍⬛",
+        "toolId": "auto-meilisearch",
+        "toolName": "meilisearch",
+        "domain": "data-ai",
+        "version": "v1.60.1 🐦‍⬛",
+        "published": "2026-12-10T16:22:34Z",
+        "url": "https://github.com/meilisearch/meilisearch/releases/tag/v1.60.1",
+        "repo": "meilisearch/meilisearch"
+      },
+      {
+        "id": "llama-cpp-b13176: vulkan : fix scalar flash attention for narrow KV tiles (#33779)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13176: vulkan : fix scalar flash attention for narrow KV tiles (#33779)",
+        "published": "2026-12-10T16:09:48Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13176",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.9.52.10-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.52.10-stable",
+        "published": "2026-12-10T15:22:12Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.52.10-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13174: dflash : load and apply optional attention biases (#34254)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13174: dflash : load and apply optional attention biases (#34254)",
+        "published": "2026-12-10T14:59:41Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13174",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.11.16.15-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.16.15-stable",
+        "published": "2026-12-10T14:17:23Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.16.15-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13173: ggml-zdnn: tile flash attention kv by nnpa_max_dim_idx_size (#34118)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13173: ggml-zdnn: tile flash attention kv by nnpa_max_dim_idx_size (#34118)",
+        "published": "2026-12-10T13:36:32Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13173",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13172: model : rename Kolibri to Bienenelfe (#34301)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13172: model : rename Kolibri to Bienenelfe (#34301)",
+        "published": "2026-12-10T13:30:27Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13172",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.10.27.16-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.27.16-stable",
+        "published": "2026-12-10T13:15:20Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.27.16-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "tempo-v3.1.2",
+        "toolId": "tempo",
+        "toolName": "Grafana Tempo",
+        "domain": "observability",
+        "version": "v3.1.2",
+        "published": "2026-12-10T12:15:02Z",
+        "url": "https://github.com/grafana/tempo/releases/tag/v3.1.2",
+        "repo": "grafana/tempo"
+      },
+      {
+        "id": "clickhouse-Release v26.8.61.11-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.61.11-lts",
+        "published": "2026-12-10T11:42:54Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.61.11-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "tempo-v3.0.6",
+        "toolId": "tempo",
+        "toolName": "Grafana Tempo",
+        "domain": "observability",
+        "version": "v3.0.6",
+        "published": "2026-12-10T10:35:43Z",
+        "url": "https://github.com/grafana/tempo/releases/tag/v3.0.6",
+        "repo": "grafana/tempo"
+      },
+      {
+        "id": "tempo-v2.10.11",
+        "toolId": "tempo",
+        "toolName": "Grafana Tempo",
+        "domain": "observability",
+        "version": "v2.10.11",
+        "published": "2026-12-10T10:31:22Z",
+        "url": "https://github.com/grafana/tempo/releases/tag/v2.10.11",
+        "repo": "grafana/tempo"
+      },
+      {
+        "id": "flink-release-2.4.0-rc1",
+        "toolId": "flink",
+        "toolName": "Apache Flink",
+        "domain": "stream",
+        "version": "release-2.4.0-rc1",
+        "published": "2026-12-10T07:49:06Z",
+        "url": "https://github.com/apache/flink/releases/tag/release-2.4.0-rc1",
+        "repo": "apache/flink"
+      },
+      {
+        "id": "auto-data-juicer-Release v1.6.4: Robot & Video Operators; Ray Image Deduplication; Native MinHash Wheels",
+        "toolId": "auto-data-juicer",
+        "toolName": "data-juicer",
+        "domain": "stream",
+        "version": "v1.6.4: Robot & Video Operators; Ray Image Deduplication; Native MinHash Wheels",
+        "published": "2026-12-10T07:12:11Z",
+        "url": "https://github.com/datajuicer/data-juicer/releases/tag/v1.6.4",
+        "repo": "datajuicer/data-juicer"
+      }
+    ],
+    "errors": 2
+  },
+  {
     "date": "2026-12-11",
     "count": 22,
     "signals": [

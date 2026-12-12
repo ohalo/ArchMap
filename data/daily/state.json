@@ -1,87 +1,15 @@
 {
-  "lastRun": "2026-12-11T01:26:51.706543+00:00",
+  "lastRun": "2026-12-12T02:09:08.670412+00:00",
   "reposTotal": 157,
-  "reposFetched": 68,
+  "reposFetched": 155,
   "errors": [
     {
-      "repo": "alibaba/arthas",
-      "error": "<urlopen error timed out>"
+      "repo": "githubdaily/githubdaily",
+      "error": "releases.atom 为空"
     },
     {
-      "repo": "alibaba/canal",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "allegro/bigcache",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "ansible/ansible",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/airflow",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/dolphinscheduler",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/doris",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/druid",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/dubbo",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/flink",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/flink-cdc",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/hadoop",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/hbase",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/hudi",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/iceberg",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/kafka",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/parquet-java",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/pulsar",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/rocketmq",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/skywalking",
-      "error": "<urlopen error timed out>"
+      "repo": "searxng/searxng",
+      "error": "releases.atom 为空"
     }
   ],
   "baseline": false
