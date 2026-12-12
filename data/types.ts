@@ -31,6 +31,8 @@ export interface Tool {
   alternatives: string[];
   url: string;
   github?: string;
+  /** 主题标签（自动收录条目填写，取值须在白名单内；人工条目可缺省） */
+  tags?: string[];
   /** 半年未复核自动提示过期 */
   lastVerified: string;
   health: Health;

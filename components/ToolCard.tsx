@@ -45,6 +45,7 @@ export function ToolCard({ tool, compact = false }: { tool: Tool; compact?: bool
           <div className="mb-3 flex flex-wrap items-center gap-1.5">
             <span className="tag">{domain?.name ?? tool.domain}</span>
             <span className="tag">{tool.subgroup}</span>
+            {tool.tags?.map(t => <span key={t} className="tag">{t}</span>)}
             <LicenseBadge tool={tool} />
           </div>
           <ul className="mb-3 space-y-1">

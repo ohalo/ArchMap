@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T15:08:22+08:00",
+  "minimumRequired": 3,
+  "admittedCount": 12,
+  "meetsMinimum": true,
+  "admitted": [
+    {
+      "name": "netdata",
+      "repo": "netdata/netdata",
+      "url": "https://github.com/netdata/netdata",
+      "id": "netdata",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "tags": [
+        "监控",
+        "可观测性"
+      ],
+      "reason": "主题关键词命中 metrics, dashboard, observability, visualization → 归入 observability / Metrics 与可视化",
+      "evidence": {
+        "http": 200,
+        "stars": 81855,
+        "keywordHits": [
+          "metrics",
+          "dashboard",
+          "observability",
+          "visualization",
+          "grafana"
+        ]
+      }
+    },
+    {
+      "name": "caddy",
+      "repo": "caddyserver/caddy",
+      "url": "https://github.com/caddyserver/caddy",
+      "id": "caddy",
+      "domain": "traffic",
+      "subgroup": "负载均衡",
+      "tags": [
+        "Web服务器"
+      ],
+      "reason": "主题关键词命中 web server, caddy → 归入 traffic / 负载均衡",
+      "evidence": {
+        "http": 200,
+        "stars": 80182,
+        "keywordHits": [
+          "web server",
+          "caddy"
+        ]
+      }
+    },
+    {
+      "name": "act",
+      "repo": "nektos/act",
+      "url": "https://github.com/nektos/act",
+      "id": "act",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 ci, github actions, devops, act → 归入 cloud / 镜像仓库与 CI/CD",
+      "evidence": {
+        "http": 200,
+        "stars": 72913,
+        "keywordHits": [
+          "ci",
+          "github actions",
+          "devops",
+          "act",
+          "git"
+        ]
+      }
+    },
+    {
+      "name": "pathway",
+      "repo": "pathwaycom/pathway",
+      "url": "https://github.com/pathwaycom/pathway",
+      "id": "pathway",
+      "domain": "stream",
+      "subgroup": "流处理",
+      "tags": [
+        "流处理"
+      ],
+      "reason": "主题关键词命中 stream processing, dataflow, real-time → 归入 stream / 流处理",
+      "evidence": {
+        "http": 200,
+        "stars": 61902,
+        "keywordHits": [
+          "stream processing",
+          "dataflow",
+          "real-time"
+        ]
+      }
+    },
+    {
+      "name": "meilisearch",
+      "repo": "meilisearch/meilisearch",
+      "url": "https://github.com/meilisearch/meilisearch",
+      "id": "meilisearch",
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "tags": [
+        "搜索引擎"
+      ],
+      "reason": "主题关键词命中 search engine, meilisearch → 归入 database / 文档与 KV",
+      "evidence": {
+        "http": 200,
+        "stars": 60177,
+        "keywordHits": [
+          "search engine",
+          "meilisearch"
+        ]
+      }
+    },
+    {
+      "name": "gitea",
+      "repo": "go-gitea/gitea",
+      "url": "https://github.com/go-gitea/gitea",
+      "id": "gitea",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 ci, cd, devops, gitea → 归入 cloud / 镜像仓库与 CI/CD",
+      "evidence": {
+        "http": 200,
+        "stars": 59562,
+        "keywordHits": [
+          "ci",
+          "cd",
+          "devops",
+          "gitea",
+          "git"
+        ]
+      }
+    },
+    {
+      "name": "serviette",
+      "repo": "pathwaycom/serviette",
+      "url": "https://github.com/pathwaycom/serviette",
+      "id": "serviette",
+      "domain": "database",
+      "subgroup": "向量数据库",
+      "tags": [
+        "向量检索"
+      ],
+      "reason": "主题关键词命中 vector, rag → 归入 database / 向量数据库",
+      "evidence": {
+        "http": 200,
+        "stars": 58612,
+        "keywordHits": [
+          "vector",
+          "rag"
+        ]
+      }
+    },
+    {
+      "name": "llama_index",
+      "repo": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "id": "llama-index",
+      "domain": "data-ai",
+      "subgroup": "LLM 推理与服务化",
+      "tags": [
+        "数据编排"
+      ],
+      "reason": "主题关键词命中 llm → 归入 data-ai / LLM 推理与服务化",
+      "evidence": {
+        "http": 200,
+        "stars": 53198,
+        "keywordHits": [
+          "llm"
+        ]
+      }
+    },
+    {
+      "name": "x64dbg",
+      "repo": "x64dbg/x64dbg",
+      "url": "https://github.com/x64dbg/x64dbg",
+      "id": "x64dbg",
+      "domain": "productivity",
+      "subgroup": "调试与压测",
+      "tags": [
+        "调试"
+      ],
+      "reason": "主题关键词命中 debugger, debugging, x64dbg → 归入 productivity / 调试与压测",
+      "evidence": {
+        "http": 200,
+        "stars": 50530,
+        "keywordHits": [
+          "debugger",
+          "debugging",
+          "x64dbg"
+        ]
+      }
+    },
+    {
+      "name": "gogs",
+      "repo": "gogs/gogs",
+      "url": "https://github.com/gogs/gogs",
+      "id": "gogs",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 gogs, git service, git → 归入 cloud / 镜像仓库与 CI/CD",
+      "evidence": {
+        "http": 200,
+        "stars": 48040,
+        "keywordHits": [
+          "gogs",
+          "git service",
+          "git"
+        ]
+      }
+    },
+    {
+      "name": "mitmproxy",
+      "repo": "mitmproxy/mitmproxy",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "id": "mitmproxy",
+      "domain": "productivity",
+      "subgroup": "调试与压测",
+      "tags": [
+        "调试"
+      ],
+      "reason": "主题关键词命中 debugging, proxy, mitm, mitmproxy → 归入 productivity / 调试与压测",
+      "evidence": {
+        "http": 200,
+        "stars": 47419,
+        "keywordHits": [
+          "debugging",
+          "proxy",
+          "mitm",
+          "mitmproxy"
+        ]
+      }
+    },
+    {
+      "name": "sentry",
+      "repo": "getsentry/sentry",
+      "url": "https://github.com/getsentry/sentry",
+      "id": "sentry",
+      "domain": "observability",
+      "subgroup": "Tracing 与 APM",
+      "tags": [
+        "APM",
+        "链路追踪"
+      ],
+      "reason": "主题关键词命中 apm, error tracking, sentry → 归入 observability / Tracing 与 APM",
+      "evidence": {
+        "http": 200,
+        "stars": 45968,
+        "keywordHits": [
+          "apm",
+          "error tracking",
+          "sentry"
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "repo": "GitHubDaily/GitHubDaily",
+      "name": "GitHubDaily",
+      "reason": "黑名单：内容聚合/非基础设施，非选型对象"
+    }
+  ],
+  "deferred": [
+    {
+      "repo": "searxng/searxng",
+      "name": "searxng",
+      "stars": 40410,
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "ItzCrazyKns/Vane",
+      "name": "Vane",
+      "stars": 38483,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "typesense/typesense",
+      "name": "typesense",
+      "stars": 27215,
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "valeriansaliou/sonic",
+      "name": "sonic",
+      "stars": 21403,
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "quickwit-oss/tantivy",
+      "name": "tantivy",
+      "stars": 16573,
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "opensearch-project/OpenSearch",
+      "name": "OpenSearch",
+      "stars": 14140,
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "datajuicer/data-juicer",
+      "name": "data-juicer",
+      "stars": 7312,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "snowplow/snowplow",
+      "name": "snowplow",
+      "stars": 7053,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "apache/flink-cdc",
+      "name": "flink-cdc",
+      "stars": 6498,
+      "domain": "stream",
+      "subgroup": "事件总线与 CDC",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "clidey/whodb",
+      "name": "whodb",
+      "stars": 5082,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "dagucloud/dagu",
+      "name": "dagu",
+      "stars": 4794,
+      "domain": "data-ai",
+      "subgroup": "调度与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    }
+  ],
+  "notAdmittedReason": null,
+  "catalogTotalBefore": 134,
+  "catalogTotalAfter": 146
+}

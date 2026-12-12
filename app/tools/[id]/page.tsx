@@ -54,6 +54,7 @@ export default async function ToolPage({ params }: { params: Promise<{ id: strin
           <div className="mb-2 flex flex-wrap items-center gap-2">
             <span className="tag">{domain?.name}</span>
             <span className="tag">{t.subgroup}</span>
+            {t.tags?.map(tag => <span key={tag} className="tag">{tag}</span>)}
             <LicenseBadge tool={t} />
             <HealthBadge health={t.health} />
           </div>

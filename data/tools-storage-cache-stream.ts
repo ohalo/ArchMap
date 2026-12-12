@@ -284,4 +284,15 @@ export const storageCacheStreamTools: Tool[] = [
     license:'Apache-2.0', licenseRisk:'safe', maturity:{since:2016,stars:'~5k',latest:'随 Kafka 4.x',activity:'活跃'},
     production:'大量 Kafka 数据管道的标准接入层',
     alternatives:['debezium','canal'], url:'https://kafka.apache.org/documentation/#connect', github:'apache/kafka', lastVerified:'2026-11', health:'active' },
+
+  // ── 每日自动收录 ──────────────────────────────────────────
+  { id:'pathway', name:'pathway', domain:'stream', subgroup:'流处理',
+    tagline:'pathway：流处理领域的开源实现',
+    problems:['流处理场景下提供开源、可自托管的实现','在不依赖闭源服务的前提下满足该类需求','Python 技术栈可参与二次开发与定制'],
+    goodWhen:'需要自建 流处理、对数据驻留或成本有要求，且团队具备 Python 运维能力的中大型场景',
+    badWhen:'已有成熟托管服务且规模很小，或团队不具备该组件的运维能力时，不必自建',
+    specs:[['语言','Python'],['Stars','~61k'],['许可证','需确认（未获取到）'],['形态','开源自托管']],
+    license:'需确认（未获取到）', licenseRisk:'caution', maturity:{since:2022,stars:'~61k',latest:'持续更新',activity:'活跃'},
+    production:'GitHub 约 61902 stars，活跃维护，被广泛用于 流处理 场景',
+    alternatives:['flink','spark-streaming'], url:'https://github.com/pathwaycom/pathway', github:'pathwaycom/pathway', lastVerified:'2026-12', health:'active' },
 ];

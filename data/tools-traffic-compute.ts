@@ -303,4 +303,15 @@ export const trafficComputeTools: Tool[] = [
     license:'MIT', licenseRisk:'safe', maturity:{since:2016,stars:'~13k',latest:'0.30+',activity:'活跃'},
     production:'边缘计算与内部平台工程场景',
     alternatives:['kubernetes'], url:'https://www.openfaas.com/', github:'openfaas/faas', lastVerified:'2026-11', health:'active' },
+
+  // ── 每日自动收录 ──────────────────────────────────────────
+  { id:'caddy', name:'caddy', domain:'traffic', subgroup:'负载均衡',
+    tagline:'caddy：负载均衡领域的开源实现',
+    problems:['负载均衡场景下提供开源、可自托管的实现','在不依赖闭源服务的前提下满足该类需求','Go 技术栈可参与二次开发与定制'],
+    goodWhen:'需要自建 负载均衡、对数据驻留或成本有要求，且团队具备 Go 运维能力的中大型场景',
+    badWhen:'已有成熟托管服务且规模很小，或团队不具备该组件的运维能力时，不必自建',
+    specs:[['语言','Go'],['Stars','~80k'],['许可证','Apache-2.0'],['形态','开源自托管']],
+    license:'Apache-2.0', licenseRisk:'safe', maturity:{since:2015,stars:'~80k',latest:'持续更新',activity:'活跃'},
+    production:'GitHub 约 80182 stars，活跃维护，被广泛用于 负载均衡 场景',
+    alternatives:['nginx','haproxy'], url:'https://github.com/caddyserver/caddy', github:'caddyserver/caddy', lastVerified:'2026-12', health:'active' },
 ];
