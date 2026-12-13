@@ -71,6 +71,72 @@
       "date": "2026-12-12",
       "domain": "observability",
       "subgroup": "Tracing 与 APM"
+    },
+    "searxng/searxng": {
+      "id": "searxng",
+      "date": "2026-12-13",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "itzcrazykns/vane": {
+      "id": "vane",
+      "date": "2026-12-13",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "typesense/typesense": {
+      "id": "typesense",
+      "date": "2026-12-13",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "valeriansaliou/sonic": {
+      "id": "sonic",
+      "date": "2026-12-13",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "quickwit-oss/tantivy": {
+      "id": "tantivy",
+      "date": "2026-12-13",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "opensearch-project/opensearch": {
+      "id": "opensearch",
+      "date": "2026-12-13",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "johnkerl/miller": {
+      "id": "miller",
+      "date": "2026-12-13",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "mage-ai/mage-ai": {
+      "id": "mage-ai",
+      "date": "2026-12-13",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "turbot/steampipe": {
+      "id": "steampipe",
+      "date": "2026-12-13",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "datajuicer/data-juicer": {
+      "id": "data-juicer",
+      "date": "2026-12-13",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "snowplow/snowplow": {
+      "id": "snowplow",
+      "date": "2026-12-13",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
     }
   }
 }

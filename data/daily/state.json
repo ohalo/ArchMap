@@ -1,15 +1,87 @@
 {
-  "lastRun": "2026-12-12T02:09:08.670412+00:00",
+  "lastRun": "2026-12-13T02:05:52.960166+00:00",
   "reposTotal": 157,
-  "reposFetched": 155,
+  "reposFetched": 56,
   "errors": [
     {
-      "repo": "githubdaily/githubdaily",
-      "error": "releases.atom 为空"
+      "repo": "alibaba/arthas",
+      "error": "<urlopen error timed out>"
     },
     {
-      "repo": "searxng/searxng",
-      "error": "releases.atom 为空"
+      "repo": "alibaba/sentinel",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/airflow",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/doris",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/druid",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/flink",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hadoop",
+      "error": "The read operation timed out"
+    },
+    {
+      "repo": "apache/hbase",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/iceberg",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/kafka",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/skywalking",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/spark",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/thrift",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apereo/cas",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "arangodb/arangodb",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "argoproj/argo-cd",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "ben-manes/caffeine",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "borgbackup/borg",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "caddyserver/caddy",
+      "error": "<urlopen error timed out>"
     }
   ],
   "baseline": false

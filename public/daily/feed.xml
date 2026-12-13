@@ -6,8 +6,16 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 10:09:08 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:05:52 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-13（0 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-13</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+      <description></description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-12（71 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-12</link>

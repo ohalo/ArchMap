@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-13",
+    "count": 0,
+    "signals": [],
+    "errors": 101
+  },
+  {
     "date": "2026-12-12",
     "count": 71,
     "signals": [
