@@ -1,5 +1,232 @@
 [
   {
+    "date": "2026-12-14",
+    "count": 22,
+    "signals": [
+      {
+        "id": "llama-cpp-b13255",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13255",
+        "published": "2026-12-13T23:43:09Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13255",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13254",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13254",
+        "published": "2026-12-13T21:49:22Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13254",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13253",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13253",
+        "published": "2026-12-13T21:48:26Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13253",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13252: opencl: check weight widths in fused norm and rms_norm (#34535)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13252: opencl: check weight widths in fused norm and rms_norm (#34535)",
+        "published": "2026-12-13T21:47:27Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13252",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)",
+        "published": "2026-12-13T19:17:19Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13250",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 11b1abf9ce8eb925d648fd9f78ab688f18750592",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 11b1abf9ce8eb925d648fd9f78ab688f18750592",
+        "published": "2026-12-13T17:23:42Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-11b1abf9ce8eb925d648fd9f78ab688f18750592",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "clickhouse-Release v26.9.55.4-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.55.4-stable",
+        "published": "2026-12-13T16:28:44Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.55.4-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.8.64.6-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.64.6-lts",
+        "published": "2026-12-13T15:10:30Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.64.6-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.11.19.9-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.19.9-stable",
+        "published": "2026-12-13T14:14:06Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.19.9-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.10.30.10-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.30.10-stable",
+        "published": "2026-12-13T13:15:57Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.30.10-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13235",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13235",
+        "published": "2026-12-13T02:39:20Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 1e4c96b8caf165fe75aa36213dee8a6483abb290",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 1e4c96b8caf165fe75aa36213dee8a6483abb290",
+        "published": "2026-12-13T00:14:49Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-1e4c96b8caf165fe75aa36213dee8a6483abb290",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "memcached-1.6.47",
+        "toolId": "memcached",
+        "toolName": "Memcached",
+        "domain": "cache",
+        "version": "1.6.47",
+        "published": "2026-12-12T20:58:12Z",
+        "url": "https://github.com/memcached/memcached/releases/tag/1.6.47",
+        "repo": "memcached/memcached"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 1295bbe4a3459e1db720b4f3d7f9b0fac2adc128",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 1295bbe4a3459e1db720b4f3d7f9b0fac2adc128",
+        "published": "2026-12-12T18:38:16Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-1295bbe4a3459e1db720b4f3d7f9b0fac2adc128",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "clickhouse-Release v26.9.54.4-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.54.4-stable",
+        "published": "2026-12-12T16:28:08Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.54.4-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "sentry-api@3.35.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@3.35.0",
+        "published": "2026-12-12T15:40:02Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.35.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "clickhouse-Release v26.8.63.7-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.63.7-lts",
+        "published": "2026-12-12T15:09:28Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.63.7-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.11.18.10-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.18.10-stable",
+        "published": "2026-12-12T14:11:25Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.18.10-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.10.29.14-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.29.14-stable",
+        "published": "2026-12-12T13:13:17Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.29.14-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 36f1fefc4597cd14fe63cb6d05ec486359d28e1b",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 36f1fefc4597cd14fe63cb6d05ec486359d28e1b",
+        "published": "2026-12-12T04:24:36Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-36f1fefc4597cd14fe63cb6d05ec486359d28e1b",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "llama-cpp-b13209",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13209",
+        "published": "2026-12-12T03:57:21Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "delta-lake-Delta Lake 4.5.0",
+        "toolId": "delta-lake",
+        "toolName": "Delta Lake",
+        "domain": "data-ai",
+        "version": "Delta Lake 4.5.0",
+        "published": "2026-12-12T02:14:20Z",
+        "url": "https://github.com/delta-io/delta/releases/tag/v4.5.0",
+        "repo": "delta-io/delta"
+      }
+    ],
+    "errors": 2
+  },
+  {
     "date": "2026-12-13",
     "count": 0,
     "signals": [],

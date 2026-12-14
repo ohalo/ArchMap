@@ -1,229 +1,10 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T10:06:08+08:00",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:25:47+08:00",
   "minimumRequired": 3,
-  "admittedCount": 11,
-  "meetsMinimum": true,
-  "admitted": [
-    {
-      "name": "searxng",
-      "repo": "searxng/searxng",
-      "url": "https://github.com/searxng/searxng",
-      "id": "searxng",
-      "domain": "database",
-      "subgroup": "文档与 KV",
-      "tags": [
-        "搜索引擎"
-      ],
-      "reason": "主题关键词命中 search engine → 归入 database / 文档与 KV",
-      "evidence": {
-        "http": 200,
-        "stars": 40410,
-        "keywordHits": [
-          "search engine"
-        ]
-      }
-    },
-    {
-      "name": "Vane",
-      "repo": "ItzCrazyKns/Vane",
-      "url": "https://github.com/ItzCrazyKns/Vane",
-      "id": "vane",
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 ci → 归入 cloud / 镜像仓库与 CI/CD",
-      "evidence": {
-        "http": 200,
-        "stars": 38483,
-        "keywordHits": [
-          "ci"
-        ]
-      }
-    },
-    {
-      "name": "typesense",
-      "repo": "typesense/typesense",
-      "url": "https://github.com/typesense/typesense",
-      "id": "typesense",
-      "domain": "database",
-      "subgroup": "文档与 KV",
-      "tags": [
-        "搜索引擎"
-      ],
-      "reason": "主题关键词命中 search engine, elasticsearch, typesense → 归入 database / 文档与 KV",
-      "evidence": {
-        "http": 200,
-        "stars": 27215,
-        "keywordHits": [
-          "search engine",
-          "elasticsearch",
-          "typesense"
-        ]
-      }
-    },
-    {
-      "name": "sonic",
-      "repo": "valeriansaliou/sonic",
-      "url": "https://github.com/valeriansaliou/sonic",
-      "id": "sonic",
-      "domain": "database",
-      "subgroup": "文档与 KV",
-      "tags": [
-        "搜索引擎"
-      ],
-      "reason": "主题关键词命中 elasticsearch → 归入 database / 文档与 KV",
-      "evidence": {
-        "http": 200,
-        "stars": 21403,
-        "keywordHits": [
-          "elasticsearch"
-        ]
-      }
-    },
-    {
-      "name": "tantivy",
-      "repo": "quickwit-oss/tantivy",
-      "url": "https://github.com/quickwit-oss/tantivy",
-      "id": "tantivy",
-      "domain": "database",
-      "subgroup": "文档与 KV",
-      "tags": [
-        "搜索引擎"
-      ],
-      "reason": "主题关键词命中 search engine, full-text search, lucene, tantivy → 归入 database / 文档与 KV",
-      "evidence": {
-        "http": 200,
-        "stars": 16573,
-        "keywordHits": [
-          "search engine",
-          "full-text search",
-          "lucene",
-          "tantivy"
-        ]
-      }
-    },
-    {
-      "name": "OpenSearch",
-      "repo": "opensearch-project/OpenSearch",
-      "url": "https://github.com/opensearch-project/OpenSearch",
-      "id": "opensearch",
-      "domain": "database",
-      "subgroup": "文档与 KV",
-      "tags": [
-        "搜索引擎"
-      ],
-      "reason": "主题关键词命中 search engine, opensearch → 归入 database / 文档与 KV",
-      "evidence": {
-        "http": 200,
-        "stars": 14140,
-        "keywordHits": [
-          "search engine",
-          "opensearch"
-        ]
-      }
-    },
-    {
-      "name": "miller",
-      "repo": "johnkerl/miller",
-      "url": "https://github.com/johnkerl/miller",
-      "id": "miller",
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 devops → 归入 cloud / 镜像仓库与 CI/CD",
-      "evidence": {
-        "http": 200,
-        "stars": 10075,
-        "keywordHits": [
-          "devops"
-        ]
-      }
-    },
-    {
-      "name": "mage-ai",
-      "repo": "mage-ai/mage-ai",
-      "url": "https://github.com/mage-ai/mage-ai",
-      "id": "mage-ai",
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 ci, pipeline → 归入 cloud / 镜像仓库与 CI/CD",
-      "evidence": {
-        "http": 200,
-        "stars": 8855,
-        "keywordHits": [
-          "ci",
-          "pipeline"
-        ]
-      }
-    },
-    {
-      "name": "steampipe",
-      "repo": "turbot/steampipe",
-      "url": "https://github.com/turbot/steampipe",
-      "id": "steampipe",
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 ci, devops → 归入 cloud / 镜像仓库与 CI/CD",
-      "evidence": {
-        "http": 200,
-        "stars": 8039,
-        "keywordHits": [
-          "ci",
-          "devops"
-        ]
-      }
-    },
-    {
-      "name": "data-juicer",
-      "repo": "datajuicer/data-juicer",
-      "url": "https://github.com/datajuicer/data-juicer",
-      "id": "data-juicer",
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 ci, pipeline → 归入 cloud / 镜像仓库与 CI/CD",
-      "evidence": {
-        "http": 200,
-        "stars": 7312,
-        "keywordHits": [
-          "ci",
-          "pipeline"
-        ]
-      }
-    },
-    {
-      "name": "snowplow",
-      "repo": "snowplow/snowplow",
-      "url": "https://github.com/snowplow/snowplow",
-      "id": "snowplow",
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 pipeline → 归入 cloud / 镜像仓库与 CI/CD",
-      "evidence": {
-        "http": 200,
-        "stars": 7053,
-        "keywordHits": [
-          "pipeline"
-        ]
-      }
-    }
-  ],
+  "admittedCount": 0,
+  "meetsMinimum": false,
+  "admitted": [],
   "rejected": [
     {
       "repo": "netdata/netdata",
@@ -289,10 +70,65 @@
       "repo": "getsentry/sentry",
       "name": "sentry",
       "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "searxng/searxng",
+      "name": "searxng",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "ItzCrazyKns/Vane",
+      "name": "Vane",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "typesense/typesense",
+      "name": "typesense",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "valeriansaliou/sonic",
+      "name": "sonic",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "quickwit-oss/tantivy",
+      "name": "tantivy",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "opensearch-project/OpenSearch",
+      "name": "OpenSearch",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "johnkerl/miller",
+      "name": "miller",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "mage-ai/mage-ai",
+      "name": "mage-ai",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "turbot/steampipe",
+      "name": "steampipe",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "datajuicer/data-juicer",
+      "name": "data-juicer",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "snowplow/snowplow",
+      "name": "snowplow",
+      "reason": "已在目录或已收录（幂等跳过）"
     }
   ],
   "deferred": [],
-  "notAdmittedReason": null,
-  "catalogTotalBefore": 146,
+  "notAdmittedReason": "verify 通过仅 0 条，低于最低 3 条，按「宁缺毋滥」不凑数",
+  "catalogTotalBefore": 157,
   "catalogTotalAfter": 157
 }

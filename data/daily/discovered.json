@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-13T09:50:01+08:00",
+  "generatedAt": "2026-12-14T09:19:35+08:00",
   "queries": 12,
   "queryTopics": [
-    "cloud-native",
     "devops",
     "security",
     "message-queue",
@@ -13,7 +12,8 @@
     "data-pipeline",
     "search-engine",
     "kubernetes",
-    "etl"
+    "etl",
+    "tracing"
   ],
   "errors": [],
   "seen": [
