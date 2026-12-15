@@ -1,5 +1,422 @@
 [
   {
+    "date": "2026-12-15",
+    "count": 41,
+    "signals": [
+      {
+        "id": "llama-cpp-b13304",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13304",
+        "published": "2026-12-15T00:50:37Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13304",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13302",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13302",
+        "published": "2026-12-15T00:34:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13302",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13299",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13299",
+        "published": "2026-12-15T00:20:19Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13299",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13298",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13298",
+        "published": "2026-12-15T00:02:35Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13298",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "fluentbit-v5.2.2: ci: run Dockle from the pinned upstream release",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "v5.2.2: ci: run Dockle from the pinned upstream release",
+        "published": "2026-12-14T21:02:08Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.2",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "llama-cpp-b13306",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13306",
+        "published": "2026-12-14T20:58:43Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13306",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13305: vulkan: support the internal op ggml_internal_top_k_rows (#34421)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13305: vulkan: support the internal op ggml_internal_top_k_rows (#34421)",
+        "published": "2026-12-14T20:58:24Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13305",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "ollama-v0.40.23",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.23",
+        "published": "2026-12-14T20:48:44Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "clickhouse-v27.1.1.1-new",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v27.1.1.1-new",
+        "published": "2026-12-14T20:10:02Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v27.1.1.1-new",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "arangodb-v3.12.15",
+        "toolId": "arangodb",
+        "toolName": "ArangoDB",
+        "domain": "database",
+        "version": "v3.12.15",
+        "published": "2026-12-14T19:30:28Z",
+        "url": "https://github.com/arangodb/arangodb/releases/tag/v3.12.15",
+        "repo": "arangodb/arangodb"
+      },
+      {
+        "id": "llama-cpp-b13269",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13269",
+        "published": "2026-12-14T18:33:27Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "sentry-api@3.38.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@3.38.0",
+        "published": "2026-12-14T18:30:02Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.38.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "arangodb-v4.0.0",
+        "toolId": "arangodb",
+        "toolName": "ArangoDB",
+        "domain": "database",
+        "version": "v4.0.0",
+        "published": "2026-12-14T18:28:55Z",
+        "url": "https://github.com/arangodb/arangodb/releases/tag/v4.0.0",
+        "repo": "arangodb/arangodb"
+      },
+      {
+        "id": "grpc-Release v1.85.5",
+        "toolId": "grpc",
+        "toolName": "gRPC",
+        "domain": "compute",
+        "version": "v1.85.5",
+        "published": "2026-12-14T18:21:59Z",
+        "url": "https://github.com/grpc/grpc/releases/tag/v1.85.5",
+        "repo": "grpc/grpc"
+      },
+      {
+        "id": "grpc-Release v1.86.1",
+        "toolId": "grpc",
+        "toolName": "gRPC",
+        "domain": "compute",
+        "version": "v1.86.1",
+        "published": "2026-12-14T18:15:21Z",
+        "url": "https://github.com/grpc/grpc/releases/tag/v1.86.1",
+        "repo": "grpc/grpc"
+      },
+      {
+        "id": "spark-streaming-v4.0.6-rc1",
+        "toolId": "spark-streaming",
+        "toolName": "Spark Streaming",
+        "domain": "stream",
+        "version": "v4.0.6-rc1",
+        "published": "2026-12-14T18:14:29Z",
+        "url": "https://github.com/apache/spark/releases/tag/v4.0.6-rc1",
+        "repo": "apache/spark"
+      },
+      {
+        "id": "fastapi-0.168.1",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.168.1",
+        "published": "2026-12-14T18:08:29Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.1",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "airflow-python-client/3.4.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "python-client/3.4.1rc1",
+        "published": "2026-12-14T17:56:12Z",
+        "url": "https://github.com/apache/airflow/releases/tag/python-client%2F3.4.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "sentry-api@3.37.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@3.37.0",
+        "published": "2026-12-14T17:48:00Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.37.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "drawio-v32.8.8",
+        "toolId": "drawio",
+        "toolName": "draw.io / diagrams.net",
+        "domain": "productivity",
+        "version": "v32.8.8",
+        "published": "2026-12-14T17:19:32Z",
+        "url": "https://github.com/jgraph/drawio/releases/tag/v32.8.8",
+        "repo": "jgraph/drawio"
+      },
+      {
+        "id": "rabbitmq-RabbitMQ 4.4.2",
+        "toolId": "rabbitmq",
+        "toolName": "RabbitMQ",
+        "domain": "stream",
+        "version": "RabbitMQ 4.4.2",
+        "published": "2026-12-14T17:07:16Z",
+        "url": "https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.2",
+        "repo": "rabbitmq/rabbitmq-server"
+      },
+      {
+        "id": "rabbitmq-RabbitMQ 4.3.9",
+        "toolId": "rabbitmq",
+        "toolName": "RabbitMQ",
+        "domain": "stream",
+        "version": "RabbitMQ 4.3.9",
+        "published": "2026-12-14T17:07:04Z",
+        "url": "https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.3.9",
+        "repo": "rabbitmq/rabbitmq-server"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK a67350b8c83e07c5b706d22617890f2346b57c74",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK a67350b8c83e07c5b706d22617890f2346b57c74",
+        "published": "2026-12-14T16:43:19Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-a67350b8c83e07c5b706d22617890f2346b57c74",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "clickhouse-Release v26.9.56.21-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.56.21-stable",
+        "published": "2026-12-14T16:38:45Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.56.21-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 73376a045e02815f15ada83ba23f6041bf18e0cb",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 73376a045e02815f15ada83ba23f6041bf18e0cb",
+        "published": "2026-12-14T15:54:52Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-73376a045e02815f15ada83ba23f6041bf18e0cb",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "sentry-api@3.36.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@3.36.0",
+        "published": "2026-12-14T15:30:55Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%403.36.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "loki-v4.0.0-rc.7",
+        "toolId": "loki",
+        "toolName": "Grafana Loki",
+        "domain": "observability",
+        "version": "v4.0.0-rc.7",
+        "published": "2026-12-14T15:24:18Z",
+        "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7",
+        "repo": "grafana/loki"
+      },
+      {
+        "id": "clickhouse-Release v26.8.65.19-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.65.19-lts",
+        "published": "2026-12-14T15:17:29Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.65.19-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13267",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13267",
+        "published": "2026-12-14T15:09:31Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 2ed9d5f93e677c792fd557736c5f906d9f08496c",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 2ed9d5f93e677c792fd557736c5f906d9f08496c",
+        "published": "2026-12-14T14:50:50Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-2ed9d5f93e677c792fd557736c5f906d9f08496c",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "clickhouse-Release v26.11.20.21-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.20.21-stable",
+        "published": "2026-12-14T14:17:04Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.20.21-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.10.31.19-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.31.19-stable",
+        "published": "2026-12-14T13:18:26Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.31.19-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13265",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13265",
+        "published": "2026-12-14T13:13:16Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "modsecurity-v3.0.18",
+        "toolId": "modsecurity",
+        "toolName": "ModSecurity",
+        "domain": "traffic",
+        "version": "v3.0.18",
+        "published": "2026-12-14T13:09:36Z",
+        "url": "https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.18",
+        "repo": "owasp-modsecurity/modsecurity"
+      },
+      {
+        "id": "modsecurity-v2.9.16",
+        "toolId": "modsecurity",
+        "toolName": "ModSecurity",
+        "domain": "traffic",
+        "version": "v2.9.16",
+        "published": "2026-12-14T12:59:58Z",
+        "url": "https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v2.9.16",
+        "repo": "owasp-modsecurity/modsecurity"
+      },
+      {
+        "id": "llama-cpp-b13264",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13264",
+        "published": "2026-12-14T12:53:14Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "airflow-Apache Airflow 3.4.1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "Apache Airflow 3.4.1",
+        "published": "2026-12-14T12:49:14Z",
+        "url": "https://github.com/apache/airflow/releases/tag/3.4.1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "dubbo-3.3.8",
+        "toolId": "dubbo",
+        "toolName": "Apache Dubbo",
+        "domain": "compute",
+        "version": "3.3.8",
+        "published": "2026-12-14T10:32:14Z",
+        "url": "https://github.com/apache/dubbo/releases/tag/3.3.8",
+        "repo": "apache/dubbo"
+      },
+      {
+        "id": "debezium-v3.8.0.CR1",
+        "toolId": "debezium",
+        "toolName": "Debezium",
+        "domain": "stream",
+        "version": "v3.8.0.CR1",
+        "published": "2026-12-14T10:11:21Z",
+        "url": "https://github.com/debezium/debezium/releases/tag/v3.8.0.CR1",
+        "repo": "debezium/debezium"
+      },
+      {
+        "id": "apache-doris-Apache Doris 4.2.0 Release",
+        "toolId": "apache-doris",
+        "toolName": "Apache Doris",
+        "domain": "database",
+        "version": "Apache Doris 4.2.0 Release",
+        "published": "2026-12-14T04:41:30Z",
+        "url": "https://github.com/apache/doris/releases/tag/4.2.0",
+        "repo": "apache/doris"
+      },
+      {
+        "id": "delta-lake-dbi-20261213-dc7a18dd0: [Kernel] Set DBI version to 4.5.0-3d497f9ca-dbi",
+        "toolId": "delta-lake",
+        "toolName": "Delta Lake",
+        "domain": "data-ai",
+        "version": "dbi-20261213-dc7a18dd0: [Kernel] Set DBI version to 4.5.0-3d497f9ca-dbi",
+        "published": "2026-12-13T22:33:46Z",
+        "url": "https://github.com/delta-io/delta/releases/tag/dbi-20261213-dc7a18dd0",
+        "repo": "delta-io/delta"
+      }
+    ],
+    "errors": 2
+  },
+  {
     "date": "2026-12-14",
     "count": 22,
     "signals": [

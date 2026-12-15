@@ -1,10 +1,30 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:25:47+08:00",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T09:06:33+08:00",
   "minimumRequired": 3,
-  "admittedCount": 0,
+  "admittedCount": 1,
   "meetsMinimum": false,
-  "admitted": [],
+  "admitted": [
+    {
+      "name": "supabase",
+      "repo": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "id": "supabase",
+      "domain": "database",
+      "subgroup": "向量数据库",
+      "tags": [
+        "向量检索"
+      ],
+      "reason": "主题关键词命中 embedding → 归入 database / 向量数据库",
+      "evidence": {
+        "http": 200,
+        "stars": 115982,
+        "keywordHits": [
+          "embedding"
+        ]
+      }
+    }
+  ],
   "rejected": [
     {
       "repo": "netdata/netdata",
@@ -120,15 +140,10 @@
       "repo": "datajuicer/data-juicer",
       "name": "data-juicer",
       "reason": "已在目录或已收录（幂等跳过）"
-    },
-    {
-      "repo": "snowplow/snowplow",
-      "name": "snowplow",
-      "reason": "已在目录或已收录（幂等跳过）"
     }
   ],
   "deferred": [],
-  "notAdmittedReason": "verify 通过仅 0 条，低于最低 3 条，按「宁缺毋滥」不凑数",
+  "notAdmittedReason": "verify 通过仅 1 条，低于最低 3 条，按「宁缺毋滥」不凑数",
   "catalogTotalBefore": 157,
-  "catalogTotalAfter": 157
+  "catalogTotalAfter": 158
 }

@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-14T09:19:35+08:00",
+  "generatedAt": "2026-12-15T09:02:08+08:00",
   "queries": 12,
   "queryTopics": [
-    "devops",
     "security",
     "message-queue",
     "distributed-database",
@@ -13,7 +12,8 @@
     "search-engine",
     "kubernetes",
     "etl",
-    "tracing"
+    "tracing",
+    "database"
   ],
   "errors": [],
   "seen": [
@@ -92,6 +92,7 @@
     "skytable/skytable",
     "skyzh/mini-lsm",
     "snowplow/snowplow",
+    "supabase/supabase",
     "surrealdb/surrealdb",
     "the-vibe-company/quivr",
     "threedotslabs/watermill",
@@ -106,6 +107,30 @@
     "zeromicro/go-zero"
   ],
   "candidates": [
+    {
+      "repo": "supabase/supabase",
+      "name": "supabase",
+      "domain": "database",
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "url": "https://github.com/supabase/supabase",
+      "stars": 115982,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "alternative",
+        "auth",
+        "database",
+        "deno",
+        "embeddings",
+        "example",
+        "firebase"
+      ],
+      "pushedAt": "2026-12-15T00:40:38Z",
+      "reason": "topic:database",
+      "id": "auto-supabase",
+      "firstSeen": "2026-12-15T09:02:08+08:00",
+      "poolSince": "2026-12-15T09:02:08+08:00"
+    },
     {
       "repo": "netdata/netdata",
       "name": "netdata",
@@ -643,30 +668,6 @@
       "pushedAt": "2026-12-10T02:17:52Z",
       "reason": "topic:data-pipeline",
       "id": "auto-data-juicer",
-      "firstSeen": "2026-12-10T11:04:29+08:00",
-      "poolSince": "2026-12-10T11:04:29+08:00"
-    },
-    {
-      "repo": "snowplow/snowplow",
-      "name": "snowplow",
-      "domain": "stream",
-      "description": "The leader in Customer Data Infrastructure",
-      "url": "https://github.com/snowplow/snowplow",
-      "stars": 7053,
-      "language": "Scala",
-      "topics": [
-        "analytics",
-        "data",
-        "data-collection",
-        "data-pipeline",
-        "marketing-analytics",
-        "product-analytics",
-        "snowplow",
-        "snowplow-events"
-      ],
-      "pushedAt": "2026-12-04T15:05:44Z",
-      "reason": "topic:data-pipeline",
-      "id": "auto-snowplow",
       "firstSeen": "2026-12-10T11:04:29+08:00",
       "poolSince": "2026-12-10T11:04:29+08:00"
     }
