@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 09:06:12 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:08:45 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-16（55 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-16</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>etcd v3.7.5 — https://github.com/etcd-io/etcd/releases/tag/v3.7.5
+etcd tests/v3.7.5 — https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.7.5
+etcd etcdutl/v3.7.5 — https://github.com/etcd-io/etcd/releases/tag/etcdutl%2Fv3.7.5
+etcd server/v3.7.5 — https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.7.5
+etcd pkg/v3.7.5 — https://github.com/etcd-io/etcd/releases/tag/pkg%2Fv3.7.5
+etcd v3.6.18 — https://github.com/etcd-io/etcd/releases/tag/v3.6.18
+etcd tests/v3.6.18 — https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.6.18
+etcd etcdutl/v3.6.18 — https://github.com/etcd-io/etcd/releases/tag/etcdutl%2Fv3.6.18
+etcd server/v3.6.18 — https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.6.18
+etcd pkg/v3.6.18 — https://github.com/etcd-io/etcd/releases/tag/pkg%2Fv3.6.18
+mitmproxy mitmproxy 12.3.2 — https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.2
+gRPC v1.84.5 — https://github.com/grpc/grpc/releases/tag/v1.84.5
+llama.cpp b13358 — https://github.com/ggml-org/llama.cpp/releases/tag/b13358
+llama.cpp b13357 — https://github.com/ggml-org/llama.cpp/releases/tag/b13357
+llama.cpp b13356 — https://github.com/ggml-org/llama.cpp/releases/tag/b13356
+llama.cpp b13355 — https://github.com/ggml-org/llama.cpp/releases/tag/b13355
+llama.cpp b13350 — https://github.com/ggml-org/llama.cpp/releases/tag/b13350
+llama.cpp b13346 — https://github.com/ggml-org/llama.cpp/releases/tag/b13346
+Dagster 1.13.34 (core) / 0.29.34 (libraries) — https://github.com/dagster-io/dagster/releases/tag/1.13.34
+llama.cpp b13345 — https://github.com/ggml-org/llama.cpp/releases/tag/b13345
+llama.cpp b13344 — https://github.com/ggml-org/llama.cpp/releases/tag/b13344
+llama.cpp b13343 — https://github.com/ggml-org/llama.cpp/releases/tag/b13343
+Apache Pulsar v5.0.2-candidate-1 — https://github.com/apache/pulsar/releases/tag/v5.0.2-candidate-1
+Argo CD v3.5.13 — https://github.com/argoproj/argo-cd/releases/tag/v3.5.13
+Argo CD v3.6.7 — https://github.com/argoproj/argo-cd/releases/tag/v3.6.7
+Argo CD v3.4.19 — https://github.com/argoproj/argo-cd/releases/tag/v3.4.19
+sentry 26.12.0 — https://github.com/getsentry/sentry/releases/tag/26.12.0
+Argo CD stable: Merge pull request #31772 from argoproj/update-version-1797354142 — https://github.com/argoproj/argo-cd/releases/tag/stable
+Argo CD gitops-engine/v3.6.7: Merge pull request #31772 from argoproj/update-version-179 — https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.7
+ClickHouse v26.9.57.25-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.57.25-stable
+Apache Pulsar v4.0.15-candidate-1 — https://github.com/apache/pulsar/releases/tag/v4.0.15-candidate-1
+NATS v2.15.4 — https://github.com/nats-io/nats-server/releases/tag/v2.15.4
+Keycloak 26.8.3 — https://github.com/keycloak/keycloak/releases/tag/26.8.3
+Keycloak 26.6.10 — https://github.com/keycloak/keycloak/releases/tag/26.6.10
+Keycloak 26.4.19 — https://github.com/keycloak/keycloak/releases/tag/26.4.19
+llama.cpp b13353 — https://github.com/ggml-org/llama.cpp/releases/tag/b13353
+Apache Pulsar v4.2.6-candidate-1 — https://github.com/apache/pulsar/releases/tag/v4.2.6-candidate-1
+ClickHouse v26.8.66.20-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.66.20-lts
+Elasticsearch Elasticsearch 9.5.8 — https://github.com/elastic/elasticsearch/releases/tag/v9.5.8
+NATS v2.14.11 — https://github.com/nats-io/nats-server/releases/tag/v2.14.11
+ClickHouse v26.11.21.36-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.21.36-stable
+Qdrant v1.20.4 — https://github.com/qdrant/qdrant/releases/tag/v1.20.4
+Visual Studio Code 1.151 — https://github.com/microsoft/vscode/releases/tag/1.151.0
+Jenkins 2.595 — https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.595
+Milvus v3.0.8: fix: [3.0] use the LOW pool for asynchronous cache warmup loads (#56901) — https://github.com/milvus-io/milvus/releases/tag/v3.0.8
+ClickHouse v26.10.32.31-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.32.31-stable
+snowplow dbt-snowplow-utils/1.1.1 — https://github.com/snowplow/snowplow/releases/tag/dbt-snowplow-utils%2F1.1.1
+NestJS v11.2.13 — https://github.com/nestjs/nest/releases/tag/v11.2.13
+NestJS v12.7.0 — https://github.com/nestjs/nest/releases/tag/v12.7.0
+Apache Flink release-2.4.0-rc2 — https://github.com/apache/flink/releases/tag/release-2.4.0-rc2</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-15（41 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-15</link>
@@ -709,30 +766,6 @@ Nacos 3.3.1(Nov 27th, 2026) — https://github.com/alibaba/nacos/releases/tag/3.
 TiDB v26.3.27 — https://github.com/pingcap/tidb/releases/tag/v26.3.27
 TiDB v8.5.4-20261127-d31481e — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261127-d31481e
 Fluent Bit Experimental browser SDK 04030dcdb1594d6e4ec8148ea888770f21f1cf44 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-04030dcdb1594d6e4ec8148ea888770f21f1cf44</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-11-26（17 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-26</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-      <description>HashiCorp Consul troubleshoot/v0.10.2 — https://github.com/hashicorp/consul/releases/tag/troubleshoot%2Fv0.10.2
-HashiCorp Consul envoyextensions/v0.11.2 — https://github.com/hashicorp/consul/releases/tag/envoyextensions%2Fv0.11.2
-HashiCorp Consul api/v1.35.1 — https://github.com/hashicorp/consul/releases/tag/api%2Fv1.35.1
-NestJS v12.6.3 — https://github.com/nestjs/nest/releases/tag/v12.6.3
-Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95 — https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0
-HashiCorp Consul sdk/v0.19.1 — https://github.com/hashicorp/consul/releases/tag/sdk%2Fv0.19.1
-HashiCorp Consul proto-public/v0.9.1 — https://github.com/hashicorp/consul/releases/tag/proto-public%2Fv0.9.1
-Apache Flink release-2.3.1-rc3 — https://github.com/apache/flink/releases/tag/release-2.3.1-rc3
-Ollama v0.40.19-rc0 — https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0
-Valkey 9.2.1 — https://github.com/valkey-io/valkey/releases/tag/9.2.1
-Velero v1.18.5-rc.1 — https://github.com/velero-io/velero/releases/tag/v1.18.5-rc.1
-TiDB v8.5.8-20261126-53c105c: planner: expand value-preserving virtual filters in MPP — https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261126-53c105c
-Apache Flink release-1.20.6-rc4 — https://github.com/apache/flink/releases/tag/release-1.20.6-rc4
-Cosign v3.1.6 — https://github.com/sigstore/cosign/releases/tag/v3.1.6
-HAProxy v3.5-dev14 — https://github.com/haproxy/haproxy/releases/tag/v3.5-dev14
-draw.io / diagrams.net v32.7.7 — https://github.com/jgraph/drawio/releases/tag/v32.7.7
-Jenkins 2.580.3 — https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.580.3</description>
       <category>架构选型</category>
     </item>
   </channel>

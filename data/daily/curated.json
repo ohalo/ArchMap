@@ -143,6 +143,12 @@
       "date": "2026-12-15",
       "domain": "database",
       "subgroup": "向量数据库"
+    },
+    "grantjenks/python-diskcache": {
+      "id": "python-diskcache",
+      "date": "2026-12-16",
+      "domain": "cache",
+      "subgroup": "分布式缓存"
     }
   }
 }

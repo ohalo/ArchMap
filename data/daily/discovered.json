@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-15T09:02:08+08:00",
+  "generatedAt": "2026-12-16T09:03:20+08:00",
   "queries": 12,
   "queryTopics": [
-    "security",
     "message-queue",
     "distributed-database",
     "monitoring",
@@ -13,7 +12,8 @@
     "kubernetes",
     "etl",
     "tracing",
-    "database"
+    "database",
+    "observability"
   ],
   "errors": [],
   "seen": [
@@ -49,6 +49,7 @@
     "gogf/gf",
     "gogs/gogs",
     "google-ai-edge/mediapipe",
+    "grantjenks/python-diskcache",
     "gyulyvgc/sniffnet",
     "highlight/highlight",
     "itzcrazykns/vane",
@@ -648,28 +649,25 @@
       "poolSince": "2026-12-13T09:50:01+08:00"
     },
     {
-      "repo": "datajuicer/data-juicer",
-      "name": "data-juicer",
-      "domain": "stream",
-      "description": "Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷",
-      "url": "https://github.com/datajuicer/data-juicer",
-      "stars": 7312,
+      "repo": "grantjenks/python-diskcache",
+      "name": "python-diskcache",
+      "domain": "database",
+      "description": "Python disk-backed cache (Django-compatible). Faster than Redis and Memcached. Pure-Python.",
+      "url": "https://github.com/grantjenks/python-diskcache",
+      "stars": 2920,
       "language": "Python",
       "topics": [
-        "data",
-        "data-analysis",
-        "data-pipeline",
-        "data-processing",
-        "data-science",
-        "data-visualization",
-        "foundation-models",
-        "instruction-tuning"
+        "cache",
+        "filesystem",
+        "key-value-store",
+        "persistence",
+        "python"
       ],
-      "pushedAt": "2026-12-10T02:17:52Z",
-      "reason": "topic:data-pipeline",
-      "id": "auto-data-juicer",
-      "firstSeen": "2026-12-10T11:04:29+08:00",
-      "poolSince": "2026-12-10T11:04:29+08:00"
+      "pushedAt": "2026-12-15T06:07:21Z",
+      "reason": "topic:key-value-store",
+      "id": "auto-python-diskcache",
+      "firstSeen": "2026-12-16T09:03:20+08:00",
+      "poolSince": "2026-12-16T09:03:20+08:00"
     }
   ]
 }

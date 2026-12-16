@@ -1,5 +1,562 @@
 [
   {
+    "date": "2026-12-16",
+    "count": 55,
+    "signals": [
+      {
+        "id": "etcd-v3.7.5",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "v3.7.5",
+        "published": "2026-12-16T00:38:52Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-tests/v3.7.5",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "tests/v3.7.5",
+        "published": "2026-12-16T00:28:17Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.7.5",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-etcdutl/v3.7.5",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "etcdutl/v3.7.5",
+        "published": "2026-12-16T00:28:13Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/etcdutl%2Fv3.7.5",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-server/v3.7.5",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "server/v3.7.5",
+        "published": "2026-12-16T00:28:11Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.7.5",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-pkg/v3.7.5",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "pkg/v3.7.5",
+        "published": "2026-12-16T00:28:04Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/pkg%2Fv3.7.5",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-v3.6.18",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "v3.6.18",
+        "published": "2026-12-16T00:19:28Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/v3.6.18",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-tests/v3.6.18",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "tests/v3.6.18",
+        "published": "2026-12-16T00:12:55Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.6.18",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-etcdutl/v3.6.18",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "etcdutl/v3.6.18",
+        "published": "2026-12-16T00:12:51Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/etcdutl%2Fv3.6.18",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-server/v3.6.18",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "server/v3.6.18",
+        "published": "2026-12-16T00:12:48Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.6.18",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "etcd-pkg/v3.6.18",
+        "toolId": "etcd",
+        "toolName": "etcd",
+        "domain": "database",
+        "version": "pkg/v3.6.18",
+        "published": "2026-12-16T00:12:42Z",
+        "url": "https://github.com/etcd-io/etcd/releases/tag/pkg%2Fv3.6.18",
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "id": "mitmproxy-mitmproxy 12.3.2",
+        "toolId": "mitmproxy",
+        "toolName": "mitmproxy",
+        "domain": "productivity",
+        "version": "mitmproxy 12.3.2",
+        "published": "2026-12-15T23:35:28Z",
+        "url": "https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.2",
+        "repo": "mitmproxy/mitmproxy"
+      },
+      {
+        "id": "grpc-Release v1.84.5",
+        "toolId": "grpc",
+        "toolName": "gRPC",
+        "domain": "compute",
+        "version": "v1.84.5",
+        "published": "2026-12-15T23:33:11Z",
+        "url": "https://github.com/grpc/grpc/releases/tag/v1.84.5",
+        "repo": "grpc/grpc"
+      },
+      {
+        "id": "llama-cpp-b13358",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13358",
+        "published": "2026-12-15T23:24:23Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13357",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13357",
+        "published": "2026-12-15T23:06:08Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13357",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13356",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13356",
+        "published": "2026-12-15T22:48:50Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13356",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13355",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13355",
+        "published": "2026-12-15T22:30:12Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13355",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13350",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13350",
+        "published": "2026-12-15T21:59:27Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13350",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13346",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13346",
+        "published": "2026-12-15T21:46:43Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13346",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "dagster-1.13.34 (core) / 0.29.34 (libraries)",
+        "toolId": "dagster",
+        "toolName": "Dagster",
+        "domain": "data-ai",
+        "version": "1.13.34 (core) / 0.29.34 (libraries)",
+        "published": "2026-12-15T21:37:14Z",
+        "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.34",
+        "repo": "dagster-io/dagster"
+      },
+      {
+        "id": "llama-cpp-b13345",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13345",
+        "published": "2026-12-15T21:23:11Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13345",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13344",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13344",
+        "published": "2026-12-15T20:55:45Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13344",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13343",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13343",
+        "published": "2026-12-15T20:41:39Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13343",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "pulsar-v5.0.2-candidate-1",
+        "toolId": "pulsar",
+        "toolName": "Apache Pulsar",
+        "domain": "stream",
+        "version": "v5.0.2-candidate-1",
+        "published": "2026-12-15T20:34:27Z",
+        "url": "https://github.com/apache/pulsar/releases/tag/v5.0.2-candidate-1",
+        "repo": "apache/pulsar"
+      },
+      {
+        "id": "argocd-v3.5.13",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.5.13",
+        "published": "2026-12-15T18:13:16Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.13",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "argocd-v3.6.7",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.6.7",
+        "published": "2026-12-15T18:04:24Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "argocd-v3.4.19",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "v3.4.19",
+        "published": "2026-12-15T18:04:16Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.19",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "sentry-26.12.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "26.12.0",
+        "published": "2026-12-15T17:40:10Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/26.12.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "argocd-stable: Merge pull request #31772 from argoproj/update-version-1797354142",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "stable: Merge pull request #31772 from argoproj/update-version-1797354142",
+        "published": "2026-12-15T17:12:53Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/stable",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "argocd-gitops-engine/v3.6.7: Merge pull request #31772 from argoproj/update-version-1797354142",
+        "toolId": "argocd",
+        "toolName": "Argo CD",
+        "domain": "cloud",
+        "version": "gitops-engine/v3.6.7: Merge pull request #31772 from argoproj/update-version-179",
+        "published": "2026-12-15T17:12:53Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.7",
+        "repo": "argoproj/argo-cd"
+      },
+      {
+        "id": "clickhouse-Release v26.9.57.25-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.9.57.25-stable",
+        "published": "2026-12-15T16:44:34Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.57.25-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "pulsar-v4.0.15-candidate-1",
+        "toolId": "pulsar",
+        "toolName": "Apache Pulsar",
+        "domain": "stream",
+        "version": "v4.0.15-candidate-1",
+        "published": "2026-12-15T16:40:35Z",
+        "url": "https://github.com/apache/pulsar/releases/tag/v4.0.15-candidate-1",
+        "repo": "apache/pulsar"
+      },
+      {
+        "id": "nats-Release v2.15.4",
+        "toolId": "nats",
+        "toolName": "NATS",
+        "domain": "stream",
+        "version": "v2.15.4",
+        "published": "2026-12-15T16:24:02Z",
+        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.15.4",
+        "repo": "nats-io/nats-server"
+      },
+      {
+        "id": "keycloak-26.8.3",
+        "toolId": "keycloak",
+        "toolName": "Keycloak",
+        "domain": "security",
+        "version": "26.8.3",
+        "published": "2026-12-15T16:12:33Z",
+        "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.3",
+        "repo": "keycloak/keycloak"
+      },
+      {
+        "id": "keycloak-26.6.10",
+        "toolId": "keycloak",
+        "toolName": "Keycloak",
+        "domain": "security",
+        "version": "26.6.10",
+        "published": "2026-12-15T15:42:15Z",
+        "url": "https://github.com/keycloak/keycloak/releases/tag/26.6.10",
+        "repo": "keycloak/keycloak"
+      },
+      {
+        "id": "keycloak-26.4.19",
+        "toolId": "keycloak",
+        "toolName": "Keycloak",
+        "domain": "security",
+        "version": "26.4.19",
+        "published": "2026-12-15T15:36:27Z",
+        "url": "https://github.com/keycloak/keycloak/releases/tag/26.4.19",
+        "repo": "keycloak/keycloak"
+      },
+      {
+        "id": "llama-cpp-b13353",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13353",
+        "published": "2026-12-15T15:34:19Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13353",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "pulsar-v4.2.6-candidate-1",
+        "toolId": "pulsar",
+        "toolName": "Apache Pulsar",
+        "domain": "stream",
+        "version": "v4.2.6-candidate-1",
+        "published": "2026-12-15T15:19:31Z",
+        "url": "https://github.com/apache/pulsar/releases/tag/v4.2.6-candidate-1",
+        "repo": "apache/pulsar"
+      },
+      {
+        "id": "clickhouse-Release v26.8.66.20-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.66.20-lts",
+        "published": "2026-12-15T15:15:34Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.66.20-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "elasticsearch-Elasticsearch 9.5.8",
+        "toolId": "elasticsearch",
+        "toolName": "Elasticsearch",
+        "domain": "observability",
+        "version": "Elasticsearch 9.5.8",
+        "published": "2026-12-15T15:07:23Z",
+        "url": "https://github.com/elastic/elasticsearch/releases/tag/v9.5.8",
+        "repo": "elastic/elasticsearch"
+      },
+      {
+        "id": "nats-Release v2.14.11",
+        "toolId": "nats",
+        "toolName": "NATS",
+        "domain": "stream",
+        "version": "v2.14.11",
+        "published": "2026-12-15T14:28:55Z",
+        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.14.11",
+        "repo": "nats-io/nats-server"
+      },
+      {
+        "id": "clickhouse-Release v26.11.21.36-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.21.36-stable",
+        "published": "2026-12-15T14:14:21Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.21.36-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "qdrant-v1.20.4",
+        "toolId": "qdrant",
+        "toolName": "Qdrant",
+        "domain": "database",
+        "version": "v1.20.4",
+        "published": "2026-12-15T13:55:57Z",
+        "url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.4",
+        "repo": "qdrant/qdrant"
+      },
+      {
+        "id": "vscode-1.151",
+        "toolId": "vscode",
+        "toolName": "Visual Studio Code",
+        "domain": "productivity",
+        "version": "1.151",
+        "published": "2026-12-15T13:31:17Z",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
+        "repo": "microsoft/vscode"
+      },
+      {
+        "id": "jenkins-2.595",
+        "toolId": "jenkins",
+        "toolName": "Jenkins",
+        "domain": "cloud",
+        "version": "2.595",
+        "published": "2026-12-15T13:22:11Z",
+        "url": "https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.595",
+        "repo": "jenkinsci/jenkins"
+      },
+      {
+        "id": "milvus-v3.0.8: fix: [3.0] use the LOW pool for asynchronous cache warmup loads (#56901)",
+        "toolId": "milvus",
+        "toolName": "Milvus",
+        "domain": "database",
+        "version": "v3.0.8: fix: [3.0] use the LOW pool for asynchronous cache warmup loads (#56901)",
+        "published": "2026-12-15T13:20:17Z",
+        "url": "https://github.com/milvus-io/milvus/releases/tag/v3.0.8",
+        "repo": "milvus-io/milvus"
+      },
+      {
+        "id": "clickhouse-Release v26.10.32.31-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.32.31-stable",
+        "published": "2026-12-15T13:17:44Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.32.31-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "snowplow-dbt-snowplow-utils/1.1.1",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "dbt-snowplow-utils/1.1.1",
+        "published": "2026-12-15T12:08:53Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/dbt-snowplow-utils%2F1.1.1",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "nestjs-v11.2.13",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v11.2.13",
+        "published": "2026-12-15T10:04:55Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v11.2.13",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "nestjs-v12.7.0",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v12.7.0",
+        "published": "2026-12-15T09:03:07Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v12.7.0",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "flink-release-2.4.0-rc2",
+        "toolId": "flink",
+        "toolName": "Apache Flink",
+        "domain": "stream",
+        "version": "release-2.4.0-rc2",
+        "published": "2026-12-15T07:25:06Z",
+        "url": "https://github.com/apache/flink/releases/tag/release-2.4.0-rc2",
+        "repo": "apache/flink"
+      },
+      {
+        "id": "vllm-v0.36.0rc0",
+        "toolId": "vllm",
+        "toolName": "vLLM",
+        "domain": "data-ai",
+        "version": "v0.36.0rc0",
+        "published": "2026-12-15T07:03:10Z",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "id": "fluentbit-Fluent Bit 5.2.2",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Fluent Bit 5.2.2",
+        "published": "2026-12-15T04:17:05Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.2",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK da48bebbd878116853252914d9766491449e770f",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK da48bebbd878116853252914d9766491449e770f",
+        "published": "2026-12-15T03:13:55Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-da48bebbd878116853252914d9766491449e770f",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "starrocks-4.2.1",
+        "toolId": "starrocks",
+        "toolName": "StarRocks",
+        "domain": "database",
+        "version": "4.2.1",
+        "published": "2026-12-15T02:19:13Z",
+        "url": "https://github.com/StarRocks/starrocks/releases/tag/4.2.1",
+        "repo": "starrocks/starrocks"
+      },
+      {
+        "id": "yugabytedb-2026.1.3.3-b3",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.3.3-b3",
+        "published": "2026-12-10T07:24:53Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.3.3-b3",
+        "repo": "yugabyte/yugabyte-db"
+      }
+    ],
+    "errors": 2
+  },
+  {
     "date": "2026-12-15",
     "count": 41,
     "signals": [
