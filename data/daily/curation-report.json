@@ -1,32 +1,10 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:09:10+08:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:22:50+08:00",
   "minimumRequired": 3,
-  "admittedCount": 1,
+  "admittedCount": 0,
   "meetsMinimum": false,
-  "admitted": [
-    {
-      "name": "python-diskcache",
-      "repo": "grantjenks/python-diskcache",
-      "url": "https://github.com/grantjenks/python-diskcache",
-      "id": "python-diskcache",
-      "domain": "cache",
-      "subgroup": "分布式缓存",
-      "tags": [
-        "高性能"
-      ],
-      "reason": "主题关键词命中 cache, redis, memcached → 归入 cache / 分布式缓存",
-      "evidence": {
-        "http": 200,
-        "stars": 2920,
-        "keywordHits": [
-          "cache",
-          "redis",
-          "memcached"
-        ]
-      }
-    }
-  ],
+  "admitted": [],
   "rejected": [
     {
       "repo": "supabase/supabase",
@@ -142,10 +120,15 @@
       "repo": "turbot/steampipe",
       "name": "steampipe",
       "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "grantjenks/python-diskcache",
+      "name": "python-diskcache",
+      "reason": "已在目录或已收录（幂等跳过）"
     }
   ],
   "deferred": [],
-  "notAdmittedReason": "verify 通过仅 1 条，低于最低 3 条，按「宁缺毋滥」不凑数",
-  "catalogTotalBefore": 158,
+  "notAdmittedReason": "verify 通过仅 0 条，低于最低 3 条，按「宁缺毋滥」不凑数",
+  "catalogTotalBefore": 159,
   "catalogTotalAfter": 159
 }

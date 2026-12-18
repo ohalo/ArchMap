@@ -6,8 +6,104 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 09:08:45 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:22:34 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-18（32 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-18</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Ollama v0.40.24 — https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1
+Ollama v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604) — https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0
+netdata v2.13.1 — https://github.com/netdata/netdata/releases/tag/v2.13.1
+Cosign v3.1.7 — https://github.com/sigstore/cosign/releases/tag/v3.1.7
+snowplow snowplow-databricks-loader/0.5.1 — https://github.com/snowplow/snowplow/releases/tag/snowplow-databricks-loader%2F0.5.1
+snowplow snowplow-databricks-loader/0.5.0 — https://github.com/snowplow/snowplow/releases/tag/snowplow-databricks-loader%2F0.5.0
+snowplow snowplow-python-tracker/1.1.1 — https://github.com/snowplow/snowplow/releases/tag/snowplow-python-tracker%2F1.1.1
+Spring Cloud Gateway v5.1.1 — https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.1.1
+Spring Cloud Gateway v5.0.6 — https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.0.6
+Spring Boot v4.2.1 — https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1
+Spring Boot v4.1.4 — https://github.com/spring-projects/spring-boot/releases/tag/v4.1.4
+Spring Boot v4.0.11 — https://github.com/spring-projects/spring-boot/releases/tag/v4.0.11
+Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95 — https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0
+YugabyteDB 2025.2.10.0-b97 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b97
+YugabyteDB 2025.2.10.0-b96 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b96
+YugabyteDB 2026.1.4.0-b122 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b122
+Node.js 2026-12-17, Version 26.15.1 &apos;Lithium&apos; (LTS), @RafaelGSS — https://github.com/nodejs/node/releases/tag/v26.15.1
+snowplow snowplow-javascript-tracker/4.12.0 — https://github.com/snowplow/snowplow/releases/tag/snowplow-javascript-tracker%2F4.12.0
+Traefik v3.8.3 — https://github.com/traefik/traefik/releases/tag/v3.8.3
+Traefik v3.7.23 — https://github.com/traefik/traefik/releases/tag/v3.7.23
+Traefik v2.11.67 — https://github.com/traefik/traefik/releases/tag/v2.11.67
+meilisearch v1.60.2 🐦‍⬛ — https://github.com/meilisearch/meilisearch/releases/tag/v1.60.2
+Weaviate v1.38.26 — https://github.com/weaviate/weaviate/releases/tag/v1.38.26
+pathway v0.35.0 — https://github.com/pathwaycom/pathway/releases/tag/v0.35.0
+YugabyteDB 2025.2.10.0-b95 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b95
+TiDB v26.3.30 — https://github.com/pingcap/tidb/releases/tag/v26.3.30
+YugabyteDB 2025.2.10.0-b94 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b94
+YugabyteDB 2026.2.1.0-b24 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b24
+YugabyteDB 2026.1.4.0-b120 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b120
+YugabyteDB 2026.2.0.0-b66 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b66
+YugabyteDB 2026.1.4.0-b119 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b119
+YugabyteDB 2026.2.1.0-b23 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b23</description>
+      <category>架构选型</category>
+    </item>
+    <item>
+      <title>每日信号 · 2026-12-17（51 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-17</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp b13396 — https://github.com/ggml-org/llama.cpp/releases/tag/b13396
+snowplow dbt-snowplow-utils/1.2.0 — https://github.com/snowplow/snowplow/releases/tag/dbt-snowplow-utils%2F1.2.0
+llama.cpp b13394 — https://github.com/ggml-org/llama.cpp/releases/tag/b13394
+llama.cpp b13393 — https://github.com/ggml-org/llama.cpp/releases/tag/b13393
+llama.cpp b13392 — https://github.com/ggml-org/llama.cpp/releases/tag/b13392
+llama.cpp b13391 — https://github.com/ggml-org/llama.cpp/releases/tag/b13391
+OpenSearch 2.19.9 — https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9
+sentry api@4.0.0 — https://github.com/getsentry/sentry/releases/tag/api%404.0.0
+Mermaid @mermaid-js/shared@13.0.0 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0
+Mermaid @mermaid-js/plugin-math@13.0.0 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0
+Mermaid @mermaid-js/plugin-interactions@13.0.0 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0
+Mermaid @mermaid-js/plugin-icons@13.0.0 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0
+llama.cpp b13398 — https://github.com/ggml-org/llama.cpp/releases/tag/b13398
+Ollama v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#2 — https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4
+llama.cpp b13397 — https://github.com/ggml-org/llama.cpp/releases/tag/b13397
+Ollama v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439) — https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3
+llama.cpp b13395: grammar : skip successor expansion without matching candidates (#34438) — https://github.com/ggml-org/llama.cpp/releases/tag/b13395
+llama.cpp b13390: vulkan: use the idle thread groups for small-K K-quant mat-vec (#34261) — https://github.com/ggml-org/llama.cpp/releases/tag/b13390
+Mermaid @mermaid-js/shared@13.0.0-beta.5 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.5
+Mermaid @mermaid-js/plugin-math@13.0.0-beta.8 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.8
+Mermaid @mermaid-js/plugin-interactions@13.0.0-beta.8 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.8
+YugabyteDB 2.33.0.0-b170 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b170
+Fluent Bit Experimental browser SDK e7117a6d3b8dbec1bc51e73d56793377e80e5fc1 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-e7117a6d3b8dbec1bc51e73d56793377e80e5fc1
+YugabyteDB 2025.2.10.0-b92 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b92
+YugabyteDB 2026.1.4.0-b118 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b118
+YugabyteDB 2024.2.13.0-b9: [2024.2][PLAT-24445] YBA: Upgrade Netty to 4.1.142.Final (#40735 — https://github.com/yugabyte/yugabyte-db/releases/tag/2024.2.13.0-b9
+YugabyteDB 2.33.0.0-b169 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b169
+YugabyteDB 2.33.0.0-b168: [PLAT-23586] YBA: Implement webhook server to run safety checks ( — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b168
+Kubernetes v1.38.0 — https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0
+Fluent Bit Experimental browser SDK 363baea1a72ac748588c4dd60d02a2eacb9ed2f3 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-363baea1a72ac748588c4dd60d02a2eacb9ed2f3
+YugabyteDB 2.33.0.0-b167 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b167
+YugabyteDB 2.33.0.0-b166 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b166
+snowplow snowplow-javascript-tracker/4.11.0 — https://github.com/snowplow/snowplow/releases/tag/snowplow-javascript-tracker%2F4.11.0
+NestJS v12.7.2 — https://github.com/nestjs/nest/releases/tag/v12.7.2
+Pulumi v3.281.0 — https://github.com/pulumi/pulumi/releases/tag/v3.281.0
+snowplow snowplow-android-tracker/6.6.2 — https://github.com/snowplow/snowplow/releases/tag/snowplow-android-tracker%2F6.6.2
+llama.cpp v1.2.0 — https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+Mermaid @mermaid-js/shared@13.0.0-beta.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.4
+Mermaid @mermaid-js/plugin-math@13.0.0-beta.7 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.7
+Mermaid @mermaid-js/plugin-interactions@13.0.0-beta.7 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.7
+YugabyteDB 2026.1.4.0-b117 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b117
+YugabyteDB 2025.2.10.0-b91 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b91
+vLLM proto-v0.7.0: vllm-proto 0.7.0 — https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0
+NestJS v12.7.1 — https://github.com/nestjs/nest/releases/tag/v12.7.1
+NestJS v11.2.14 — https://github.com/nestjs/nest/releases/tag/v11.2.14
+Ollama v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565) — https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2
+Ollama v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553) — https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1
+Milvus milvus-3.0.8 — https://github.com/milvus-io/milvus/releases/tag/v3.0.8
+Pulumi sdk/v3.281.0 — https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.281.0
+Pulumi pkg/v3.281.0 — https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.281.0</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-16（55 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-16</link>
@@ -729,43 +825,6 @@ ArangoDB v4.0.0-beta.1 — https://github.com/arangodb/arangodb/releases/tag/v4.
 Memcached 1.6.46 — https://github.com/memcached/memcached/releases/tag/1.6.46
 Ollama v0.40.20 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0
 ClickHouse v26.8.50.9-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.50.9-lts</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-11-28（6 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-28</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
-      <description>ClickHouse v26.11.5.8-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.5.8-stable
-ClickHouse v26.10.16.15-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.16.15-stable
-Ollama v0.40.19 — https://github.com/ollama/ollama/releases/tag/v0.40.19
-Linkerd edge-26.11.3 — https://github.com/linkerd/linkerd2/releases/tag/edge-26.11.3
-Grafana Loki v4.0.0-rc.6 — https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6
-Grafana Loki v4.0.0-rc.5 — https://github.com/grafana/loki/releases/tag/v4.0.0-rc.5</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-11-27（17 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-27</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-      <description>NATS v2.14.11-RC.1 — https://github.com/nats-io/nats-server/releases/tag/v2.14.11-RC.1
-Grafana Loki v3.7.11 — https://github.com/grafana/loki/releases/tag/v3.7.11
-Grafana Loki v3.6.23 — https://github.com/grafana/loki/releases/tag/v3.6.23
-NATS v2.15.4-RC.1 — https://github.com/nats-io/nats-server/releases/tag/v2.15.4-RC.1
-Grafana @grafana/plugin-compat@0.13.0 — https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.0
-Mermaid @mermaid-js/tiny@12.4.0 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Ftiny%4012.4.0
-Mermaid mermaid@12.4.0 — https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.0
-TiDB v8.5.8-20261127-5638a38: planner: push virtual TEXT filters down on common-handl — https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261127-5638a38
-Apache Cassandra 6.0-alpha3-tentative — https://github.com/apache/cassandra/releases/tag/6.0-alpha3-tentative
-Apache Cassandra 5.0.10-tentative — https://github.com/apache/cassandra/releases/tag/5.0.10-tentative
-Milvus pkg/v3.0.7 — https://github.com/milvus-io/milvus/releases/tag/pkg%2Fv3.0.7
-Apache Cassandra 4.1.13-tentative — https://github.com/apache/cassandra/releases/tag/4.1.13-tentative
-Apache Cassandra 4.0.22-tentative — https://github.com/apache/cassandra/releases/tag/4.0.22-tentative
-Nacos 3.3.1(Nov 27th, 2026) — https://github.com/alibaba/nacos/releases/tag/3.3.1
-TiDB v26.3.27 — https://github.com/pingcap/tidb/releases/tag/v26.3.27
-TiDB v8.5.4-20261127-d31481e — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261127-d31481e
-Fluent Bit Experimental browser SDK 04030dcdb1594d6e4ec8148ea888770f21f1cf44 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-04030dcdb1594d6e4ec8148ea888770f21f1cf44</description>
       <category>架构选型</category>
     </item>
   </channel>

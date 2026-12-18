@@ -1,5 +1,849 @@
 [
   {
+    "date": "2026-12-18",
+    "count": 32,
+    "signals": [
+      {
+        "id": "ollama-v0.40.24",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.24",
+        "published": "2026-12-18T01:20:09Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "ollama-v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
+        "published": "2026-12-17T20:00:19Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "netdata-v2.13.1",
+        "toolId": "netdata",
+        "toolName": "netdata",
+        "domain": "observability",
+        "version": "v2.13.1",
+        "published": "2026-12-17T19:27:40Z",
+        "url": "https://github.com/netdata/netdata/releases/tag/v2.13.1",
+        "repo": "netdata/netdata"
+      },
+      {
+        "id": "cosign-v3.1.7",
+        "toolId": "cosign",
+        "toolName": "Cosign",
+        "domain": "security",
+        "version": "v3.1.7",
+        "published": "2026-12-17T18:32:50Z",
+        "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.7",
+        "repo": "sigstore/cosign"
+      },
+      {
+        "id": "snowplow-snowplow-databricks-loader/0.5.1",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "snowplow-databricks-loader/0.5.1",
+        "published": "2026-12-17T18:05:28Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/snowplow-databricks-loader%2F0.5.1",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "snowplow-snowplow-databricks-loader/0.5.0",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "snowplow-databricks-loader/0.5.0",
+        "published": "2026-12-17T18:05:28Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/snowplow-databricks-loader%2F0.5.0",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "snowplow-snowplow-python-tracker/1.1.1",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "snowplow-python-tracker/1.1.1",
+        "published": "2026-12-17T18:05:25Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/snowplow-python-tracker%2F1.1.1",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "spring-cloud-gateway-v5.1.1",
+        "toolId": "spring-cloud-gateway",
+        "toolName": "Spring Cloud Gateway",
+        "domain": "traffic",
+        "version": "v5.1.1",
+        "published": "2026-12-17T17:54:25Z",
+        "url": "https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.1.1",
+        "repo": "spring-cloud/spring-cloud-gateway"
+      },
+      {
+        "id": "spring-cloud-gateway-v5.0.6",
+        "toolId": "spring-cloud-gateway",
+        "toolName": "Spring Cloud Gateway",
+        "domain": "traffic",
+        "version": "v5.0.6",
+        "published": "2026-12-17T17:54:24Z",
+        "url": "https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.0.6",
+        "repo": "spring-cloud/spring-cloud-gateway"
+      },
+      {
+        "id": "spring-boot-v4.2.1",
+        "toolId": "spring-boot",
+        "toolName": "Spring Boot",
+        "domain": "compute",
+        "version": "v4.2.1",
+        "published": "2026-12-17T17:52:14Z",
+        "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
+        "repo": "spring-projects/spring-boot"
+      },
+      {
+        "id": "spring-boot-v4.1.4",
+        "toolId": "spring-boot",
+        "toolName": "Spring Boot",
+        "domain": "compute",
+        "version": "v4.1.4",
+        "published": "2026-12-17T17:52:13Z",
+        "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.1.4",
+        "repo": "spring-projects/spring-boot"
+      },
+      {
+        "id": "spring-boot-v4.0.11",
+        "toolId": "spring-boot",
+        "toolName": "Spring Boot",
+        "domain": "compute",
+        "version": "v4.0.11",
+        "published": "2026-12-17T17:52:12Z",
+        "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.0.11",
+        "repo": "spring-projects/spring-boot"
+      },
+      {
+        "id": "nodejs-2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+        "toolId": "nodejs",
+        "toolName": "Node.js",
+        "domain": "compute",
+        "version": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+        "published": "2026-12-17T17:28:51Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+        "repo": "nodejs/node"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b97",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b97",
+        "published": "2026-12-17T17:01:24Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b97",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b96",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b96",
+        "published": "2026-12-17T15:43:32Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b96",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b122",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b122",
+        "published": "2026-12-17T15:37:41Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b122",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "nodejs-2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
+        "toolId": "nodejs",
+        "toolName": "Node.js",
+        "domain": "compute",
+        "version": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
+        "published": "2026-12-17T15:17:57Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
+        "repo": "nodejs/node"
+      },
+      {
+        "id": "snowplow-snowplow-javascript-tracker/4.12.0",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "snowplow-javascript-tracker/4.12.0",
+        "published": "2026-12-17T15:04:23Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/snowplow-javascript-tracker%2F4.12.0",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "traefik-v3.8.3",
+        "toolId": "traefik",
+        "toolName": "Traefik",
+        "domain": "traffic",
+        "version": "v3.8.3",
+        "published": "2026-12-17T14:32:15Z",
+        "url": "https://github.com/traefik/traefik/releases/tag/v3.8.3",
+        "repo": "traefik/traefik"
+      },
+      {
+        "id": "traefik-v3.7.23",
+        "toolId": "traefik",
+        "toolName": "Traefik",
+        "domain": "traffic",
+        "version": "v3.7.23",
+        "published": "2026-12-17T14:32:13Z",
+        "url": "https://github.com/traefik/traefik/releases/tag/v3.7.23",
+        "repo": "traefik/traefik"
+      },
+      {
+        "id": "traefik-v2.11.67",
+        "toolId": "traefik",
+        "toolName": "Traefik",
+        "domain": "traffic",
+        "version": "v2.11.67",
+        "published": "2026-12-17T14:32:12Z",
+        "url": "https://github.com/traefik/traefik/releases/tag/v2.11.67",
+        "repo": "traefik/traefik"
+      },
+      {
+        "id": "meilisearch-v1.60.2 🐦‍⬛",
+        "toolId": "meilisearch",
+        "toolName": "meilisearch",
+        "domain": "database",
+        "version": "v1.60.2 🐦‍⬛",
+        "published": "2026-12-17T14:30:04Z",
+        "url": "https://github.com/meilisearch/meilisearch/releases/tag/v1.60.2",
+        "repo": "meilisearch/meilisearch"
+      },
+      {
+        "id": "weaviate-v1.38.26",
+        "toolId": "weaviate",
+        "toolName": "Weaviate",
+        "domain": "database",
+        "version": "v1.38.26",
+        "published": "2026-12-17T10:34:47Z",
+        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.38.26",
+        "repo": "weaviate/weaviate"
+      },
+      {
+        "id": "pathway-v0.35.0",
+        "toolId": "pathway",
+        "toolName": "pathway",
+        "domain": "stream",
+        "version": "v0.35.0",
+        "published": "2026-12-17T10:16:01Z",
+        "url": "https://github.com/pathwaycom/pathway/releases/tag/v0.35.0",
+        "repo": "pathwaycom/pathway"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b95",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b95",
+        "published": "2026-12-17T09:58:32Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b95",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "tidb-v26.3.30",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v26.3.30",
+        "published": "2026-12-17T07:54:27Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v26.3.30",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b94",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b94",
+        "published": "2026-12-17T06:51:29Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b94",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b24",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b24",
+        "published": "2026-12-17T06:51:24Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b24",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b120",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b120",
+        "published": "2026-12-17T06:50:28Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b120",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b66",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b66",
+        "published": "2026-12-17T04:34:58Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b66",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b119",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b119",
+        "published": "2026-12-17T03:14:28Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b119",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b23",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b23",
+        "published": "2026-12-17T03:14:11Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b23",
+        "repo": "yugabyte/yugabyte-db"
+      }
+    ],
+    "errors": 89
+  },
+  {
+    "date": "2026-12-17",
+    "count": 51,
+    "signals": [
+      {
+        "id": "llama-cpp-b13396",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13396",
+        "published": "2026-12-17T00:45:37Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13396",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "snowplow-dbt-snowplow-utils/1.2.0",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "dbt-snowplow-utils/1.2.0",
+        "published": "2026-12-17T00:12:21Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/dbt-snowplow-utils%2F1.2.0",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "llama-cpp-b13394",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13394",
+        "published": "2026-12-17T00:06:56Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13394",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13393",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13393",
+        "published": "2026-12-16T23:48:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13392",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13392",
+        "published": "2026-12-16T23:27:09Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13392",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13391",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13391",
+        "published": "2026-12-16T23:09:40Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13391",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "opensearch-2.19.9",
+        "toolId": "opensearch",
+        "toolName": "OpenSearch",
+        "domain": "database",
+        "version": "2.19.9",
+        "published": "2026-12-16T23:07:20Z",
+        "url": "https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9",
+        "repo": "opensearch-project/opensearch"
+      },
+      {
+        "id": "sentry-api@4.0.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@4.0.0",
+        "published": "2026-12-16T22:24:38Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%404.0.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "mermaid-@mermaid-js/shared@13.0.0",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/shared@13.0.0",
+        "published": "2026-12-16T20:49:40Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-math@13.0.0",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-math@13.0.0",
+        "published": "2026-12-16T20:49:34Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-interactions@13.0.0",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-interactions@13.0.0",
+        "published": "2026-12-16T20:49:31Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-icons@13.0.0",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-icons@13.0.0",
+        "published": "2026-12-16T20:49:25Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "llama-cpp-b13398",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13398",
+        "published": "2026-12-16T20:39:47Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13398",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "ollama-v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#2",
+        "published": "2026-12-16T20:31:46Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "llama-cpp-b13397",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13397",
+        "published": "2026-12-16T20:14:56Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13397",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "ollama-v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+        "published": "2026-12-16T19:56:31Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "llama-cpp-b13395: grammar : skip successor expansion without matching candidates (#34438)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13395: grammar : skip successor expansion without matching candidates (#34438)",
+        "published": "2026-12-16T19:48:01Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13395",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13390: vulkan: use the idle thread groups for small-K K-quant mat-vec (#34261)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13390: vulkan: use the idle thread groups for small-K K-quant mat-vec (#34261)",
+        "published": "2026-12-16T19:41:52Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13390",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "mermaid-@mermaid-js/shared@13.0.0-beta.5",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/shared@13.0.0-beta.5",
+        "published": "2026-12-16T19:38:40Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.5",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-math@13.0.0-beta.8",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-math@13.0.0-beta.8",
+        "published": "2026-12-16T19:38:40Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.8",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-interactions@13.0.0-beta.8",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-interactions@13.0.0-beta.8",
+        "published": "2026-12-16T19:38:40Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.8",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b170",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b170",
+        "published": "2026-12-16T19:25:41Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b170",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK e7117a6d3b8dbec1bc51e73d56793377e80e5fc1",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK e7117a6d3b8dbec1bc51e73d56793377e80e5fc1",
+        "published": "2026-12-16T18:38:13Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-e7117a6d3b8dbec1bc51e73d56793377e80e5fc1",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b92",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b92",
+        "published": "2026-12-16T17:22:28Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b92",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b118",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b118",
+        "published": "2026-12-16T17:21:50Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b118",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2024.2.13.0-b9: [2024.2][PLAT-24445] YBA: Upgrade Netty to 4.1.142.Final (#40735)",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2024.2.13.0-b9: [2024.2][PLAT-24445] YBA: Upgrade Netty to 4.1.142.Final (#40735",
+        "published": "2026-12-16T17:20:34Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2024.2.13.0-b9",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b169",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b169",
+        "published": "2026-12-16T17:19:57Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b169",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b168: [PLAT-23586] YBA: Implement webhook server to run safety checks (#39907)",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b168: [PLAT-23586] YBA: Implement webhook server to run safety checks (",
+        "published": "2026-12-16T17:05:07Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b168",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "kubernetes-v1.38.0",
+        "toolId": "kubernetes",
+        "toolName": "Kubernetes",
+        "domain": "cloud",
+        "version": "v1.38.0",
+        "published": "2026-12-16T16:26:03Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+        "repo": "kubernetes/kubernetes"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 363baea1a72ac748588c4dd60d02a2eacb9ed2f3",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 363baea1a72ac748588c4dd60d02a2eacb9ed2f3",
+        "published": "2026-12-16T15:54:51Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-363baea1a72ac748588c4dd60d02a2eacb9ed2f3",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b167",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b167",
+        "published": "2026-12-16T15:54:20Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b167",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b166",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b166",
+        "published": "2026-12-16T15:28:38Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b166",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "snowplow-snowplow-javascript-tracker/4.11.0",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "snowplow-javascript-tracker/4.11.0",
+        "published": "2026-12-16T15:04:54Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/snowplow-javascript-tracker%2F4.11.0",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "nestjs-v12.7.2",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v12.7.2",
+        "published": "2026-12-16T14:30:43Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v12.7.2",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "pulumi-v3.281.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "v3.281.0",
+        "published": "2026-12-16T13:40:03Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/v3.281.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "snowplow-snowplow-android-tracker/6.6.2",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "snowplow-android-tracker/6.6.2",
+        "published": "2026-12-16T12:06:56Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/snowplow-android-tracker%2F6.6.2",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "llama-cpp-v1.2.0",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "v1.2.0",
+        "published": "2026-12-16T10:53:20Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "mermaid-@mermaid-js/shared@13.0.0-beta.4",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/shared@13.0.0-beta.4",
+        "published": "2026-12-16T10:15:45Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-beta.4",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-math@13.0.0-beta.7",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-math@13.0.0-beta.7",
+        "published": "2026-12-16T10:15:45Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-beta.7",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "mermaid-@mermaid-js/plugin-interactions@13.0.0-beta.7",
+        "toolId": "mermaid",
+        "toolName": "Mermaid",
+        "domain": "productivity",
+        "version": "@mermaid-js/plugin-interactions@13.0.0-beta.7",
+        "published": "2026-12-16T10:15:45Z",
+        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-beta.7",
+        "repo": "mermaid-js/mermaid"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b117",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b117",
+        "published": "2026-12-16T09:14:41Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b117",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b91",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b91",
+        "published": "2026-12-16T09:11:07Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b91",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "vllm-proto-v0.7.0: vllm-proto 0.7.0",
+        "toolId": "vllm",
+        "toolName": "vLLM",
+        "domain": "data-ai",
+        "version": "proto-v0.7.0: vllm-proto 0.7.0",
+        "published": "2026-12-16T07:44:31Z",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "id": "nestjs-v12.7.1",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v12.7.1",
+        "published": "2026-12-16T07:38:38Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v12.7.1",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "nestjs-v11.2.14",
+        "toolId": "nestjs",
+        "toolName": "NestJS",
+        "domain": "compute",
+        "version": "v11.2.14",
+        "published": "2026-12-16T07:32:07Z",
+        "url": "https://github.com/nestjs/nest/releases/tag/v11.2.14",
+        "repo": "nestjs/nest"
+      },
+      {
+        "id": "ollama-v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
+        "published": "2026-12-16T06:11:28Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "ollama-v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
+        "published": "2026-12-16T04:13:44Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "milvus-milvus-3.0.8",
+        "toolId": "milvus",
+        "toolName": "Milvus",
+        "domain": "database",
+        "version": "milvus-3.0.8",
+        "published": "2026-12-16T04:03:10Z",
+        "url": "https://github.com/milvus-io/milvus/releases/tag/v3.0.8",
+        "repo": "milvus-io/milvus"
+      },
+      {
+        "id": "pulumi-sdk/v3.281.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "sdk/v3.281.0",
+        "published": "2026-12-15T21:09:00Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.281.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "pulumi-pkg/v3.281.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "pkg/v3.281.0",
+        "published": "2026-12-15T21:09:00Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.281.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "ollama-v0.40.23-rc0",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.23-rc0",
+        "published": "2026-12-14T19:57:38Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+        "repo": "ollama/ollama"
+      }
+    ],
+    "errors": 42
+  },
+  {
     "date": "2026-12-16",
     "count": 55,
     "signals": [
