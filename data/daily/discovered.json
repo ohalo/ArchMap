@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-19T09:17:03+08:00",
+  "generatedAt": "2026-12-20T09:12:54+08:00",
   "queries": 12,
   "queryTopics": [
-    "key-value-store",
     "containers",
     "data-pipeline",
     "search-engine",
@@ -13,7 +12,8 @@
     "observability",
     "stream-processing",
     "vector-database",
-    "llm-inference"
+    "llm-inference",
+    "cloud-native"
   ],
   "errors": [],
   "seen": [

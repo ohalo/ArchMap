@@ -6,8 +6,42 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 09:19:37 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:16:20 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-20（27 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-20</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp b13526 — https://github.com/ggml-org/llama.cpp/releases/tag/b13526
+ClickHouse v26.12.1.2964-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.1.2964-stable
+Ollama v0.40.25 — https://github.com/ollama/ollama/releases/tag/v0.40.25
+llama.cpp b13525 — https://github.com/ggml-org/llama.cpp/releases/tag/b13525
+llama.cpp b13524 — https://github.com/ggml-org/llama.cpp/releases/tag/b13524
+llama.cpp b13523 — https://github.com/ggml-org/llama.cpp/releases/tag/b13523
+llama.cpp b13522 — https://github.com/ggml-org/llama.cpp/releases/tag/b13522
+llama.cpp b13527 — https://github.com/ggml-org/llama.cpp/releases/tag/b13527
+llama.cpp b13521 — https://github.com/ggml-org/llama.cpp/releases/tag/b13521
+llama.cpp b13520 — https://github.com/ggml-org/llama.cpp/releases/tag/b13520
+llama.cpp b13519 — https://github.com/ggml-org/llama.cpp/releases/tag/b13519
+llama.cpp b13518 — https://github.com/ggml-org/llama.cpp/releases/tag/b13518
+ClickHouse v26.8.70.13-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.70.13-lts
+ClickHouse v26.3.80.13-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.80.13-lts
+ClickHouse v26.11.25.11-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.25.11-stable
+ClickHouse v26.10.36.14-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.36.14-stable
+Apache Airflow providers/2026-12-18 — https://github.com/apache/airflow/releases/tag/providers%2F2026-12-18
+Ollama v0.40.25-rc0: Add muse-glimmer-1.5 (#20680) — https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0
+Visual Studio Code 1.151.1 — https://github.com/microsoft/vscode/releases/tag/1.151.1
+sentry api@4.4.1 — https://github.com/getsentry/sentry/releases/tag/api%404.4.1
+YugabyteDB 2026.1.4.0-b128 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b128
+YugabyteDB 2025.2.10.0-b101 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b101
+YugabyteDB 2.33.0.0-b220 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b220
+YugabyteDB 2026.2.1.0-b33 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b33
+YugabyteDB 2026.2.1.0-b32 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b32
+YugabyteDB 2026.2.1.0-b31 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b31
+YugabyteDB 2026.2.0.0-b68 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b68</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-19（77 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-19</link>
@@ -841,31 +875,6 @@ llama.cpp b12881: vulkan: add fp8 and scaled matmul support (#29791) — https:/
 llama.cpp b12880: jinja : use python semantics for the modulo operator (#33336) — https://github.com/ggml-org/llama.cpp/releases/tag/b12880
 llama.cpp b12879: llama: Fix the Clef-Flash model loading crash on arm cpus (#32962) — https://github.com/ggml-org/llama.cpp/releases/tag/b12879
 llama.cpp b12878 — https://github.com/ggml-org/llama.cpp/releases/tag/b12878</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-11-30（18 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-11-30</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-      <description>YugabyteDB 2026.2.0.0-b51 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b51
-YugabyteDB 2026.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2-LATEST-STABLE
-ClickHouse v26.3.76.2-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.76.2-lts
-Grafana @grafana/plugin-compat@0.13.1 — https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.1
-Weaviate v1.40.8 - RBAC &amp; Module related Fixes — https://github.com/weaviate/weaviate/releases/tag/v1.40.8
-ClickHouse v26.11.6.4-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.6.4-stable
-YugabyteDB 2025.2.10.0-b59 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b59
-ClickHouse v26.10.18.3-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.18.3-stable
-gRPC v1.86.0 — https://github.com/grpc/grpc/releases/tag/v1.86.0
-YugabyteDB 2026.1.4.0-b91 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b91
-TDengine 3.4.4.2 — https://github.com/taosdata/TDengine/releases/tag/ver-3.4.4.2
-Velero v1.18.5 — https://github.com/velero-io/velero/releases/tag/v1.18.5
-Apache Flink release-2.2.2-rc3 — https://github.com/apache/flink/releases/tag/release-2.2.2-rc3
-YugabyteDB 2026.2.0.0-b50 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b50
-Milvus milvus-3.0.7 — https://github.com/milvus-io/milvus/releases/tag/v3.0.7
-Fluent Bit Experimental browser SDK 984519cb4e67041bdf1517bd5183cc063aa203e8 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-984519cb4e67041bdf1517bd5183cc063aa203e8
-YugabyteDB 2026.1.4.0-b90 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b90
-ClickHouse v26.9.42.15-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.42.15-stable</description>
       <category>架构选型</category>
     </item>
   </channel>
