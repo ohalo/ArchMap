@@ -50,7 +50,8 @@ TOPIC_POOL = [
     ('tracing', 'observability'),
 ]
 # 每轮实际查询数（未认证 Search API 限流 10 次/分钟，间隔 6.5 秒）
-QUERIES_PER_RUN = 12
+# 12→18：覆盖全部 topic 池，不再因轮转遗漏角落；18×6.5s≈117s，仍在限流内
+QUERIES_PER_RUN = 18
 
 
 def topic_queries_for_today():
@@ -72,9 +73,9 @@ AGENT_WORDS = ('agent', 'skills', 'prompt', 'chatbot', 'assistant', 'harness',
 
 MIN_STARS = 1500
 MAX_STARS = 120000
-MAX_PER_QUERY = 10
-MAX_CANDIDATES = 24       # 候选池上限（原 12，长期被同一批高星项目占满）
-RETAIN_PREVIOUS = 12      # 每轮保留多少个老候选，其余名额留给新发现的项目
+MAX_PER_QUERY = 20        # 10→20：每个 topic 多看一页，捞到未被 seen 记录的项目
+MAX_CANDIDATES = 48       # 候选池上限（原 24，长期饱和导致收录连续多日为 0）
+RETAIN_PREVIOUS = 24      # 每轮保留多少个老候选，其余名额留给新发现的项目
 
 
 def load_saved_state():

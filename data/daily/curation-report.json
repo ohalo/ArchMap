@@ -1,10 +1,240 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T09:16:27+08:00",
+  "generatedAt": "2026-12-20T10:56:41+08:00",
   "minimumRequired": 3,
-  "admittedCount": 0,
-  "meetsMinimum": false,
-  "admitted": [],
+  "admittedCount": 12,
+  "meetsMinimum": true,
+  "admitted": [
+    {
+      "name": "portainer",
+      "repo": "portainer/portainer",
+      "url": "https://github.com/portainer/portainer",
+      "id": "portainer",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 container, kubernetes, docker → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 39019,
+        "keywordHits": [
+          "container",
+          "kubernetes",
+          "docker"
+        ]
+      }
+    },
+    {
+      "name": "directus",
+      "repo": "directus/directus",
+      "url": "https://github.com/directus/directus",
+      "id": "directus",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "tags": [
+        "可观测性"
+      ],
+      "reason": "主题关键词命中 visualization → 归入 observability / Metrics 与可视化",
+      "evidence": {
+        "http": 200,
+        "stars": 39013,
+        "keywordHits": [
+          "visualization"
+        ]
+      }
+    },
+    {
+      "name": "typeorm",
+      "repo": "typeorm/typeorm",
+      "url": "https://github.com/typeorm/typeorm",
+      "id": "typeorm",
+      "domain": "database",
+      "subgroup": "OLTP 关系型",
+      "tags": [
+        "搜索引擎"
+      ],
+      "reason": "主题关键词命中 mysql, postgres → 归入 database / OLTP 关系型",
+      "evidence": {
+        "http": 200,
+        "stars": 36704,
+        "keywordHits": [
+          "mysql",
+          "postgres"
+        ]
+      }
+    },
+    {
+      "name": "seaweedfs",
+      "repo": "seaweedfs/seaweedfs",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "id": "seaweedfs",
+      "domain": "database",
+      "subgroup": "向量数据库",
+      "tags": [
+        "向量检索"
+      ],
+      "reason": "主题关键词命中 vector, rag → 归入 database / 向量数据库",
+      "evidence": {
+        "http": 200,
+        "stars": 36687,
+        "keywordHits": [
+          "vector",
+          "rag"
+        ]
+      }
+    },
+    {
+      "name": "k9s",
+      "repo": "derailed/k9s",
+      "url": "https://github.com/derailed/k9s",
+      "id": "k9s",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 kubernetes → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 35279,
+        "keywordHits": [
+          "kubernetes"
+        ]
+      }
+    },
+    {
+      "name": "k3s",
+      "repo": "k3s-io/k3s",
+      "url": "https://github.com/k3s-io/k3s",
+      "id": "k3s",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 kubernetes → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 34750,
+        "keywordHits": [
+          "kubernetes"
+        ]
+      }
+    },
+    {
+      "name": "glances",
+      "repo": "nicolargo/glances",
+      "url": "https://github.com/nicolargo/glances",
+      "id": "glances",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "tags": [
+        "可观测性"
+      ],
+      "reason": "主题关键词命中 monitoring → 归入 observability / Metrics 与可视化",
+      "evidence": {
+        "http": 200,
+        "stars": 34121,
+        "keywordHits": [
+          "monitoring"
+        ]
+      }
+    },
+    {
+      "name": "nuclei",
+      "repo": "projectdiscovery/nuclei",
+      "url": "https://github.com/projectdiscovery/nuclei",
+      "id": "nuclei",
+      "domain": "security",
+      "subgroup": "供应链安全与扫描",
+      "tags": [],
+      "reason": "主题关键词命中 vulnerability → 归入 security / 供应链安全与扫描",
+      "evidence": {
+        "http": 200,
+        "stars": 33907,
+        "keywordHits": [
+          "vulnerability"
+        ]
+      }
+    },
+    {
+      "name": "hosts",
+      "repo": "StevenBlack/hosts",
+      "url": "https://github.com/StevenBlack/hosts",
+      "id": "hosts",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 ci → 归入 cloud / 镜像仓库与 CI/CD",
+      "evidence": {
+        "http": 200,
+        "stars": 31622,
+        "keywordHits": [
+          "ci"
+        ]
+      }
+    },
+    {
+      "name": "algo",
+      "repo": "trailofbits/algo",
+      "url": "https://github.com/trailofbits/algo",
+      "id": "algo",
+      "domain": "cloud",
+      "subgroup": "IaC 与配置管理",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 ansible → 归入 cloud / IaC 与配置管理",
+      "evidence": {
+        "http": 200,
+        "stars": 30532,
+        "keywordHits": [
+          "ansible"
+        ]
+      }
+    },
+    {
+      "name": "ProxmoxVE",
+      "repo": "community-scripts/ProxmoxVE",
+      "url": "https://github.com/community-scripts/ProxmoxVE",
+      "id": "proxmoxve",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 container, docker → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 30380,
+        "keywordHits": [
+          "container",
+          "docker"
+        ]
+      }
+    },
+    {
+      "name": "trufflehog",
+      "repo": "trufflesecurity/trufflehog",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "id": "trufflehog",
+      "domain": "security",
+      "subgroup": "密钥与机密管理",
+      "tags": [],
+      "reason": "主题关键词命中 secrets → 归入 security / 密钥与机密管理",
+      "evidence": {
+        "http": 200,
+        "stars": 30227,
+        "keywordHits": [
+          "secrets"
+        ]
+      }
+    }
+  ],
   "rejected": [
     {
       "repo": "supabase/supabase",
@@ -77,14 +307,42 @@
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "drawdb-io/drawdb",
+      "name": "drawdb",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 40522
+    },
+    {
       "repo": "searxng/searxng",
       "name": "searxng",
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "sqlmapproject/sqlmap",
+      "name": "sqlmap",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 39281
+    },
+    {
       "repo": "ItzCrazyKns/Vane",
       "name": "Vane",
       "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "imthenachoman/How-To-Secure-A-Linux-Server",
+      "name": "How-To-Secure-A-Linux-Server",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 32145
+    },
+    {
+      "repo": "keepassxreboot/keepassxc",
+      "name": "keepassxc",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 30730
     },
     {
       "repo": "typesense/typesense",
@@ -127,8 +385,73 @@
       "reason": "已在目录或已收录（幂等跳过）"
     }
   ],
-  "deferred": [],
-  "notAdmittedReason": "verify 通过仅 0 条，低于最低 3 条，按「宁缺毋滥」不凑数",
+  "deferred": [
+    {
+      "repo": "henrygd/beszel",
+      "name": "beszel",
+      "stars": 28242,
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "rancher/rancher",
+      "name": "rancher",
+      "stars": 26459,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "osquery/osquery",
+      "name": "osquery",
+      "stars": 23885,
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "slimtoolkit/slim",
+      "name": "slim",
+      "stars": 23560,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "jart/cosmopolitan",
+      "name": "cosmopolitan",
+      "stars": 22025,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "containerd/containerd",
+      "name": "containerd",
+      "stars": 21610,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "elastic/kibana",
+      "name": "kibana",
+      "stars": 21447,
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "allinurl/goaccess",
+      "name": "goaccess",
+      "stars": 21220,
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    }
+  ],
+  "notAdmittedReason": null,
   "catalogTotalBefore": 159,
-  "catalogTotalAfter": 159
+  "catalogTotalAfter": 171
 }

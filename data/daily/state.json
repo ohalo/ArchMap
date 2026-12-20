@@ -1,10 +1,14 @@
 {
-  "lastRun": "2026-12-20T01:16:20.931935+00:00",
-  "reposTotal": 159,
-  "reposFetched": 157,
+  "lastRun": "2026-12-20T02:56:19.969680+00:00",
+  "reposTotal": 183,
+  "reposFetched": 180,
   "errors": [
     {
       "repo": "githubdaily/githubdaily",
+      "error": "releases.atom 为空"
+    },
+    {
+      "repo": "imthenachoman/how-to-secure-a-linux-server",
       "error": "releases.atom 为空"
     },
     {

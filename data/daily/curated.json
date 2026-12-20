@@ -149,6 +149,78 @@
       "date": "2026-12-16",
       "domain": "cache",
       "subgroup": "分布式缓存"
+    },
+    "portainer/portainer": {
+      "id": "portainer",
+      "date": "2026-12-20",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "directus/directus": {
+      "id": "directus",
+      "date": "2026-12-20",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "typeorm/typeorm": {
+      "id": "typeorm",
+      "date": "2026-12-20",
+      "domain": "database",
+      "subgroup": "OLTP 关系型"
+    },
+    "seaweedfs/seaweedfs": {
+      "id": "seaweedfs",
+      "date": "2026-12-20",
+      "domain": "database",
+      "subgroup": "向量数据库"
+    },
+    "derailed/k9s": {
+      "id": "k9s",
+      "date": "2026-12-20",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "k3s-io/k3s": {
+      "id": "k3s",
+      "date": "2026-12-20",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "nicolargo/glances": {
+      "id": "glances",
+      "date": "2026-12-20",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "projectdiscovery/nuclei": {
+      "id": "nuclei",
+      "date": "2026-12-20",
+      "domain": "security",
+      "subgroup": "供应链安全与扫描"
+    },
+    "stevenblack/hosts": {
+      "id": "hosts",
+      "date": "2026-12-20",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "trailofbits/algo": {
+      "id": "algo",
+      "date": "2026-12-20",
+      "domain": "cloud",
+      "subgroup": "IaC 与配置管理"
+    },
+    "community-scripts/proxmoxve": {
+      "id": "proxmoxve",
+      "date": "2026-12-20",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "trufflesecurity/trufflehog": {
+      "id": "trufflehog",
+      "date": "2026-12-20",
+      "domain": "security",
+      "subgroup": "密钥与机密管理"
     }
   }
 }
