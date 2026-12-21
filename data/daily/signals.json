@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-21",
+    "count": 8,
+    "signals": [
+      {
+        "id": "drawio-v33.0.6",
+        "toolId": "drawio",
+        "toolName": "draw.io / diagrams.net",
+        "domain": "productivity",
+        "version": "v33.0.6",
+        "published": "2026-12-20T19:15:13Z",
+        "url": "https://github.com/jgraph/drawio/releases/tag/v33.0.6",
+        "repo": "jgraph/drawio"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b225",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b225",
+        "published": "2026-12-20T17:59:59Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b225",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "pulumi-v3.282.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "v3.282.0",
+        "published": "2026-12-20T15:23:55Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/v3.282.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b224",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b224",
+        "published": "2026-12-20T14:45:37Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b224",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b223",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b223",
+        "published": "2026-12-19T21:08:37Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b223",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b102",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b102",
+        "published": "2026-12-19T13:53:56Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b102",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "pulumi-sdk/v3.282.0: Send cmd= and agent= User-Agent tokens from pulumi env commands (#26214)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "sdk/v3.282.0: Send cmd= and agent= User-Agent tokens from pulumi env commands (#",
+        "published": "2026-12-18T16:52:36Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.282.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "pulumi-pkg/v3.282.0: Send cmd= and agent= User-Agent tokens from pulumi env commands (#26214)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "pkg/v3.282.0: Send cmd= and agent= User-Agent tokens from pulumi env commands (#",
+        "published": "2026-12-18T16:52:36Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.282.0",
+        "repo": "pulumi/pulumi"
+      }
+    ],
+    "errors": 65
+  },
+  {
     "date": "2026-12-20",
     "count": 27,
     "signals": [

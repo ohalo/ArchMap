@@ -1,19 +1,87 @@
 {
-  "lastRun": "2026-12-20T02:56:19.969680+00:00",
+  "lastRun": "2026-12-21T03:41:16.712015+00:00",
   "reposTotal": 183,
-  "reposFetched": 180,
+  "reposFetched": 118,
   "errors": [
     {
-      "repo": "githubdaily/githubdaily",
-      "error": "releases.atom 为空"
+      "repo": "alibaba/arthas",
+      "error": "<urlopen error timed out>"
     },
     {
-      "repo": "imthenachoman/how-to-secure-a-linux-server",
-      "error": "releases.atom 为空"
+      "repo": "alibaba/canal",
+      "error": "<urlopen error timed out>"
     },
     {
-      "repo": "searxng/searxng",
-      "error": "releases.atom 为空"
+      "repo": "alibaba/nacos",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "alibaba/sentinel",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "allegro/bigcache",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "allinurl/goaccess",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "ansible/ansible",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/airflow",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/apisix",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/cassandra",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/dolphinscheduler",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/doris",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/druid",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/dubbo",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/flink",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hadoop",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hbase",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/hudi",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/iceberg",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/kafka",
+      "error": "<urlopen error timed out>"
     }
   ],
   "baseline": false

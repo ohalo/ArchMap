@@ -221,6 +221,54 @@
       "date": "2026-12-20",
       "domain": "security",
       "subgroup": "密钥与机密管理"
+    },
+    "henrygd/beszel": {
+      "id": "beszel",
+      "date": "2026-12-21",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "rancher/rancher": {
+      "id": "rancher",
+      "date": "2026-12-21",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "osquery/osquery": {
+      "id": "osquery",
+      "date": "2026-12-21",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "slimtoolkit/slim": {
+      "id": "slim",
+      "date": "2026-12-21",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "jart/cosmopolitan": {
+      "id": "cosmopolitan",
+      "date": "2026-12-21",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "containerd/containerd": {
+      "id": "containerd",
+      "date": "2026-12-21",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "elastic/kibana": {
+      "id": "kibana",
+      "date": "2026-12-21",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "allinurl/goaccess": {
+      "id": "goaccess",
+      "date": "2026-12-21",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
     }
   }
 }
