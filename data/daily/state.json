@@ -1,14 +1,10 @@
 {
-  "lastRun": "2026-12-21T03:41:16.712015+00:00",
+  "lastRun": "2026-12-22T01:25:08.013361+00:00",
   "reposTotal": 183,
-  "reposFetched": 118,
+  "reposFetched": 53,
   "errors": [
     {
       "repo": "alibaba/arthas",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "alibaba/canal",
       "error": "<urlopen error timed out>"
     },
     {
@@ -20,27 +16,7 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "repo": "allegro/bigcache",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "allinurl/goaccess",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "repo": "ansible/ansible",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/airflow",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/apisix",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/cassandra",
       "error": "<urlopen error timed out>"
     },
     {
@@ -81,6 +57,30 @@
     },
     {
       "repo": "apache/kafka",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/parquet-java",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/pulsar",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/rocketmq",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/skywalking",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/spark",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "apache/thrift",
       "error": "<urlopen error timed out>"
     }
   ],

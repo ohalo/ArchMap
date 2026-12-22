@@ -6,8 +6,43 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 11:41:16 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:25:08 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-22（28 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-22</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>snowplow dbt-snowplow-utils/1.3.0 — https://github.com/snowplow/snowplow/releases/tag/dbt-snowplow-utils%2F1.3.0
+Qdrant v1.21.0 — https://github.com/qdrant/qdrant/releases/tag/v1.21.0
+YugabyteDB 2.33.0.0-b232 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b232
+supabase self-hosted/v0.8.7 — https://github.com/supabase/supabase/releases/tag/self-hosted%2Fv0.8.7
+YugabyteDB 2026.1.4.0-b131 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b131
+YugabyteDB 2025.2.10.0-b104 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b104
+YugabyteDB 2026.2.1.0-b37 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b37
+YugabyteDB 2.33.0.0-b231 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b231
+YugabyteDB 2026.2.1.0-b36 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b36
+YugabyteDB 2026.1.4.0-b130 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b130
+VictoriaMetrics pmm-6401-v1.159.0 — https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/pmm-6401-v1.159.0
+VictoriaMetrics v1.159.0 — https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0
+Keycloak 26.8.4 — https://github.com/keycloak/keycloak/releases/tag/26.8.4
+seaweedfs 4.59 — https://github.com/seaweedfs/seaweedfs/releases/tag/4.59
+YugabyteDB 2025.2.10.0-b103 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b103
+YugabyteDB 2026.1.4.0-b129 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b129
+YugabyteDB 2026.2.1.0-b35 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b35
+Apache Airflow providers-samba/4.15.0rc1 — https://github.com/apache/airflow/releases/tag/providers-samba%2F4.15.0rc1
+Apache Airflow providers-slack/9.11.2rc1 — https://github.com/apache/airflow/releases/tag/providers-slack%2F9.11.2rc1
+Apache Airflow providers-teradata/3.7.3rc1 — https://github.com/apache/airflow/releases/tag/providers-teradata%2F3.7.3rc1
+Apache Airflow providers-postgres/7.1.3rc1 — https://github.com/apache/airflow/releases/tag/providers-postgres%2F7.1.3rc1
+Apache Airflow providers-standard/1.23.0rc1 — https://github.com/apache/airflow/releases/tag/providers-standard%2F1.23.0rc1
+Apache Airflow providers-sftp/7.0.1rc1 — https://github.com/apache/airflow/releases/tag/providers-sftp%2F7.0.1rc1
+Apache Airflow providers-tableau/5.7.2rc1 — https://github.com/apache/airflow/releases/tag/providers-tableau%2F5.7.2rc1
+Apache Airflow providers-snowflake/6.22.1rc1 — https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.1rc1
+Apache Airflow providers-ydb/2.6.2rc1 — https://github.com/apache/airflow/releases/tag/providers-ydb%2F2.6.2rc1
+Apache Airflow providers-smtp/3.2.3rc1 — https://github.com/apache/airflow/releases/tag/providers-smtp%2F3.2.3rc1
+VictoriaMetrics v1.159.0-cluster — https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0-cluster</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-21（8 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-21</link>
@@ -817,50 +852,6 @@ YugabyteDB 2025.2.10.0-b67 — https://github.com/yugabyte/yugabyte-db/releases/
 TiDB v8.5.4-20261202-b7eaa47 — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261202-b7eaa47
 CockroachDB v25.2.30: parser: support LIKE operators in OPERATOR() syntax — https://github.com/cockroachdb/cockroach/releases/tag/v25.2.30
 CockroachDB v24.1.35: batcheval: clear stale IgnoredSeqNums when PushTxn forwards the epoch — https://github.com/cockroachdb/cockroach/releases/tag/v24.1.35</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-12-02（37 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-02</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-      <description>llama.cpp b12911 — https://github.com/ggml-org/llama.cpp/releases/tag/b12911
-TiDB v26.9.0 — https://github.com/pingcap/tidb/releases/tag/v26.9.0
-llama.cpp b12910 — https://github.com/ggml-org/llama.cpp/releases/tag/b12910
-Argo CD v3.6.4: chore: bump version to 3.6.4 on release-3.6 branch (#31418) — https://github.com/argoproj/argo-cd/releases/tag/v3.6.4
-llama.cpp b12909 — https://github.com/ggml-org/llama.cpp/releases/tag/b12909
-llama.cpp b12907 — https://github.com/ggml-org/llama.cpp/releases/tag/b12907
-Argo CD v3.5.10 — https://github.com/argoproj/argo-cd/releases/tag/v3.5.10
-Argo CD v3.4.16 — https://github.com/argoproj/argo-cd/releases/tag/v3.4.16
-llama.cpp b12905 — https://github.com/ggml-org/llama.cpp/releases/tag/b12905
-llama.cpp b12904 — https://github.com/ggml-org/llama.cpp/releases/tag/b12904
-llama.cpp b12903 — https://github.com/ggml-org/llama.cpp/releases/tag/b12903
-llama.cpp b12902 — https://github.com/ggml-org/llama.cpp/releases/tag/b12902
-YugabyteDB 2026.2.0.0-b55 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b55
-vLLM v0.35.0rc0 — https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0
-Apache Flink release-2.3.1 — https://github.com/apache/flink/releases/tag/release-2.3.1
-Apache Flink release-1.20.6 — https://github.com/apache/flink/releases/tag/release-1.20.6
-HashiCorp Consul v2.1.1 — https://github.com/hashicorp/consul/releases/tag/v2.1.1
-YugabyteDB 2026.2.0.0-b54 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b54
-ClickHouse v26.9.43.13-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.43.13-stable
-Mermaid @mermaid-js/tiny@12.4.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Ftiny%4012.4.1
-Mermaid mermaid@12.4.1 — https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.1
-YugabyteDB 2026.1.4.0-b95 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b95
-ClickHouse v26.8.52.10-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.52.10-lts
-Prometheus v0.317.0-rc.0 — https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.0
-Prometheus 3.17.0-rc.0 / 2026-11-30 — https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0
-llama.cpp b12912: metal : detect Neural Accelerators without hardcoding chips (#33272) — https://github.com/ggml-org/llama.cpp/releases/tag/b12912
-ClickHouse v26.3.77.6-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.77.6-lts
-Qdrant v1.20.3 — https://github.com/qdrant/qdrant/releases/tag/v1.20.3
-llama.cpp b12901: server: background tasks for the built-in shell tool (#33391) — https://github.com/ggml-org/llama.cpp/releases/tag/b12901
-ClickHouse v26.11.7.10-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.7.10-stable
-YugabyteDB 2025.2.10.0-b64 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b64
-YugabyteDB 2025.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE
-Jenkins 2.593 — https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.593
-Trivy v0.77.0 — https://github.com/aquasecurity/trivy/releases/tag/v0.77.0
-YugabyteDB 2025.2.10.0-b63 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b63
-YugabyteDB 2026.1.4.0-b94 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b94
-YugabyteDB 2025.2.10.0-b62 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b62</description>
       <category>架构选型</category>
     </item>
   </channel>

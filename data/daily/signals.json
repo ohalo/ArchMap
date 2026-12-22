@@ -1,5 +1,292 @@
 [
   {
+    "date": "2026-12-22",
+    "count": 28,
+    "signals": [
+      {
+        "id": "snowplow-dbt-snowplow-utils/1.3.0",
+        "toolId": "snowplow",
+        "toolName": "snowplow",
+        "domain": "cloud",
+        "version": "dbt-snowplow-utils/1.3.0",
+        "published": "2026-12-21T21:04:30Z",
+        "url": "https://github.com/snowplow/snowplow/releases/tag/dbt-snowplow-utils%2F1.3.0",
+        "repo": "snowplow/snowplow"
+      },
+      {
+        "id": "qdrant-v1.21.0",
+        "toolId": "qdrant",
+        "toolName": "Qdrant",
+        "domain": "database",
+        "version": "v1.21.0",
+        "published": "2026-12-21T18:10:40Z",
+        "url": "https://github.com/qdrant/qdrant/releases/tag/v1.21.0",
+        "repo": "qdrant/qdrant"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b232",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b232",
+        "published": "2026-12-21T18:00:55Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b232",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "supabase-self-hosted/v0.8.7",
+        "toolId": "supabase",
+        "toolName": "supabase",
+        "domain": "database",
+        "version": "self-hosted/v0.8.7",
+        "published": "2026-12-21T16:37:12Z",
+        "url": "https://github.com/supabase/supabase/releases/tag/self-hosted%2Fv0.8.7",
+        "repo": "supabase/supabase"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b131",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b131",
+        "published": "2026-12-21T15:21:51Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b131",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b104",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b104",
+        "published": "2026-12-21T15:21:44Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b104",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b37",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b37",
+        "published": "2026-12-21T15:17:39Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b37",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b231",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b231",
+        "published": "2026-12-21T14:01:47Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b231",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b36",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b36",
+        "published": "2026-12-21T11:14:05Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b36",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b130",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b130",
+        "published": "2026-12-21T10:32:50Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b130",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "victoriametrics-pmm-6401-v1.159.0",
+        "toolId": "victoriametrics",
+        "toolName": "VictoriaMetrics",
+        "domain": "observability",
+        "version": "pmm-6401-v1.159.0",
+        "published": "2026-12-21T10:24:05Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/pmm-6401-v1.159.0",
+        "repo": "victoriametrics/victoriametrics"
+      },
+      {
+        "id": "victoriametrics-v1.159.0",
+        "toolId": "victoriametrics",
+        "toolName": "VictoriaMetrics",
+        "domain": "observability",
+        "version": "v1.159.0",
+        "published": "2026-12-21T08:56:59Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0",
+        "repo": "victoriametrics/victoriametrics"
+      },
+      {
+        "id": "keycloak-26.8.4",
+        "toolId": "keycloak",
+        "toolName": "Keycloak",
+        "domain": "security",
+        "version": "26.8.4",
+        "published": "2026-12-21T08:48:39Z",
+        "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4",
+        "repo": "keycloak/keycloak"
+      },
+      {
+        "id": "seaweedfs-4.59",
+        "toolId": "seaweedfs",
+        "toolName": "seaweedfs",
+        "domain": "database",
+        "version": "4.59",
+        "published": "2026-12-21T07:53:21Z",
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/tag/4.59",
+        "repo": "seaweedfs/seaweedfs"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b103",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b103",
+        "published": "2026-12-21T06:40:02Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b103",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b129",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b129",
+        "published": "2026-12-21T06:39:09Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b129",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b35",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b35",
+        "published": "2026-12-21T06:38:13Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b35",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "airflow-providers-samba/4.15.0rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-samba/4.15.0rc1",
+        "published": "2026-12-20T17:17:47Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-samba%2F4.15.0rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-slack/9.11.2rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-slack/9.11.2rc1",
+        "published": "2026-12-20T17:17:37Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-slack%2F9.11.2rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-teradata/3.7.3rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-teradata/3.7.3rc1",
+        "published": "2026-12-20T17:17:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-teradata%2F3.7.3rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-postgres/7.1.3rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-postgres/7.1.3rc1",
+        "published": "2026-12-20T17:17:35Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-postgres%2F7.1.3rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-standard/1.23.0rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-standard/1.23.0rc1",
+        "published": "2026-12-20T17:17:34Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-standard%2F1.23.0rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-sftp/7.0.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-sftp/7.0.1rc1",
+        "published": "2026-12-20T17:17:27Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-sftp%2F7.0.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-tableau/5.7.2rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-tableau/5.7.2rc1",
+        "published": "2026-12-20T17:17:25Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-tableau%2F5.7.2rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-snowflake/6.22.1rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-snowflake/6.22.1rc1",
+        "published": "2026-12-20T17:17:24Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.1rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-ydb/2.6.2rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-ydb/2.6.2rc1",
+        "published": "2026-12-20T17:17:18Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-ydb%2F2.6.2rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-smtp/3.2.3rc1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-smtp/3.2.3rc1",
+        "published": "2026-12-20T17:17:15Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-smtp%2F3.2.3rc1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "victoriametrics-v1.159.0-cluster",
+        "toolId": "victoriametrics",
+        "toolName": "VictoriaMetrics",
+        "domain": "observability",
+        "version": "v1.159.0-cluster",
+        "published": "2026-12-18T12:38:05Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0-cluster",
+        "repo": "victoriametrics/victoriametrics"
+      }
+    ],
+    "errors": 130
+  },
+  {
     "date": "2026-12-21",
     "count": 8,
     "signals": [

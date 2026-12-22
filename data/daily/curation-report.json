@@ -1,173 +1,10 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T11:41:41+08:00",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T09:25:30+08:00",
   "minimumRequired": 3,
-  "admittedCount": 8,
-  "meetsMinimum": true,
-  "admitted": [
-    {
-      "name": "beszel",
-      "repo": "henrygd/beszel",
-      "url": "https://github.com/henrygd/beszel",
-      "id": "beszel",
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "tags": [
-        "可观测性"
-      ],
-      "reason": "主题关键词命中 monitoring → 归入 observability / Metrics 与可视化",
-      "evidence": {
-        "http": 200,
-        "stars": 28242,
-        "keywordHits": [
-          "monitoring"
-        ]
-      }
-    },
-    {
-      "name": "rancher",
-      "repo": "rancher/rancher",
-      "url": "https://github.com/rancher/rancher",
-      "id": "rancher",
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 container, kubernetes, docker, orchestration → 归入 cloud / 容器与编排",
-      "evidence": {
-        "http": 200,
-        "stars": 26459,
-        "keywordHits": [
-          "container",
-          "kubernetes",
-          "docker",
-          "orchestration"
-        ]
-      }
-    },
-    {
-      "name": "osquery",
-      "repo": "osquery/osquery",
-      "url": "https://github.com/osquery/osquery",
-      "id": "osquery",
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "tags": [
-        "可观测性"
-      ],
-      "reason": "主题关键词命中 monitoring → 归入 observability / Metrics 与可视化",
-      "evidence": {
-        "http": 200,
-        "stars": 23885,
-        "keywordHits": [
-          "monitoring"
-        ]
-      }
-    },
-    {
-      "name": "slim",
-      "repo": "slimtoolkit/slim",
-      "url": "https://github.com/slimtoolkit/slim",
-      "id": "slim",
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 container, docker → 归入 cloud / 容器与编排",
-      "evidence": {
-        "http": 200,
-        "stars": 23560,
-        "keywordHits": [
-          "container",
-          "docker"
-        ]
-      }
-    },
-    {
-      "name": "cosmopolitan",
-      "repo": "jart/cosmopolitan",
-      "url": "https://github.com/jart/cosmopolitan",
-      "id": "cosmopolitan",
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 container → 归入 cloud / 容器与编排",
-      "evidence": {
-        "http": 200,
-        "stars": 22025,
-        "keywordHits": [
-          "container"
-        ]
-      }
-    },
-    {
-      "name": "containerd",
-      "repo": "containerd/containerd",
-      "url": "https://github.com/containerd/containerd",
-      "id": "containerd",
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 container, kubernetes, docker → 归入 cloud / 容器与编排",
-      "evidence": {
-        "http": 200,
-        "stars": 21610,
-        "keywordHits": [
-          "container",
-          "kubernetes",
-          "docker"
-        ]
-      }
-    },
-    {
-      "name": "kibana",
-      "repo": "elastic/kibana",
-      "url": "https://github.com/elastic/kibana",
-      "id": "kibana",
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "tags": [
-        "监控",
-        "可观测性"
-      ],
-      "reason": "主题关键词命中 metrics, dashboard, observability, visualization → 归入 observability / Metrics 与可视化",
-      "evidence": {
-        "http": 200,
-        "stars": 21447,
-        "keywordHits": [
-          "metrics",
-          "dashboard",
-          "observability",
-          "visualization"
-        ]
-      }
-    },
-    {
-      "name": "goaccess",
-      "repo": "allinurl/goaccess",
-      "url": "https://github.com/allinurl/goaccess",
-      "id": "goaccess",
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "tags": [
-        "可观测性"
-      ],
-      "reason": "主题关键词命中 dashboard → 归入 observability / Metrics 与可视化",
-      "evidence": {
-        "http": 200,
-        "stars": 21220,
-        "keywordHits": [
-          "dashboard"
-        ]
-      }
-    }
-  ],
+  "admittedCount": 0,
+  "meetsMinimum": false,
+  "admitted": [],
   "rejected": [
     {
       "repo": "supabase/supabase",
@@ -338,13 +175,53 @@
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "henrygd/beszel",
+      "name": "beszel",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
       "repo": "typesense/typesense",
       "name": "typesense",
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "rancher/rancher",
+      "name": "rancher",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "osquery/osquery",
+      "name": "osquery",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "slimtoolkit/slim",
+      "name": "slim",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "jart/cosmopolitan",
+      "name": "cosmopolitan",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "containerd/containerd",
+      "name": "containerd",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "elastic/kibana",
+      "name": "kibana",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
       "repo": "valeriansaliou/sonic",
       "name": "sonic",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "allinurl/goaccess",
+      "name": "goaccess",
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
@@ -379,7 +256,7 @@
     }
   ],
   "deferred": [],
-  "notAdmittedReason": null,
-  "catalogTotalBefore": 171,
+  "notAdmittedReason": "verify 通过仅 0 条，低于最低 3 条，按「宁缺毋滥」不凑数",
+  "catalogTotalBefore": 179,
   "catalogTotalAfter": 179
 }
