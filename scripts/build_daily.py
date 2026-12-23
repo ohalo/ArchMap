@@ -43,9 +43,11 @@ SKIP_REPOS = {'gitlab-org/gitlab'}
 # 这些仓库的 releases.atom 在本机直连会超时，改用 GitHub Releases API
 API_ONLY_REPOS = {'graalvm/graalvm-ce-builds'}
 
-# 本机 HTTP 代理对 GitHub 网页域名不稳定，脚本一律直连
+# 本机 HTTP 代理及 macOS 系统代理对 GitHub 不稳定，脚本一律直连
 for k in ('HTTP_PROXY', 'HTTPS_PROXY', 'http_proxy', 'https_proxy', 'ALL_PROXY', 'all_proxy'):
     os.environ.pop(k, None)
+os.environ['no_proxy'] = '*'
+os.environ['NO_PROXY'] = '*'
 
 
 def today_cn():

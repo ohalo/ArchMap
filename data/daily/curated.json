@@ -269,6 +269,78 @@
       "date": "2026-12-21",
       "domain": "observability",
       "subgroup": "Metrics 与可视化"
+    },
+    "fatedier/frp": {
+      "id": "frp",
+      "date": "2026-12-23",
+      "domain": "traffic",
+      "subgroup": "负载均衡"
+    },
+    "songquanpeng/one-api": {
+      "id": "one-api",
+      "date": "2026-12-23",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "honojs/hono": {
+      "id": "hono",
+      "date": "2026-12-23",
+      "domain": "compute",
+      "subgroup": "Web 应用框架"
+    },
+    "labstack/echo": {
+      "id": "echo",
+      "date": "2026-12-23",
+      "domain": "compute",
+      "subgroup": "Web 应用框架"
+    },
+    "meta/rocksdb": {
+      "id": "rocksdb-meta",
+      "date": "2026-12-23",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "dragonflydb/dragonfly": {
+      "id": "dragonfly",
+      "date": "2026-12-23",
+      "domain": "cache",
+      "subgroup": "分布式缓存"
+    },
+    "helm/helm": {
+      "id": "helm",
+      "date": "2026-12-23",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "authelia/authelia": {
+      "id": "authelia",
+      "date": "2026-12-23",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "gabime/spdlog": {
+      "id": "spdlog",
+      "date": "2026-12-23",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "apolloconfig/apollo": {
+      "id": "apollo",
+      "date": "2026-12-23",
+      "domain": "cloud",
+      "subgroup": "IaC 与配置管理"
+    },
+    "postgrest/postgrest": {
+      "id": "postgrest",
+      "date": "2026-12-23",
+      "domain": "database",
+      "subgroup": "OLTP 关系型"
+    },
+    "vapor/vapor": {
+      "id": "vapor",
+      "date": "2026-12-23",
+      "domain": "compute",
+      "subgroup": "Web 应用框架"
     }
   }
 }

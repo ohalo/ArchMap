@@ -6,6 +6,10 @@ ArchMap 新项目自动发现。
 结果写入 data/daily/discovered.json；build_daily.py 会把这些候选纳入
 每日版本信号监控，无需手工逐个添加。
 
+候选池只增不减、动态增长：每轮把新发现的项目追加到现有候选之后，
+不再按固定上限淘汰老候选；未入选本轮配额的仓库也不写入 seen，下一轮仍可进入。
+另支持 data/daily/manual-candidates.json 手工追加指定仓库（同样走 verify pass）。
+
 用法：
   python3 scripts/discover_tools.py             # 单独运行
   python3 scripts/build_daily.py                # 默认先自动发现，再抓版本
@@ -28,7 +32,7 @@ OUTPUT = os.path.join(ROOT, 'data', 'daily', 'discovered.json')
 CN_TZ = timezone(timedelta(hours=8))
 
 # 站点一级域 → GitHub topic 查询池。
-# 每天轮转一部分查询，避免每次都返回同一批高星仓库、候选池长期不更新。
+# 每天轮转起始顺序，但覆盖全部 topic，避免固定顺序导致候选池长期不更新。
 TOPIC_POOL = [
     ('database', 'database'),
     ('observability', 'observability'),
@@ -48,10 +52,38 @@ TOPIC_POOL = [
     ('kubernetes', 'cloud'),
     ('etl', 'stream'),
     ('tracing', 'observability'),
+    # 扩展 topic：覆盖站点全部 12 个 domain 的细分角落，持续供给新候选
+    ('service-mesh', 'governance'),
+    ('api-gateway', 'traffic'),
+    ('load-balancer', 'traffic'),
+    ('dns', 'traffic'),
+    ('cdn', 'traffic'),
+    ('ingress-controller', 'traffic'),
+    ('proxy', 'traffic'),
+    ('message-broker', 'stream'),
+    ('mqtt', 'stream'),
+    ('log-management', 'observability'),
+    ('logging', 'observability'),
+    ('time-series-database', 'database'),
+    ('graph-database', 'database'),
+    ('distributed-cache', 'cache'),
+    ('key-value', 'cache'),
+    ('object-storage', 'storage'),
+    ('distributed-filesystem', 'storage'),
+    ('secrets-management', 'security'),
+    ('vulnerability-scanner', 'security'),
+    ('ci-cd', 'cloud'),
+    ('gitops', 'cloud'),
+    ('infrastructure-as-code', 'cloud'),
+    ('container-registry', 'cloud'),
+    ('workflow-engine', 'data-ai'),
+    ('data-orchestration', 'data-ai'),
+    ('service-discovery', 'governance'),
+    ('configuration-management', 'governance'),
+    ('web-framework', 'compute'),
 ]
-# 每轮实际查询数（未认证 Search API 限流 10 次/分钟，间隔 6.5 秒）
-# 12→18：覆盖全部 topic 池，不再因轮转遗漏角落；18×6.5s≈117s，仍在限流内
-QUERIES_PER_RUN = 18
+# 每轮覆盖全部 topic（未认证 Search API 限流 10 次/分钟，间隔 6.5 秒）
+QUERIES_PER_RUN = len(TOPIC_POOL)
 
 
 def topic_queries_for_today():
@@ -66,6 +98,12 @@ JUNK_WORDS = (
     'notes', 'cheatsheet', 'roadmap', 'book', 'sample', 'demo', 'template',
     'sdk', 'client', 'starter', 'boilerplate', '30-days', 'challenge',
     'payloads', 'curated list', 'agent harness', 'agent skills',
+    # 规则集 / 代理绕过 / 加速脚本等非架构基础设施
+    'blocklist', 'blocklists', 'ruleset', 'rule-set', 'rules', 'adblock',
+    'speedtest', 'gfw', 'bypass network', 'clash', 'v2ray', 'xray-core',
+    'shadowsocks', 'github520', 'hosts', 'accelerat', 'firmware',
+    'nvr', 'ip cameras', 'object detection', 'esp8266', 'esp32',
+    '规则', '加速', '翻墙', '科学上网', '优选 ip', '图裂',
 )
 # AI agent / 提示词类项目不属于架构基础设施，且近期大量刷星仓库混迹其中
 AGENT_WORDS = ('agent', 'skills', 'prompt', 'chatbot', 'assistant', 'harness',
@@ -73,9 +111,18 @@ AGENT_WORDS = ('agent', 'skills', 'prompt', 'chatbot', 'assistant', 'harness',
 
 MIN_STARS = 1500
 MAX_STARS = 120000
-MAX_PER_QUERY = 20        # 10→20：每个 topic 多看一页，捞到未被 seen 记录的项目
-MAX_CANDIDATES = 48       # 候选池上限（原 24，长期饱和导致收录连续多日为 0）
-RETAIN_PREVIOUS = 24      # 每轮保留多少个老候选，其余名额留给新发现的项目
+MAX_PER_QUERY = 30        # 每个 topic 取前 30 个高星仓库
+# 候选池只增不减：每轮最多新增 MAX_NEW_PER_RUN 个候选，避免版本监控规模单日暴涨；
+# 超出配额的本轮新发现不记入 seen，下一轮继续排队进入（池子按日动态增长）
+MAX_NEW_PER_RUN = 40
+MANUAL_CANDIDATES = os.path.join(ROOT, 'data', 'daily', 'manual-candidates.json')
+
+# 本机 macOS 系统代理有时配置但未启动，urllib 会读系统代理导致 Connection refused；
+# 与清除环境变量代理配套，强制绕过失效的系统代理直连
+for k in ('HTTP_PROXY', 'HTTPS_PROXY', 'http_proxy', 'https_proxy', 'ALL_PROXY', 'all_proxy'):
+    os.environ.pop(k, None)
+os.environ['no_proxy'] = '*'
+os.environ['NO_PROXY'] = '*'
 
 
 def load_saved_state():
@@ -121,18 +168,18 @@ def search_repos(topic, domain):
         'User-Agent': 'Mozilla/5.0 ArchMap-Discover/1.0',
         'Accept': 'application/vnd.github+json',
     })
-    for attempt in range(2):
+    for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=25) as resp:
                 data = json.load(resp)
             break
         except urllib.error.HTTPError as e:
-            if e.code != 403 or attempt:
+            if e.code != 403 or attempt == 2:
                 raise
             reset = int(e.headers.get('X-RateLimit-Reset') or 0)
             wait = min(90, max(0, reset - int(time.time())) + 2)
             if wait <= 0:
-                raise
+                wait = 20
             time.sleep(wait)
     out = []
     for item in data.get('items', []):
@@ -165,6 +212,68 @@ def search_repos(topic, domain):
     return out
 
 
+def load_manual_candidates():
+    """读取手工追加清单 data/daily/manual-candidates.json。
+
+    支持两种格式：
+      {"repos": ["owner/repo", ...]}
+      {"repos": [{"repo": "owner/repo", "name": "...", "domain": "...",
+                  "description": "...", "stars": 1234, "topics": [...], "url": "..."}, ...]}
+    字符串形式会尝试从 GitHub API 补全元数据；core 限流时可用对象形式自带元数据。
+    """
+    if not os.path.exists(MANUAL_CANDIDATES):
+        return []
+    try:
+        data = json.load(open(MANUAL_CANDIDATES, encoding='utf-8'))
+    except Exception as e:
+        print('[ArchMap] 手工候选清单读取失败：%s' % e)
+        return []
+    raw = data.get('repos', []) if isinstance(data, dict) else data
+    out = []
+    for entry in raw:
+        if isinstance(entry, str):
+            c = {'repo': entry.strip()}
+            try:
+                req = urllib.request.Request(
+                    'https://api.github.com/repos/%s' % c['repo'],
+                    headers={'User-Agent': 'Mozilla/5.0 ArchMap-Discover/1.0',
+                             'Accept': 'application/vnd.github+json'})
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    d = json.load(resp)
+                c.update({
+                    'name': d.get('name') or c['repo'].split('/')[-1],
+                    'description': (d.get('description') or '')[:220],
+                    'url': d.get('html_url') or 'https://github.com/' + c['repo'],
+                    'stars': d.get('stargazers_count') or 0,
+                    'language': d.get('language') or '',
+                    'topics': (d.get('topics') or [])[:8],
+                    'pushedAt': d.get('pushed_at') or '',
+                })
+            except Exception:
+                c.setdefault('name', c['repo'].split('/')[-1])
+                c.setdefault('description', '')
+                c.setdefault('url', 'https://github.com/' + c['repo'])
+                c.setdefault('stars', 0)
+                c.setdefault('topics', [])
+                c.setdefault('pushedAt', '')
+            c['reason'] = 'manual'
+        elif isinstance(entry, dict) and entry.get('repo'):
+            c = dict(entry)
+            c.setdefault('name', c['repo'].split('/')[-1])
+            c.setdefault('description', '')
+            c.setdefault('url', 'https://github.com/' + c['repo'])
+            c.setdefault('stars', 0)
+            c.setdefault('topics', [])
+            c.setdefault('pushedAt', '')
+            c.setdefault('reason', 'manual')
+        else:
+            continue
+        c['repo'] = c['repo'].strip()
+        if '/' in c['repo']:
+            out.append(c)
+    return out
+
+
 def run_discovery(verbose=True):
     queries = topic_queries_for_today()
     tracked = load_tracked_repos()
@@ -187,26 +296,35 @@ def run_discovery(verbose=True):
         except Exception as e:
             errors.append({'query': topic, 'error': str(e)[:120]})
 
-    # 本次搜到的仓库全部记为「见过」，即使没入选也不再重复引入
-    seen = set(seen_before)
-    seen.update(found)
+    # 手工候选优先占位（不受当轮配额外的自动发现挤压）
+    manual = {}
+    for c in load_manual_candidates():
+        key = c['repo'].lower()
+        if key in tracked or key in found or key in manual:
+            continue
+        c['id'] = c.get('id') or ('auto-' + slugify(c['name']))
+        c['firstSeen'] = now_iso
+        manual[key] = c
+    pool = dict(manual)
+    pool.update(found)
 
-    # 新候选按星数取前 N，其余老候选保留，池子始终维持在 MAX_CANDIDATES 以内
-    fresh = sorted(found.values(),
-                   key=lambda x: (x.get('stars', 0), x.get('pushedAt', '')),
-                   reverse=True)[:max(0, MAX_CANDIDATES - RETAIN_PREVIOUS)]
+    # 动态增长：新候选按星数取前 MAX_NEW_PER_RUN，老候选全部保留、不再淘汰
+    fresh = sorted(pool.values(),
+                   key=lambda x: (x.get('reason') == 'manual', x.get('stars', 0), x.get('pushedAt', '')),
+                   reverse=True)[:MAX_NEW_PER_RUN]
     for c in fresh:
         c['poolSince'] = now_iso
 
     for c in existing.values():
         c.setdefault('firstSeen', now_iso)
         c.setdefault('poolSince', now_iso)
-    keep = max(0, MAX_CANDIDATES - len(fresh))
-    retained = sorted(existing.values(),
-                      key=lambda x: (x.get('poolSince', ''), x.get('firstSeen', ''), x.get('stars', 0)),
-                      reverse=True)[:keep]
 
-    merged = {c['repo'].lower(): c for c in fresh + retained}
+    # 只有真正进入候选池的仓库才记为 seen；未入选配额的留在队列里，下轮可继续引入
+    seen = set(seen_before)
+    seen.update(c['repo'].lower() for c in fresh)
+
+    merged = {c['repo'].lower(): c for c in existing.values()}
+    merged.update({c['repo'].lower(): c for c in fresh})
     candidates = sorted(merged.values(),
                         key=lambda x: (x.get('stars', 0), x.get('pushedAt', '')),
                         reverse=True)
@@ -215,6 +333,9 @@ def run_discovery(verbose=True):
         'queries': len(queries),
         'queryTopics': [t for t, _ in queries],
         'errors': errors,
+        'poolMode': 'growing',
+        'newPerRunLimit': MAX_NEW_PER_RUN,
+        'manualCount': len(manual),
         'seen': sorted(seen),
         'candidates': candidates,
     }
@@ -222,8 +343,9 @@ def run_discovery(verbose=True):
     json.dump(payload, open(OUTPUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 
     if verbose:
-        print('[ArchMap] 自动发现：查询 %d 个 topic，候选 %d 个（新增 %d），失败 %d' %
-              (len(queries), len(candidates), len(fresh), len(errors)))
+        print('[ArchMap] 自动发现：查询 %d 个 topic，候选 %d 个（新增 %d，其中手工 %d），失败 %d' %
+              (len(queries), len(candidates), len(fresh),
+               sum(1 for c in fresh if c.get('reason') == 'manual'), len(errors)))
         for c in candidates[:5]:
             print('  + %s (%d★, %s)' % (c['repo'], c['stars'], c['domain']))
         if errors:

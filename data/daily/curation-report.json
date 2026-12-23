@@ -1,15 +1,250 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T09:26:00+08:00",
+  "generatedAt": "2026-12-23T09:46:22+08:00",
   "minimumRequired": 3,
-  "admittedCount": 0,
-  "meetsMinimum": false,
-  "admitted": [],
+  "admittedCount": 12,
+  "meetsMinimum": true,
+  "admitted": [
+    {
+      "name": "frp",
+      "repo": "fatedier/frp",
+      "url": "https://github.com/fatedier/frp",
+      "id": "frp",
+      "domain": "traffic",
+      "subgroup": "负载均衡",
+      "tags": [
+        "反向代理"
+      ],
+      "reason": "主题关键词命中 reverse proxy → 归入 traffic / 负载均衡",
+      "evidence": {
+        "http": 200,
+        "stars": 111253,
+        "keywordHits": [
+          "reverse proxy"
+        ]
+      }
+    },
+    {
+      "name": "one-api",
+      "repo": "songquanpeng/one-api",
+      "url": "https://github.com/songquanpeng/one-api",
+      "id": "one-api",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 docker → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 37605,
+        "keywordHits": [
+          "docker"
+        ]
+      }
+    },
+    {
+      "name": "hono",
+      "repo": "honojs/hono",
+      "url": "https://github.com/honojs/hono",
+      "id": "hono",
+      "domain": "compute",
+      "subgroup": "Web 应用框架",
+      "tags": [
+        "Web服务器"
+      ],
+      "reason": "主题关键词命中 web framework → 归入 compute / Web 应用框架",
+      "evidence": {
+        "http": 200,
+        "stars": 33578,
+        "keywordHits": [
+          "web framework"
+        ]
+      }
+    },
+    {
+      "name": "echo",
+      "repo": "labstack/echo",
+      "url": "https://github.com/labstack/echo",
+      "id": "echo",
+      "domain": "compute",
+      "subgroup": "Web 应用框架",
+      "tags": [
+        "Web服务器"
+      ],
+      "reason": "主题关键词命中 web framework → 归入 compute / Web 应用框架",
+      "evidence": {
+        "http": 200,
+        "stars": 32924,
+        "keywordHits": [
+          "web framework"
+        ]
+      }
+    },
+    {
+      "name": "rocksdb",
+      "repo": "meta/rocksdb",
+      "url": "https://github.com/meta/rocksdb",
+      "id": "rocksdb-meta",
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "tags": [
+        "搜索引擎"
+      ],
+      "reason": "主题关键词命中 key-value → 归入 database / 文档与 KV",
+      "evidence": {
+        "http": 200,
+        "stars": 32440,
+        "keywordHits": [
+          "key-value"
+        ]
+      }
+    },
+    {
+      "name": "dragonfly",
+      "repo": "dragonflydb/dragonfly",
+      "url": "https://github.com/dragonflydb/dragonfly",
+      "id": "dragonfly",
+      "domain": "cache",
+      "subgroup": "分布式缓存",
+      "tags": [
+        "高性能"
+      ],
+      "reason": "主题关键词命中 cache, redis, memcached → 归入 cache / 分布式缓存",
+      "evidence": {
+        "http": 200,
+        "stars": 32090,
+        "keywordHits": [
+          "cache",
+          "redis",
+          "memcached"
+        ]
+      }
+    },
+    {
+      "name": "helm",
+      "repo": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "id": "helm",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 kubernetes, helm → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 30824,
+        "keywordHits": [
+          "kubernetes",
+          "helm"
+        ]
+      }
+    },
+    {
+      "name": "authelia",
+      "repo": "authelia/authelia",
+      "url": "https://github.com/authelia/authelia",
+      "id": "authelia",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 kubernetes, docker → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 29990,
+        "keywordHits": [
+          "kubernetes",
+          "docker"
+        ]
+      }
+    },
+    {
+      "name": "spdlog",
+      "repo": "gabime/spdlog",
+      "url": "https://github.com/gabime/spdlog",
+      "id": "spdlog",
+      "domain": "observability",
+      "subgroup": "Logging",
+      "tags": [
+        "日志"
+      ],
+      "reason": "主题关键词命中 logging → 归入 observability / Logging",
+      "evidence": {
+        "http": 200,
+        "stars": 29944,
+        "keywordHits": [
+          "logging"
+        ]
+      }
+    },
+    {
+      "name": "apollo",
+      "repo": "apolloconfig/apollo",
+      "url": "https://github.com/apolloconfig/apollo",
+      "id": "apollo",
+      "domain": "cloud",
+      "subgroup": "IaC 与配置管理",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 configuration management → 归入 cloud / IaC 与配置管理",
+      "evidence": {
+        "http": 200,
+        "stars": 29836,
+        "keywordHits": [
+          "configuration management"
+        ]
+      }
+    },
+    {
+      "name": "postgrest",
+      "repo": "PostgREST/postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "id": "postgrest",
+      "domain": "database",
+      "subgroup": "OLTP 关系型",
+      "tags": [
+        "搜索引擎"
+      ],
+      "reason": "主题关键词命中 postgres → 归入 database / OLTP 关系型",
+      "evidence": {
+        "http": 200,
+        "stars": 27801,
+        "keywordHits": [
+          "postgres"
+        ]
+      }
+    },
+    {
+      "name": "vapor",
+      "repo": "vapor/vapor",
+      "url": "https://github.com/vapor/vapor",
+      "id": "vapor",
+      "domain": "compute",
+      "subgroup": "Web 应用框架",
+      "tags": [
+        "Web服务器"
+      ],
+      "reason": "主题关键词命中 web framework → 归入 compute / Web 应用框架",
+      "evidence": {
+        "http": 200,
+        "stars": 26223,
+        "keywordHits": [
+          "web framework"
+        ]
+      }
+    }
+  ],
   "rejected": [
     {
-      "repo": "supabase/supabase",
-      "name": "supabase",
-      "reason": "已在目录或已收录（幂等跳过）"
+      "repo": "angular/angular",
+      "name": "angular",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 101623
     },
     {
       "repo": "netdata/netdata",
@@ -20,6 +255,13 @@
       "repo": "caddyserver/caddy",
       "name": "caddy",
       "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "pallets/flask",
+      "name": "flask",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 73714
     },
     {
       "repo": "nektos/act",
@@ -45,6 +287,13 @@
       "repo": "pathwaycom/serviette",
       "name": "serviette",
       "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "expo/expo",
+      "name": "expo",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 54259
     },
     {
       "repo": "run-llama/llama_index",
@@ -106,11 +355,6 @@
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
-      "repo": "ItzCrazyKns/Vane",
-      "name": "Vane",
-      "reason": "已在目录或已收录（幂等跳过）"
-    },
-    {
       "repo": "typeorm/typeorm",
       "name": "typeorm",
       "reason": "已在目录或已收录（幂等跳过）"
@@ -141,16 +385,18 @@
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "yewstack/yew",
+      "name": "yew",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 32884
+    },
+    {
       "repo": "imthenachoman/How-To-Secure-A-Linux-Server",
       "name": "How-To-Secure-A-Linux-Server",
       "reason": "verify 失败：主题关键词未命中任何已有分组",
       "http": 200,
       "stars": 32145
-    },
-    {
-      "repo": "StevenBlack/hosts",
-      "name": "hosts",
-      "reason": "已在目录或已收录（幂等跳过）"
     },
     {
       "repo": "keepassxreboot/keepassxc",
@@ -175,9 +421,23 @@
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "chroma-core/chroma",
+      "name": "chroma",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 29931
+    },
+    {
       "repo": "henrygd/beszel",
       "name": "beszel",
       "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "OpenZeppelin/openzeppelin-contracts",
+      "name": "openzeppelin-contracts",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 27397
     },
     {
       "repo": "typesense/typesense",
@@ -188,6 +448,20 @@
       "repo": "rancher/rancher",
       "name": "rancher",
       "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "radareorg/radare2",
+      "name": "radare2",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 25699
+    },
+    {
+      "repo": "clockworklabs/SpacetimeDB",
+      "name": "SpacetimeDB",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 25621
     },
     {
       "repo": "osquery/osquery",
@@ -255,8 +529,41 @@
       "reason": "已在目录或已收录（幂等跳过）"
     }
   ],
-  "deferred": [],
-  "notAdmittedReason": "verify 通过仅 0 条，低于最低 3 条，按「宁缺毋滥」不凑数",
+  "deferred": [
+    {
+      "repo": "rwf2/Rocket",
+      "name": "Rocket",
+      "stars": 25852,
+      "domain": "compute",
+      "subgroup": "Web 应用框架",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "sirupsen/logrus",
+      "name": "logrus",
+      "stars": 25790,
+      "domain": "observability",
+      "subgroup": "Logging",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "kataras/iris",
+      "name": "iris",
+      "stars": 25542,
+      "domain": "compute",
+      "subgroup": "Web 应用框架",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "temporalio/temporal",
+      "name": "temporal",
+      "stars": 25219,
+      "domain": "data-ai",
+      "subgroup": "调度与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    }
+  ],
+  "notAdmittedReason": null,
   "catalogTotalBefore": 179,
-  "catalogTotalAfter": 179
+  "catalogTotalAfter": 191
 }

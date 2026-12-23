@@ -41,9 +41,11 @@ MIN_STARS = 1500
 MIN_ADMIT = 3          # 每日最低收录条数；不足则如实报「未达最低要求」，不凑数
 MAX_ADMIT = 12         # 单日上限（防止一次塞满目录，上不封顶指长期无总量上限）
 
-# 本机代理对 GitHub 不稳定，一律直连
+# 本机代理及 macOS 系统代理对 GitHub 不稳定，一律直连
 for k in ('HTTP_PROXY', 'HTTPS_PROXY', 'http_proxy', 'https_proxy', 'ALL_PROXY', 'all_proxy'):
     os.environ.pop(k, None)
+os.environ['no_proxy'] = '*'
+os.environ['NO_PROXY'] = '*'
 
 # ── tags 白名单：收录条目的 tags 只能来自这里 ────────────────────────────────
 TAG_WHITELIST = {
@@ -159,6 +161,13 @@ def http_status(url):
         return 0
 
 
+def keyword_in_hay(k, hay):
+    """英文关键词按词边界匹配，避免 rag→storage、act→React、cd→CDN 这类误命中。"""
+    if k.isascii():
+        return re.search(r'(?<![a-z0-9])' + re.escape(k) + r'(?![a-z0-9])', hay) is not None
+    return k in hay
+
+
 def classify(c):
     """返回 (domain, subgroup, tags, hit_keywords)；无命中返回 (None, None, [], [])。"""
     hay = ' '.join([
@@ -167,7 +176,7 @@ def classify(c):
     ]).lower()
     best = None
     for domain, subgroup, keywords in SUBGROUP_RULES:
-        hits = [k for k in keywords if k in hay]
+        hits = [k for k in keywords if keyword_in_hay(k, hay)]
         if hits and (best is None or len(hits) > len(best[2])):
             best = (domain, subgroup, hits)
     if not best:

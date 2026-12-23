@@ -1,19 +1,15 @@
 {
-  "lastRun": "2026-12-23T01:25:41.560774+00:00",
-  "reposTotal": 183,
-  "reposFetched": 178,
+  "lastRun": "2026-12-23T01:47:05.105154+00:00",
+  "reposTotal": 207,
+  "reposFetched": 203,
   "errors": [
     {
-      "repo": "alibaba/nacos",
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "repo": "ansible/ansible",
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
       "repo": "githubdaily/githubdaily",
-      "error": "<urlopen error timed out>"
+      "error": "releases.atom 为空"
+    },
+    {
+      "repo": "graalvm/graalvm-ce-builds",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "repo": "imthenachoman/how-to-secure-a-linux-server",
