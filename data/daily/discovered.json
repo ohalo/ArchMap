@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-22T09:01:32+08:00",
+  "generatedAt": "2026-12-23T09:18:32+08:00",
   "queries": 18,
   "queryTopics": [
-    "search-engine",
     "kubernetes",
     "etl",
     "tracing",
@@ -19,7 +18,8 @@
     "monitoring",
     "key-value-store",
     "containers",
-    "data-pipeline"
+    "data-pipeline",
+    "search-engine"
   ],
   "errors": [],
   "seen": [
