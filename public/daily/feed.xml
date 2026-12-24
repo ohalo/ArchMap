@@ -6,8 +6,56 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 09:47:05 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:29:02 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-24（41 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-24</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+      <description>ProxmoxVE 2026-12-23 — https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-23
+llama.cpp b13678 — https://github.com/ggml-org/llama.cpp/releases/tag/b13678
+llama.cpp b13677 — https://github.com/ggml-org/llama.cpp/releases/tag/b13677
+llama.cpp b13679: CUDA: trim unused ncols2 FA instantiations (#35697) — https://github.com/ggml-org/llama.cpp/releases/tag/b13679
+llama.cpp b13676 — https://github.com/ggml-org/llama.cpp/releases/tag/b13676
+Grafana Loki helm-loki-7.8.0: chore: Release loki helm chart 7.8.0 (#27307) — https://github.com/grafana/loki/releases/tag/helm-loki-7.8.0
+llama.cpp b13675 — https://github.com/ggml-org/llama.cpp/releases/tag/b13675
+sentry api@4.11.0 — https://github.com/getsentry/sentry/releases/tag/api%404.11.0
+llama.cpp b13673 — https://github.com/ggml-org/llama.cpp/releases/tag/b13673
+draw.io / diagrams.net v33.0.9 — https://github.com/jgraph/drawio/releases/tag/v33.0.9
+Linkerd edge-26.12.5 — https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.5
+llama.cpp b13672 — https://github.com/ggml-org/llama.cpp/releases/tag/b13672
+llama.cpp b13671 — https://github.com/ggml-org/llama.cpp/releases/tag/b13671
+llama.cpp b13669 — https://github.com/ggml-org/llama.cpp/releases/tag/b13669
+YugabyteDB 2.33.0.0-b261 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b261
+YugabyteDB 2.33.0.0-b260: [#41434] YSQL: Allow yb_index_check() to run on invalid indexes ( — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b260
+ClickHouse v26.8.74.6-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.74.6-lts
+llama.cpp b13670 — https://github.com/ggml-org/llama.cpp/releases/tag/b13670
+ClickHouse v26.3.84.3-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.84.3-lts
+HAProxy v3.6-dev2 — https://github.com/haproxy/haproxy/releases/tag/v3.6-dev2
+Node.js 2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95 — https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0
+ClickHouse v26.12.5.12-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.5.12-stable
+ClickHouse v26.11.29.11-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.29.11-stable
+sentry api@4.10.1 — https://github.com/getsentry/sentry/releases/tag/api%404.10.1
+Apache Parquet Apache Parquet 1.19.0 RC11 — https://github.com/apache/parquet-java/releases/tag/apache-parquet-1.19.0-rc11
+ClickHouse v26.10.39.10-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.39.10-stable
+YugabyteDB 2026.2.1.0-b45 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b45
+dragonfly i2.2.2 — https://github.com/dragonflydb/dragonfly/releases/tag/i2.2.2
+dragonfly i1.38.6 — https://github.com/dragonflydb/dragonfly/releases/tag/i1.38.6
+YugabyteDB 2026.1.4.0-b139 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b139
+sentry api@4.10.0 — https://github.com/getsentry/sentry/releases/tag/api%404.10.0
+sentry 26.12.2 — https://github.com/getsentry/sentry/releases/tag/26.12.2
+YugabyteDB 2026.1.4.0-b138 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b138
+YugabyteDB 2026.2.1.0-b44 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b44
+Pulumi v3.283.0 — https://github.com/pulumi/pulumi/releases/tag/v3.283.0
+YugabyteDB 2025.2.10.0-b108 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b108
+YugabyteDB 2026.1.4.0-b137 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b137
+YugabyteDB 2026.2.1.0-b43 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b43
+YugabyteDB 2025.2.9.2-b2 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.9.2-b2
+Pulumi sdk/v3.283.0 — https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.283.0
+Pulumi pkg/v3.283.0 — https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.283.0</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-23（84 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-23</link>
@@ -822,36 +870,6 @@ Ollama v0.40.21 — https://github.com/ollama/ollama/releases/tag/v0.40.21
 YugabyteDB 2026.1.4.0-b102 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b102
 YugabyteDB 2026.2.1.0-b5 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b5
 TiDB v26.3.28 — https://github.com/pingcap/tidb/releases/tag/v26.3.28</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-12-04（23 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-04</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Ollama v0.40.21-rc0 — https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0
-TiDB v8.5.8-20261204-2541795 — https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261204-2541795
-Ollama v0.40.20-rc3 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3
-YugabyteDB 2025.2.10.0-b73 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b73
-YugabyteDB 2026.1.4.0-b101 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b101
-YugabyteDB 2026.2.1.0-b4 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b4
-Ollama v0.40.20-rc2 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2
-Cosign v2.6.6 — https://github.com/sigstore/cosign/releases/tag/v2.6.6
-Prometheus 3.13.6 / 2026-12-02 — https://github.com/prometheus/prometheus/releases/tag/v3.13.6
-YugabyteDB 2026.2.1.0-b3 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b3
-YugabyteDB 2026.1.4.0-b100 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b100
-Prometheus v0.313.6 — https://github.com/prometheus/prometheus/releases/tag/v0.313.6
-YugabyteDB 2025.2.10.0-b72 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b72
-YugabyteDB 2026.1.4.0-b99 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b99
-YugabyteDB 2026.2.1.0-b2 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b2
-TiDB v8.5.4-20261203-ee39593: executor, planner: preserve string extrema during MV re — https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261203-ee39593
-Ollama v0.40.20-rc1 — https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1
-Mermaid @mermaid-js/shared@13.0.0-alpha.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fshared%4013.0.0-alpha.1
-Mermaid @mermaid-js/plugin-math@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-math%4013.0.0-alpha.4
-Mermaid @mermaid-js/plugin-interactions@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-interactions%4013.0.0-alpha.4
-Mermaid @mermaid-js/plugin-icons@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-icons%4013.0.0-alpha.4
-Mermaid @mermaid-js/plugin-hand-drawn@13.0.0-alpha.4 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-hand-drawn%4013.0.0-alpha.4
-Mermaid @mermaid-js/plugin-autoload@13.0.0-alpha.1 — https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Fplugin-autoload%4013.0.0-alpha.1</description>
       <category>架构选型</category>
     </item>
   </channel>

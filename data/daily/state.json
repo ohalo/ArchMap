@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-23T01:47:05.105154+00:00",
-  "reposTotal": 207,
-  "reposFetched": 203,
+  "lastRun": "2026-12-24T01:29:02.053910+00:00",
+  "reposTotal": 247,
+  "reposFetched": 243,
   "errors": [
     {
-      "repo": "githubdaily/githubdaily",
+      "repo": "diningfactory/panda-vpn-pro",
       "error": "releases.atom 为空"
     },
     {
-      "repo": "graalvm/graalvm-ce-builds",
-      "error": "HTTP Error 403: rate limit exceeded"
+      "repo": "githubdaily/githubdaily",
+      "error": "releases.atom 为空"
     },
     {
       "repo": "imthenachoman/how-to-secure-a-linux-server",

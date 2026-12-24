@@ -341,6 +341,78 @@
       "date": "2026-12-23",
       "domain": "compute",
       "subgroup": "Web 应用框架"
+    },
+    "rwf2/rocket": {
+      "id": "rocket",
+      "date": "2026-12-24",
+      "domain": "compute",
+      "subgroup": "Web 应用框架"
+    },
+    "sirupsen/logrus": {
+      "id": "logrus",
+      "date": "2026-12-24",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "kataras/iris": {
+      "id": "iris",
+      "date": "2026-12-24",
+      "domain": "compute",
+      "subgroup": "Web 应用框架"
+    },
+    "temporalio/temporal": {
+      "id": "temporal",
+      "date": "2026-12-24",
+      "domain": "data-ai",
+      "subgroup": "调度与编排"
+    },
+    "uber-go/zap": {
+      "id": "zap",
+      "date": "2026-12-24",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "delgan/loguru": {
+      "id": "loguru",
+      "date": "2026-12-24",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "timescale/timescaledb": {
+      "id": "timescaledb",
+      "date": "2026-12-24",
+      "domain": "stream",
+      "subgroup": "流处理"
+    },
+    "jhao104/proxy_pool": {
+      "id": "proxy-pool",
+      "date": "2026-12-24",
+      "domain": "productivity",
+      "subgroup": "调试与压测"
+    },
+    "chaitin/safeline": {
+      "id": "safeline",
+      "date": "2026-12-24",
+      "domain": "security",
+      "subgroup": "供应链安全与扫描"
+    },
+    "usablica/intro.js": {
+      "id": "intro-js",
+      "date": "2026-12-24",
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘"
+    },
+    "hynetworks/hysteria": {
+      "id": "hysteria",
+      "date": "2026-12-24",
+      "domain": "productivity",
+      "subgroup": "调试与压测"
+    },
+    "thingsboard/thingsboard": {
+      "id": "thingsboard",
+      "date": "2026-12-24",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
     }
   }
 }

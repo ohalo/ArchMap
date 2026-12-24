@@ -1,5 +1,422 @@
 [
   {
+    "date": "2026-12-24",
+    "count": 41,
+    "signals": [
+      {
+        "id": "proxmoxve-2026-12-23",
+        "toolId": "proxmoxve",
+        "toolName": "ProxmoxVE",
+        "domain": "cloud",
+        "version": "2026-12-23",
+        "published": "2026-12-24T00:10:30Z",
+        "url": "https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-23",
+        "repo": "community-scripts/proxmoxve"
+      },
+      {
+        "id": "llama-cpp-b13678",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13678",
+        "published": "2026-12-23T23:51:52Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13678",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13677",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13677",
+        "published": "2026-12-23T23:35:00Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13679: CUDA: trim unused ncols2 FA instantiations (#35697)",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13679: CUDA: trim unused ncols2 FA instantiations (#35697)",
+        "published": "2026-12-23T23:28:45Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13676",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13676",
+        "published": "2026-12-23T23:15:00Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "loki-helm-loki-7.8.0: chore: Release loki helm chart 7.8.0 (#27307)",
+        "toolId": "loki",
+        "toolName": "Grafana Loki",
+        "domain": "observability",
+        "version": "helm-loki-7.8.0: chore: Release loki helm chart 7.8.0 (#27307)",
+        "published": "2026-12-23T23:01:24Z",
+        "url": "https://github.com/grafana/loki/releases/tag/helm-loki-7.8.0",
+        "repo": "grafana/loki"
+      },
+      {
+        "id": "llama-cpp-b13675",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13675",
+        "published": "2026-12-23T22:55:33Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "sentry-api@4.11.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@4.11.0",
+        "published": "2026-12-23T22:46:44Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%404.11.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "llama-cpp-b13673",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13673",
+        "published": "2026-12-23T22:38:16Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13673",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "drawio-v33.0.9",
+        "toolId": "drawio",
+        "toolName": "draw.io / diagrams.net",
+        "domain": "productivity",
+        "version": "v33.0.9",
+        "published": "2026-12-23T22:30:49Z",
+        "url": "https://github.com/jgraph/drawio/releases/tag/v33.0.9",
+        "repo": "jgraph/drawio"
+      },
+      {
+        "id": "linkerd-edge-26.12.5",
+        "toolId": "linkerd",
+        "toolName": "Linkerd",
+        "domain": "governance",
+        "version": "edge-26.12.5",
+        "published": "2026-12-23T22:27:05Z",
+        "url": "https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.5",
+        "repo": "linkerd/linkerd2"
+      },
+      {
+        "id": "llama-cpp-b13672",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13672",
+        "published": "2026-12-23T22:15:33Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13672",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13671",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13671",
+        "published": "2026-12-23T21:58:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13671",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13669",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13669",
+        "published": "2026-12-23T21:13:06Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13669",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b261",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b261",
+        "published": "2026-12-23T18:53:33Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b261",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b260: [#41434] YSQL: Allow yb_index_check() to run on invalid indexes (#41552)",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b260: [#41434] YSQL: Allow yb_index_check() to run on invalid indexes (",
+        "published": "2026-12-23T18:09:57Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b260",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.8.74.6-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.74.6-lts",
+        "published": "2026-12-23T18:02:36Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.74.6-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13670",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13670",
+        "published": "2026-12-23T17:35:11Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13670",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.3.84.3-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.3.84.3-lts",
+        "published": "2026-12-23T16:44:09Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.84.3-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "haproxy-v3.6-dev2",
+        "toolId": "haproxy",
+        "toolName": "HAProxy",
+        "domain": "traffic",
+        "version": "v3.6-dev2",
+        "published": "2026-12-23T16:28:41Z",
+        "url": "https://github.com/haproxy/haproxy/releases/tag/v3.6-dev2",
+        "repo": "haproxy/haproxy"
+      },
+      {
+        "id": "nodejs-2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+        "toolId": "nodejs",
+        "toolName": "Node.js",
+        "domain": "compute",
+        "version": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+        "published": "2026-12-23T16:18:46Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+        "repo": "nodejs/node"
+      },
+      {
+        "id": "clickhouse-Release v26.12.5.12-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.12.5.12-stable",
+        "published": "2026-12-23T15:41:21Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.5.12-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.11.29.11-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.29.11-stable",
+        "published": "2026-12-23T14:38:52Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.29.11-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "sentry-api@4.10.1",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@4.10.1",
+        "published": "2026-12-23T14:06:48Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%404.10.1",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "parquet-Apache Parquet 1.19.0 RC11",
+        "toolId": "parquet",
+        "toolName": "Apache Parquet",
+        "domain": "data-ai",
+        "version": "Apache Parquet 1.19.0 RC11",
+        "published": "2026-12-23T14:02:35Z",
+        "url": "https://github.com/apache/parquet-java/releases/tag/apache-parquet-1.19.0-rc11",
+        "repo": "apache/parquet-java"
+      },
+      {
+        "id": "clickhouse-Release v26.10.39.10-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.39.10-stable",
+        "published": "2026-12-23T13:39:11Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.39.10-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b45",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b45",
+        "published": "2026-12-23T13:17:46Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b45",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "dragonfly-i2.2.2",
+        "toolId": "dragonfly",
+        "toolName": "dragonfly",
+        "domain": "cache",
+        "version": "i2.2.2",
+        "published": "2026-12-23T10:44:28Z",
+        "url": "https://github.com/dragonflydb/dragonfly/releases/tag/i2.2.2",
+        "repo": "dragonflydb/dragonfly"
+      },
+      {
+        "id": "dragonfly-i1.38.6",
+        "toolId": "dragonfly",
+        "toolName": "dragonfly",
+        "domain": "cache",
+        "version": "i1.38.6",
+        "published": "2026-12-23T10:44:16Z",
+        "url": "https://github.com/dragonflydb/dragonfly/releases/tag/i1.38.6",
+        "repo": "dragonflydb/dragonfly"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b139",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b139",
+        "published": "2026-12-23T10:29:49Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b139",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "sentry-api@4.10.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@4.10.0",
+        "published": "2026-12-23T10:17:13Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%404.10.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "sentry-26.12.2",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "26.12.2",
+        "published": "2026-12-23T09:54:09Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/26.12.2",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b138",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b138",
+        "published": "2026-12-23T05:27:07Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b138",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b44",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b44",
+        "published": "2026-12-23T05:27:00Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b44",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "pulumi-v3.283.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "v3.283.0",
+        "published": "2026-12-23T03:22:51Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/v3.283.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b108",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b108",
+        "published": "2026-12-23T02:58:36Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b108",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b137",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b137",
+        "published": "2026-12-23T02:58:30Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b137",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b43",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b43",
+        "published": "2026-12-23T02:58:23Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b43",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.9.2-b2",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.9.2-b2",
+        "published": "2026-12-23T02:53:22Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.9.2-b2",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "pulumi-sdk/v3.283.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "sdk/v3.283.0",
+        "published": "2026-12-22T17:30:30Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.283.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "pulumi-pkg/v3.283.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "pkg/v3.283.0",
+        "published": "2026-12-22T17:30:30Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.283.0",
+        "repo": "pulumi/pulumi"
+      }
+    ],
+    "errors": 4
+  },
+  {
     "date": "2026-12-23",
     "count": 84,
     "signals": [
