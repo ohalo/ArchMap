@@ -292,4 +292,15 @@ export const securityProductivityTools: Tool[] = [
     license:'需确认（未获取到）', licenseRisk:'caution', maturity:{since:2020,stars:'~23k',latest:'持续更新',activity:'活跃'},
     production:'GitHub 约 23447 stars，活跃维护，被广泛用于 调试与压测 场景',
     alternatives:['k6','wrk'], url:'https://github.com/HyNetworks/hysteria', github:'HyNetworks/hysteria', lastVerified:'2026-12', health:'active' },
+
+  // ── 每日自动收录 ──────────────────────────────────────────
+  { id:'websocketd', name:'websocketd', domain:'productivity', subgroup:'调试与压测',
+    tagline:'websocketd：调试与压测领域的开源实现',
+    problems:['调试与压测场景下提供开源、可自托管的实现','在不依赖闭源服务的前提下满足该类需求','Go 技术栈可参与二次开发与定制'],
+    goodWhen:'需要自建 调试与压测、对数据驻留或成本有要求，且团队具备 Go 运维能力的中大型场景',
+    badWhen:'已有成熟托管服务且规模很小，或团队不具备该组件的运维能力时，不必自建',
+    specs:[['语言','Go'],['Stars','~17k'],['许可证','需确认（未获取到）'],['形态','开源自托管']],
+    license:'需确认（未获取到）', licenseRisk:'caution', maturity:{since:2020,stars:'~17k',latest:'持续更新',activity:'活跃'},
+    production:'GitHub 约 17461 stars，活跃维护，被广泛用于 调试与压测 场景',
+    alternatives:['k6','wrk'], url:'https://github.com/joewalnes/websocketd', github:'joewalnes/websocketd', lastVerified:'2026-12', health:'active' },
 ];

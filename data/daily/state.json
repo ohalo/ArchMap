@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-24T01:29:02.053910+00:00",
-  "reposTotal": 247,
-  "reposFetched": 243,
+  "lastRun": "2026-12-25T01:30:45.031320+00:00",
+  "reposTotal": 287,
+  "reposFetched": 282,
   "errors": [
     {
       "repo": "diningfactory/panda-vpn-pro",
@@ -13,6 +13,10 @@
     },
     {
       "repo": "imthenachoman/how-to-secure-a-linux-server",
+      "error": "releases.atom 为空"
+    },
+    {
+      "repo": "is-a-dev/register",
       "error": "releases.atom 为空"
     },
     {

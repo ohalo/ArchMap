@@ -413,6 +413,78 @@
       "date": "2026-12-24",
       "domain": "observability",
       "subgroup": "Metrics 与可视化"
+    },
+    "seldaek/monolog": {
+      "id": "monolog",
+      "date": "2026-12-25",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "bettercap/bettercap": {
+      "id": "bettercap",
+      "date": "2026-12-25",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "didi/dokit": {
+      "id": "dokit",
+      "date": "2026-12-25",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "adonisjs/core": {
+      "id": "core",
+      "date": "2026-12-25",
+      "domain": "compute",
+      "subgroup": "Web 应用框架"
+    },
+    "tencent/mmkv": {
+      "id": "mmkv",
+      "date": "2026-12-25",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "ginuerzh/gost": {
+      "id": "gost",
+      "date": "2026-12-25",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
+    },
+    "joewalnes/websocketd": {
+      "id": "websocketd",
+      "date": "2026-12-25",
+      "domain": "productivity",
+      "subgroup": "调试与压测"
+    },
+    "wtfutil/wtf": {
+      "id": "wtf",
+      "date": "2026-12-25",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "tikv/tikv": {
+      "id": "tikv",
+      "date": "2026-12-25",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "yonggekkk/cloudflare-vless-trojan": {
+      "id": "cloudflare-vless-trojan",
+      "date": "2026-12-25",
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘"
+    },
+    "winsiderss/systeminformer": {
+      "id": "systeminformer",
+      "date": "2026-12-25",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "flaresolverr/flaresolverr": {
+      "id": "flaresolverr",
+      "date": "2026-12-25",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
     }
   }
 }

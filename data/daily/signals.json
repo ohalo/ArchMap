@@ -1,5 +1,572 @@
 [
   {
+    "date": "2026-12-25",
+    "count": 56,
+    "signals": [
+      {
+        "id": "llama-cpp-b13708",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13708",
+        "published": "2026-12-25T00:54:35Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "ollama-v0.40.26",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.26",
+        "published": "2026-12-25T00:38:52Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "sentry-api@4.13.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@4.13.0",
+        "published": "2026-12-25T00:17:03Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%404.13.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "proxmoxve-2026-12-24",
+        "toolId": "proxmoxve",
+        "toolName": "ProxmoxVE",
+        "domain": "cloud",
+        "version": "2026-12-24",
+        "published": "2026-12-25T00:10:34Z",
+        "url": "https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-24",
+        "repo": "community-scripts/proxmoxve"
+      },
+      {
+        "id": "llama-cpp-b13707",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13707",
+        "published": "2026-12-24T23:26:43Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13706",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13706",
+        "published": "2026-12-24T22:41:12Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "vllm-v0.36.0",
+        "toolId": "vllm",
+        "toolName": "vLLM",
+        "domain": "data-ai",
+        "version": "v0.36.0",
+        "published": "2026-12-24T22:26:14Z",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "id": "llama-cpp-b13705",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13705",
+        "published": "2026-12-24T21:09:31Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13704",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13704",
+        "published": "2026-12-24T20:35:20Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13703",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13703",
+        "published": "2026-12-24T20:18:07Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13702",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13702",
+        "published": "2026-12-24T19:49:39Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13701",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13701",
+        "published": "2026-12-24T19:34:48Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13700",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13700",
+        "published": "2026-12-24T19:19:06Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13700",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13699",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13699",
+        "published": "2026-12-24T19:07:42Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "sentry-api@4.12.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@4.12.0",
+        "published": "2026-12-24T18:55:48Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%404.12.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b51",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b51",
+        "published": "2026-12-24T18:47:44Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b51",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "glances-Glances 5.0.1",
+        "toolId": "glances",
+        "toolName": "glances",
+        "domain": "observability",
+        "version": "Glances 5.0.1",
+        "published": "2026-12-24T18:04:04Z",
+        "url": "https://github.com/nicolargo/glances/releases/tag/v5.0.1",
+        "repo": "nicolargo/glances"
+      },
+      {
+        "id": "clickhouse-Release v26.8.75.5-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.75.5-lts",
+        "published": "2026-12-24T17:49:25Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.75.5-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.3.85.2-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.3.85.2-lts",
+        "published": "2026-12-24T16:36:17Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.85.2-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.12.6.9-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.12.6.9-stable",
+        "published": "2026-12-24T15:25:16Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.6.9-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b112",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b112",
+        "published": "2026-12-24T15:06:38Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b112",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b144",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b144",
+        "published": "2026-12-24T15:06:05Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b144",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b50",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b50",
+        "published": "2026-12-24T15:05:29Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b50",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.11.30.7-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.30.7-stable",
+        "published": "2026-12-24T14:33:31Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.30.7-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "spark-streaming-v4.0.6-rc2",
+        "toolId": "spark-streaming",
+        "toolName": "Spark Streaming",
+        "domain": "stream",
+        "version": "v4.0.6-rc2",
+        "published": "2026-12-24T14:10:14Z",
+        "url": "https://github.com/apache/spark/releases/tag/v4.0.6-rc2",
+        "repo": "apache/spark"
+      },
+      {
+        "id": "clickhouse-Release v26.10.40.7-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.40.7-stable",
+        "published": "2026-12-24T13:37:04Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.40.7-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "auto-tikv-v8.5.4-20261224-53d7d68: [release-8.5-cr-pitr] cherry-pick backup-stream issues fix PRs (#20544)",
+        "toolId": "auto-tikv",
+        "toolName": "tikv",
+        "domain": "cache",
+        "version": "v8.5.4-20261224-53d7d68: [release-8.5-cr-pitr] cherry-pick backup-stream issues ",
+        "published": "2026-12-24T13:02:54Z",
+        "url": "https://github.com/tikv/tikv/releases/tag/v8.5.4-20261224-53d7d68",
+        "repo": "tikv/tikv"
+      },
+      {
+        "id": "tidb-v8.5.4-20261224-a6537a0",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.4-20261224-a6537a0",
+        "published": "2026-12-24T12:37:25Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261224-a6537a0",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b143",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b143",
+        "published": "2026-12-24T11:56:33Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b143",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b49",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b49",
+        "published": "2026-12-24T11:21:53Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b49",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "airflow-providers-teradata/3.7.3",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-teradata/3.7.3",
+        "published": "2026-12-24T09:46:19Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-teradata%2F3.7.3",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-papermill/3.13.4",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-papermill/3.13.4",
+        "published": "2026-12-24T09:46:15Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-papermill%2F3.13.4",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-slack/9.11.2",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-slack/9.11.2",
+        "published": "2026-12-24T09:46:13Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-slack%2F9.11.2",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-ydb/2.6.2",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-ydb/2.6.2",
+        "published": "2026-12-24T09:46:11Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-ydb%2F2.6.2",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-standard/1.23.0",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-standard/1.23.0",
+        "published": "2026-12-24T09:46:08Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-standard%2F1.23.0",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-tableau/5.7.2",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-tableau/5.7.2",
+        "published": "2026-12-24T09:45:59Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-tableau%2F5.7.2",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-openai/3.0.1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-openai/3.0.1",
+        "published": "2026-12-24T09:45:45Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-openai%2F3.0.1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-smtp/3.2.3",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-smtp/3.2.3",
+        "published": "2026-12-24T09:45:36Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-smtp%2F3.2.3",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-samba/4.15.0",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-samba/4.15.0",
+        "published": "2026-12-24T09:45:31Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-samba%2F4.15.0",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "airflow-providers-snowflake/6.22.1",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers-snowflake/6.22.1",
+        "published": "2026-12-24T09:45:30Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.1",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "tidb-v8.5.8-20261224-530669a: executor: disallow GCS sources for LOAD DATA and IMPORT INTO (#75370)",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v8.5.8-20261224-530669a: executor: disallow GCS sources for LOAD DATA and IMPORT",
+        "published": "2026-12-24T09:25:24Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261224-530669a",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "tidb-v7.5.1-20261224-e817cc5",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v7.5.1-20261224-e817cc5",
+        "published": "2026-12-24T09:17:56Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v7.5.1-20261224-e817cc5",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "glances-v4.5.11",
+        "toolId": "glances",
+        "toolName": "glances",
+        "domain": "observability",
+        "version": "v4.5.11",
+        "published": "2026-12-24T09:15:28Z",
+        "url": "https://github.com/nicolargo/glances/releases/tag/v4.5.11",
+        "repo": "nicolargo/glances"
+      },
+      {
+        "id": "vllm-v0.36.0rc2",
+        "toolId": "vllm",
+        "toolName": "vLLM",
+        "domain": "data-ai",
+        "version": "v0.36.0rc2",
+        "published": "2026-12-24T09:14:36Z",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "id": "kafka-connect-3.9.3-rc2",
+        "toolId": "kafka-connect",
+        "toolName": "Kafka Connect",
+        "domain": "stream",
+        "version": "3.9.3-rc2",
+        "published": "2026-12-24T08:01:37Z",
+        "url": "https://github.com/apache/kafka/releases/tag/3.9.3-rc2",
+        "repo": "apache/kafka"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b142",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b142",
+        "published": "2026-12-24T07:31:57Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b142",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "kafka-connect-4.4.1-rc1",
+        "toolId": "kafka-connect",
+        "toolName": "Kafka Connect",
+        "domain": "stream",
+        "version": "4.4.1-rc1",
+        "published": "2026-12-24T07:27:15Z",
+        "url": "https://github.com/apache/kafka/releases/tag/4.4.1-rc1",
+        "repo": "apache/kafka"
+      },
+      {
+        "id": "auto-jackett-v0.25.267",
+        "toolId": "auto-jackett",
+        "toolName": "Jackett",
+        "domain": "traffic",
+        "version": "v0.25.267",
+        "published": "2026-12-24T06:12:10Z",
+        "url": "https://github.com/Jackett/Jackett/releases/tag/v0.25.267",
+        "repo": "jackett/jackett"
+      },
+      {
+        "id": "auto-jackett-v0.25.266",
+        "toolId": "auto-jackett",
+        "toolName": "Jackett",
+        "domain": "traffic",
+        "version": "v0.25.266",
+        "published": "2026-12-24T05:50:39Z",
+        "url": "https://github.com/Jackett/Jackett/releases/tag/v0.25.266",
+        "repo": "jackett/jackett"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b48",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b48",
+        "published": "2026-12-24T04:57:43Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b48",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b141",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b141",
+        "published": "2026-12-24T04:57:26Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b141",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "ollama-v0.40.26-rc1",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.26-rc1",
+        "published": "2026-12-24T04:00:55Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "yugabytedb-2026.2.0.0-b74",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.0.0-b74",
+        "published": "2026-12-24T03:48:33Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b74",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "auto-parse-server-9.13.0-alpha.7",
+        "toolId": "auto-parse-server",
+        "toolName": "parse-server",
+        "domain": "storage",
+        "version": "9.13.0-alpha.7",
+        "published": "2026-12-24T02:21:07Z",
+        "url": "https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.7",
+        "repo": "parse-community/parse-server"
+      },
+      {
+        "id": "ollama-v0.40.26-rc0",
+        "toolId": "ollama",
+        "toolName": "Ollama",
+        "domain": "data-ai",
+        "version": "v0.40.26-rc0",
+        "published": "2026-12-24T01:23:21Z",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+        "repo": "ollama/ollama"
+      },
+      {
+        "id": "kafka-connect-4.4.1-rc0",
+        "toolId": "kafka-connect",
+        "toolName": "Kafka Connect",
+        "domain": "stream",
+        "version": "4.4.1-rc0",
+        "published": "2026-12-24T00:55:34Z",
+        "url": "https://github.com/apache/kafka/releases/tag/4.4.1-rc0",
+        "repo": "apache/kafka"
+      }
+    ],
+    "errors": 5
+  },
+  {
     "date": "2026-12-24",
     "count": 41,
     "signals": [
