@@ -485,6 +485,78 @@
       "date": "2026-12-25",
       "domain": "cloud",
       "subgroup": "容器与编排"
+    },
+    "go-task/task": {
+      "id": "task",
+      "date": "2026-12-26",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "dgraph-io/badger": {
+      "id": "badger",
+      "date": "2026-12-26",
+      "domain": "database",
+      "subgroup": "文档与 KV"
+    },
+    "avwo/whistle": {
+      "id": "whistle",
+      "date": "2026-12-26",
+      "domain": "productivity",
+      "subgroup": "调试与压测"
+    },
+    "saltstack/salt": {
+      "id": "salt",
+      "date": "2026-12-26",
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘"
+    },
+    "owasp-amass/amass": {
+      "id": "amass",
+      "date": "2026-12-26",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
+    },
+    "theonedev/onedev": {
+      "id": "onedev",
+      "date": "2026-12-26",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "caprover/caprover": {
+      "id": "caprover",
+      "date": "2026-12-26",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "txthinking/brook": {
+      "id": "brook",
+      "date": "2026-12-26",
+      "domain": "productivity",
+      "subgroup": "调试与压测"
+    },
+    "amir20/dozzle": {
+      "id": "dozzle",
+      "date": "2026-12-26",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "elastic/logstash": {
+      "id": "logstash",
+      "date": "2026-12-26",
+      "domain": "stream",
+      "subgroup": "流处理"
+    },
+    "wanghongenpin/proxypin": {
+      "id": "proxypin",
+      "date": "2026-12-26",
+      "domain": "productivity",
+      "subgroup": "调试与压测"
+    },
+    "semaphoreui/semaphore": {
+      "id": "semaphore",
+      "date": "2026-12-26",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
     }
   }
 }
