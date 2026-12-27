@@ -1,10 +1,18 @@
 {
-  "lastRun": "2026-12-26T01:27:11.786268+00:00",
-  "reposTotal": 327,
-  "reposFetched": 281,
+  "lastRun": "2026-12-27T05:05:19.615813+00:00",
+  "reposTotal": 367,
+  "reposFetched": 286,
   "errors": [
     {
+      "repo": "0xerr0r/blocky",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "repo": "89luca89/distrobox",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "adonisjs/core",
       "error": "<urlopen error timed out>"
     },
     {
@@ -20,6 +28,10 @@
       "error": "<urlopen error timed out>"
     },
     {
+      "repo": "alibaba/sentinel",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "repo": "alibaba/tengine",
       "error": "<urlopen error timed out>"
     },
@@ -29,6 +41,14 @@
     },
     {
       "repo": "allinurl/goaccess",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "amir20/dozzle",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "repo": "anchore/grype",
       "error": "<urlopen error timed out>"
     },
     {
@@ -61,26 +81,6 @@
     },
     {
       "repo": "apache/druid",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/dubbo",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/flink",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/hadoop",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/hbase",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "apache/hudi",
       "error": "<urlopen error timed out>"
     }
   ],

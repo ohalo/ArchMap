@@ -557,6 +557,78 @@
       "date": "2026-12-26",
       "domain": "cloud",
       "subgroup": "镜像仓库与 CI/CD"
+    },
+    "rathole-org/rathole": {
+      "id": "rathole",
+      "date": "2026-12-27",
+      "domain": "traffic",
+      "subgroup": "负载均衡"
+    },
+    "safing/portmaster": {
+      "id": "portmaster",
+      "date": "2026-12-27",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
+    },
+    "googlecontainertools/jib": {
+      "id": "jib",
+      "date": "2026-12-27",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "clementtsang/bottom": {
+      "id": "bottom",
+      "date": "2026-12-27",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "oj/gobuster": {
+      "id": "gobuster",
+      "date": "2026-12-27",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
+    },
+    "unleash/unleash": {
+      "id": "unleash",
+      "date": "2026-12-27",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "dnscrypt/dnscrypt-proxy": {
+      "id": "dnscrypt-proxy",
+      "date": "2026-12-27",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
+    },
+    "rook/rook": {
+      "id": "rook",
+      "date": "2026-12-27",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "fluent/fluentd": {
+      "id": "fluentd",
+      "date": "2026-12-27",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "opencontainers/runc": {
+      "id": "runc",
+      "date": "2026-12-27",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "anchore/grype": {
+      "id": "grype",
+      "date": "2026-12-27",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "alibaba/tengine": {
+      "id": "tengine",
+      "date": "2026-12-27",
+      "domain": "traffic",
+      "subgroup": "负载均衡"
     }
   }
 }

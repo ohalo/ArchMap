@@ -1,5 +1,312 @@
 [
   {
+    "date": "2026-12-27",
+    "count": 30,
+    "signals": [
+      {
+        "id": "seaweedfs-Seaweed Block v1.2.0",
+        "toolId": "seaweedfs",
+        "toolName": "seaweedfs",
+        "domain": "database",
+        "version": "Seaweed Block v1.2.0",
+        "published": "2026-12-27T04:43:55Z",
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-block%2Fv1.2.0",
+        "repo": "seaweedfs/seaweedfs"
+      },
+      {
+        "id": "llama-cpp-b13728",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13728",
+        "published": "2026-12-27T04:21:38Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13727",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13727",
+        "published": "2026-12-27T03:41:37Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-parse-server-9.13.0-alpha.10",
+        "toolId": "auto-parse-server",
+        "toolName": "parse-server",
+        "domain": "storage",
+        "version": "9.13.0-alpha.10",
+        "published": "2026-12-27T02:55:16Z",
+        "url": "https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.10",
+        "repo": "parse-community/parse-server"
+      },
+      {
+        "id": "llama-cpp-b13726",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13726",
+        "published": "2026-12-27T01:39:03Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-oneuptime-build-number-10322",
+        "toolId": "auto-oneuptime",
+        "toolName": "oneuptime",
+        "domain": "observability",
+        "version": "build-number-10322",
+        "published": "2026-12-27T00:35:46Z",
+        "url": "https://github.com/OneUptime/oneuptime/releases/tag/build-number-10322",
+        "repo": "oneuptime/oneuptime"
+      },
+      {
+        "id": "llama-cpp-b13725",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13725",
+        "published": "2026-12-27T00:08:02Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13724",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13724",
+        "published": "2026-12-26T23:39:22Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13724",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "seaweedfs-Seaweed Block v1.2.0-rc.1",
+        "toolId": "seaweedfs",
+        "toolName": "seaweedfs",
+        "domain": "database",
+        "version": "Seaweed Block v1.2.0-rc.1",
+        "published": "2026-12-26T22:40:39Z",
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-block%2Fv1.2.0-rc.1",
+        "repo": "seaweedfs/seaweedfs"
+      },
+      {
+        "id": "hosts-Release 3.16.139",
+        "toolId": "hosts",
+        "toolName": "hosts",
+        "domain": "cloud",
+        "version": "3.16.139",
+        "published": "2026-12-26T21:05:05Z",
+        "url": "https://github.com/StevenBlack/hosts/releases/tag/3.16.139",
+        "repo": "stevenblack/hosts"
+      },
+      {
+        "id": "llama-cpp-b13723",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13723",
+        "published": "2026-12-26T18:55:49Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13722",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13722",
+        "published": "2026-12-26T17:32:42Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b284",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b284",
+        "published": "2026-12-26T16:25:58Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b284",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b283",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b283",
+        "published": "2026-12-26T15:44:04Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b283",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "thanos-v0.43.0-rc.0",
+        "toolId": "thanos",
+        "toolName": "Thanos",
+        "domain": "observability",
+        "version": "v0.43.0-rc.0",
+        "published": "2026-12-26T14:04:18Z",
+        "url": "https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0",
+        "repo": "thanos-io/thanos"
+      },
+      {
+        "id": "llama-cpp-b13721",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13721",
+        "published": "2026-12-26T10:05:56Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13720",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13720",
+        "published": "2026-12-26T08:51:51Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13720",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-jackett-v0.25.282",
+        "toolId": "auto-jackett",
+        "toolName": "Jackett",
+        "domain": "traffic",
+        "version": "v0.25.282",
+        "published": "2026-12-26T05:58:09Z",
+        "url": "https://github.com/Jackett/Jackett/releases/tag/v0.25.282",
+        "repo": "jackett/jackett"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b282",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b282",
+        "published": "2026-12-26T05:39:46Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b282",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "gin-v1.13.0",
+        "toolId": "gin",
+        "toolName": "Gin",
+        "domain": "compute",
+        "version": "v1.13.0",
+        "published": "2026-12-26T05:31:15Z",
+        "url": "https://github.com/gin-gonic/gin/releases/tag/v1.13.0",
+        "repo": "gin-gonic/gin"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b115",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b115",
+        "published": "2026-12-26T04:54:27Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b115",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b148",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b148",
+        "published": "2026-12-26T04:54:21Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b148",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b56",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b56",
+        "published": "2026-12-26T04:54:09Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b56",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "hono-@hono/aws-lambda@1.0.4",
+        "toolId": "hono",
+        "toolName": "hono",
+        "domain": "compute",
+        "version": "@hono/aws-lambda@1.0.4",
+        "published": "2026-12-26T04:12:45Z",
+        "url": "https://github.com/honojs/hono/releases/tag/%40hono%2Faws-lambda%401.0.4",
+        "repo": "honojs/hono"
+      },
+      {
+        "id": "hono-v5.0.6",
+        "toolId": "hono",
+        "toolName": "hono",
+        "domain": "compute",
+        "version": "v5.0.6",
+        "published": "2026-12-26T04:12:44Z",
+        "url": "https://github.com/honojs/hono/releases/tag/v5.0.6",
+        "repo": "honojs/hono"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b114",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b114",
+        "published": "2026-12-26T04:05:09Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b114",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b147",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b147",
+        "published": "2026-12-26T04:04:55Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b147",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b55",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b55",
+        "published": "2026-12-26T04:04:33Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b55",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b13719",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13719",
+        "published": "2026-12-26T02:19:39Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b54",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b54",
+        "published": "2026-12-25T17:45:49Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b54",
+        "repo": "yugabyte/yugabyte-db"
+      }
+    ],
+    "errors": 81
+  },
+  {
     "date": "2026-12-26",
     "count": 32,
     "signals": [
@@ -11794,183 +12101,6 @@
         "published": "2026-11-26T18:35:38Z",
         "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-04030dcdb1594d6e4ec8148ea888770f21f1cf44",
         "repo": "fluent/fluent-bit"
-      }
-    ],
-    "errors": 0
-  },
-  {
-    "date": "2026-11-26",
-    "count": 17,
-    "signals": [
-      {
-        "id": "consul-troubleshoot/v0.10.2",
-        "toolId": "consul",
-        "toolName": "HashiCorp Consul",
-        "domain": "governance",
-        "version": "troubleshoot/v0.10.2",
-        "published": "2026-11-26T15:42:11Z",
-        "url": "https://github.com/hashicorp/consul/releases/tag/troubleshoot%2Fv0.10.2",
-        "repo": "hashicorp/consul"
-      },
-      {
-        "id": "consul-envoyextensions/v0.11.2",
-        "toolId": "consul",
-        "toolName": "HashiCorp Consul",
-        "domain": "governance",
-        "version": "envoyextensions/v0.11.2",
-        "published": "2026-11-26T15:35:56Z",
-        "url": "https://github.com/hashicorp/consul/releases/tag/envoyextensions%2Fv0.11.2",
-        "repo": "hashicorp/consul"
-      },
-      {
-        "id": "consul-api/v1.35.1",
-        "toolId": "consul",
-        "toolName": "HashiCorp Consul",
-        "domain": "governance",
-        "version": "api/v1.35.1",
-        "published": "2026-11-26T15:03:13Z",
-        "url": "https://github.com/hashicorp/consul/releases/tag/api%2Fv1.35.1",
-        "repo": "hashicorp/consul"
-      },
-      {
-        "id": "nestjs-v12.6.3",
-        "toolId": "nestjs",
-        "toolName": "NestJS",
-        "domain": "compute",
-        "version": "v12.6.3",
-        "published": "2026-11-26T11:07:23Z",
-        "url": "https://github.com/nestjs/nest/releases/tag/v12.6.3",
-        "repo": "nestjs/nest"
-      },
-      {
-        "id": "nodejs-2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-        "toolId": "nodejs",
-        "toolName": "Node.js",
-        "domain": "compute",
-        "version": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-        "published": "2026-11-26T10:29:06Z",
-        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-        "repo": "nodejs/node"
-      },
-      {
-        "id": "consul-sdk/v0.19.1",
-        "toolId": "consul",
-        "toolName": "HashiCorp Consul",
-        "domain": "governance",
-        "version": "sdk/v0.19.1",
-        "published": "2026-11-26T08:54:35Z",
-        "url": "https://github.com/hashicorp/consul/releases/tag/sdk%2Fv0.19.1",
-        "repo": "hashicorp/consul"
-      },
-      {
-        "id": "consul-proto-public/v0.9.1",
-        "toolId": "consul",
-        "toolName": "HashiCorp Consul",
-        "domain": "governance",
-        "version": "proto-public/v0.9.1",
-        "published": "2026-11-26T08:54:35Z",
-        "url": "https://github.com/hashicorp/consul/releases/tag/proto-public%2Fv0.9.1",
-        "repo": "hashicorp/consul"
-      },
-      {
-        "id": "flink-release-2.3.1-rc3",
-        "toolId": "flink",
-        "toolName": "Apache Flink",
-        "domain": "stream",
-        "version": "release-2.3.1-rc3",
-        "published": "2026-11-26T07:30:05Z",
-        "url": "https://github.com/apache/flink/releases/tag/release-2.3.1-rc3",
-        "repo": "apache/flink"
-      },
-      {
-        "id": "ollama-v0.40.19-rc0",
-        "toolId": "ollama",
-        "toolName": "Ollama",
-        "domain": "data-ai",
-        "version": "v0.40.19-rc0",
-        "published": "2026-11-26T06:20:48Z",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
-        "repo": "ollama/ollama"
-      },
-      {
-        "id": "valkey-9.2.1",
-        "toolId": "valkey",
-        "toolName": "Valkey",
-        "domain": "cache",
-        "version": "9.2.1",
-        "published": "2026-11-26T06:15:51Z",
-        "url": "https://github.com/valkey-io/valkey/releases/tag/9.2.1",
-        "repo": "valkey-io/valkey"
-      },
-      {
-        "id": "velero-v1.18.5-rc.1",
-        "toolId": "velero",
-        "toolName": "Velero",
-        "domain": "storage",
-        "version": "v1.18.5-rc.1",
-        "published": "2026-11-26T06:02:06Z",
-        "url": "https://github.com/velero-io/velero/releases/tag/v1.18.5-rc.1",
-        "repo": "vmware-tanzu/velero"
-      },
-      {
-        "id": "tidb-v8.5.8-20261126-53c105c: planner: expand value-preserving virtual filters in MPP (#73827)",
-        "toolId": "tidb",
-        "toolName": "TiDB",
-        "domain": "database",
-        "version": "v8.5.8-20261126-53c105c: planner: expand value-preserving virtual filters in MPP",
-        "published": "2026-11-26T04:18:51Z",
-        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261126-53c105c",
-        "repo": "pingcap/tidb"
-      },
-      {
-        "id": "flink-release-1.20.6-rc4",
-        "toolId": "flink",
-        "toolName": "Apache Flink",
-        "domain": "stream",
-        "version": "release-1.20.6-rc4",
-        "published": "2026-11-25T23:02:25Z",
-        "url": "https://github.com/apache/flink/releases/tag/release-1.20.6-rc4",
-        "repo": "apache/flink"
-      },
-      {
-        "id": "cosign-v3.1.6",
-        "toolId": "cosign",
-        "toolName": "Cosign",
-        "domain": "security",
-        "version": "v3.1.6",
-        "published": "2026-11-25T22:06:06Z",
-        "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.6",
-        "repo": "sigstore/cosign"
-      },
-      {
-        "id": "haproxy-v3.5-dev14",
-        "toolId": "haproxy",
-        "toolName": "HAProxy",
-        "domain": "traffic",
-        "version": "v3.5-dev14",
-        "published": "2026-11-25T20:54:46Z",
-        "url": "https://github.com/haproxy/haproxy/releases/tag/v3.5-dev14",
-        "repo": "haproxy/haproxy"
-      },
-      {
-        "id": "drawio-v32.7.7",
-        "toolId": "drawio",
-        "toolName": "draw.io / diagrams.net",
-        "domain": "productivity",
-        "version": "v32.7.7",
-        "published": "2026-11-25T18:48:54Z",
-        "url": "https://github.com/jgraph/drawio/releases/tag/v32.7.7",
-        "repo": "jgraph/drawio"
-      },
-      {
-        "id": "jenkins-2.580.3",
-        "toolId": "jenkins",
-        "toolName": "Jenkins",
-        "domain": "cloud",
-        "version": "2.580.3",
-        "published": "2026-11-25T17:20:15Z",
-        "url": "https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.580.3",
-        "repo": "jenkinsci/jenkins"
       }
     ],
     "errors": 0
