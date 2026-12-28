@@ -1,5 +1,332 @@
 [
   {
+    "date": "2026-12-28",
+    "count": 32,
+    "signals": [
+      {
+        "id": "sentry-api@4.15.0",
+        "toolId": "sentry",
+        "toolName": "sentry",
+        "domain": "observability",
+        "version": "api@4.15.0",
+        "published": "2026-12-28T00:47:59Z",
+        "url": "https://github.com/getsentry/sentry/releases/tag/api%404.15.0",
+        "repo": "getsentry/sentry"
+      },
+      {
+        "id": "llama-cpp-b13737",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13737",
+        "published": "2026-12-28T00:43:25Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13737",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13736",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13736",
+        "published": "2026-12-28T00:39:35Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13736",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "proxmoxve-2026-12-27",
+        "toolId": "proxmoxve",
+        "toolName": "ProxmoxVE",
+        "domain": "cloud",
+        "version": "2026-12-27",
+        "published": "2026-12-28T00:11:54Z",
+        "url": "https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-27",
+        "repo": "community-scripts/proxmoxve"
+      },
+      {
+        "id": "auto-checkov-3.4.18",
+        "toolId": "auto-checkov",
+        "toolName": "checkov",
+        "domain": "cloud",
+        "version": "3.4.18",
+        "published": "2026-12-27T23:02:04Z",
+        "url": "https://github.com/bridgecrewio/checkov/releases/tag/3.4.18",
+        "repo": "bridgecrewio/checkov"
+      },
+      {
+        "id": "auto-parse-server-9.13.0-alpha.11",
+        "toolId": "auto-parse-server",
+        "toolName": "parse-server",
+        "domain": "storage",
+        "version": "9.13.0-alpha.11",
+        "published": "2026-12-27T22:38:58Z",
+        "url": "https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.11",
+        "repo": "parse-community/parse-server"
+      },
+      {
+        "id": "auto-pyinfra-v3.12.0",
+        "toolId": "auto-pyinfra",
+        "toolName": "pyinfra",
+        "domain": "governance",
+        "version": "v3.12.0",
+        "published": "2026-12-27T22:23:15Z",
+        "url": "https://github.com/pyinfra-dev/pyinfra/releases/tag/v3.12.0",
+        "repo": "pyinfra-dev/pyinfra"
+      },
+      {
+        "id": "fastapi-0.169.1",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.169.1",
+        "published": "2026-12-27T20:43:16Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.1",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "rocket-Rocket v0.5.5",
+        "toolId": "rocket",
+        "toolName": "Rocket",
+        "domain": "compute",
+        "version": "Rocket v0.5.5",
+        "published": "2026-12-27T18:42:39Z",
+        "url": "https://github.com/rwf2/Rocket/releases/tag/v0.5.5",
+        "repo": "rwf2/rocket"
+      },
+      {
+        "id": "llama-cpp-b13735",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13735",
+        "published": "2026-12-27T18:07:07Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13734",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13734",
+        "published": "2026-12-27T17:45:11Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b288",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b288",
+        "published": "2026-12-27T16:54:56Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b288",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b287",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b287",
+        "published": "2026-12-27T15:37:17Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b287",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b116",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b116",
+        "published": "2026-12-27T15:17:21Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b116",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b58",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b58",
+        "published": "2026-12-27T15:17:00Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b58",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b13733",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13733",
+        "published": "2026-12-27T15:01:05Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13732",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13732",
+        "published": "2026-12-27T14:39:30Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "fastapi-0.169.0",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.169.0",
+        "published": "2026-12-27T12:53:17Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "llama-cpp-b13731",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13731",
+        "published": "2026-12-27T12:30:24Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13730",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13730",
+        "published": "2026-12-27T11:33:35Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13730",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "clickhouse-Release v26.8.78.4-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.78.4-lts",
+        "published": "2026-12-27T08:23:52Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.78.4-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.12.9.19-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.12.9.19-stable",
+        "published": "2026-12-27T07:18:02Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.9.19-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "llama-cpp-b13729",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13729",
+        "published": "2026-12-27T06:18:44Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-jackett-v0.25.295",
+        "toolId": "auto-jackett",
+        "toolName": "Jackett",
+        "domain": "traffic",
+        "version": "v0.25.295",
+        "published": "2026-12-27T06:03:00Z",
+        "url": "https://github.com/Jackett/Jackett/releases/tag/v0.25.295",
+        "repo": "jackett/jackett"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b286",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b286",
+        "published": "2026-12-27T06:01:19Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b286",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b285",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b285",
+        "published": "2026-12-27T04:28:50Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b285",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "proxmoxve-2026-12-26",
+        "toolId": "proxmoxve",
+        "toolName": "ProxmoxVE",
+        "domain": "cloud",
+        "version": "2026-12-26",
+        "published": "2026-12-27T00:11:29Z",
+        "url": "https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-26",
+        "repo": "community-scripts/proxmoxve"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b57",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b57",
+        "published": "2026-12-26T15:46:59Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b57",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "clickhouse-Release v26.8.77.10-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.77.10-lts",
+        "published": "2026-12-26T09:46:13Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.77.10-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.12.8.12-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.12.8.12-stable",
+        "published": "2026-12-26T08:43:04Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.8.12-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "clickhouse-Release v26.11.32.9-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.32.9-stable",
+        "published": "2026-12-26T07:52:13Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.32.9-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "kafka-connect-3.9.3-rc3",
+        "toolId": "kafka-connect",
+        "toolName": "Kafka Connect",
+        "domain": "stream",
+        "version": "3.9.3-rc3",
+        "published": "2026-12-25T08:04:41Z",
+        "url": "https://github.com/apache/kafka/releases/tag/3.9.3-rc3",
+        "repo": "apache/kafka"
+      }
+    ],
+    "errors": 12
+  },
+  {
     "date": "2026-12-27",
     "count": 30,
     "signals": [
@@ -11924,183 +12251,6 @@
         "published": "2026-11-27T16:23:02Z",
         "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.5",
         "repo": "grafana/loki"
-      }
-    ],
-    "errors": 0
-  },
-  {
-    "date": "2026-11-27",
-    "count": 17,
-    "signals": [
-      {
-        "id": "nats-Release v2.14.11-RC.1",
-        "toolId": "nats",
-        "toolName": "NATS",
-        "domain": "stream",
-        "version": "v2.14.11-RC.1",
-        "published": "2026-11-27T15:16:52Z",
-        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.14.11-RC.1",
-        "repo": "nats-io/nats-server"
-      },
-      {
-        "id": "loki-v3.7.11",
-        "toolId": "loki",
-        "toolName": "Grafana Loki",
-        "domain": "observability",
-        "version": "v3.7.11",
-        "published": "2026-11-27T15:07:01Z",
-        "url": "https://github.com/grafana/loki/releases/tag/v3.7.11",
-        "repo": "grafana/loki"
-      },
-      {
-        "id": "loki-v3.6.23",
-        "toolId": "loki",
-        "toolName": "Grafana Loki",
-        "domain": "observability",
-        "version": "v3.6.23",
-        "published": "2026-11-27T15:03:53Z",
-        "url": "https://github.com/grafana/loki/releases/tag/v3.6.23",
-        "repo": "grafana/loki"
-      },
-      {
-        "id": "nats-Release v2.15.4-RC.1",
-        "toolId": "nats",
-        "toolName": "NATS",
-        "domain": "stream",
-        "version": "v2.15.4-RC.1",
-        "published": "2026-11-27T14:23:07Z",
-        "url": "https://github.com/nats-io/nats-server/releases/tag/v2.15.4-RC.1",
-        "repo": "nats-io/nats-server"
-      },
-      {
-        "id": "grafana-@grafana/plugin-compat@0.13.0",
-        "toolId": "grafana",
-        "toolName": "Grafana",
-        "domain": "observability",
-        "version": "@grafana/plugin-compat@0.13.0",
-        "published": "2026-11-27T14:10:30Z",
-        "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.0",
-        "repo": "grafana/grafana"
-      },
-      {
-        "id": "mermaid-@mermaid-js/tiny@12.4.0",
-        "toolId": "mermaid",
-        "toolName": "Mermaid",
-        "domain": "productivity",
-        "version": "@mermaid-js/tiny@12.4.0",
-        "published": "2026-11-27T13:50:12Z",
-        "url": "https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js%2Ftiny%4012.4.0",
-        "repo": "mermaid-js/mermaid"
-      },
-      {
-        "id": "mermaid-mermaid@12.4.0",
-        "toolId": "mermaid",
-        "toolName": "Mermaid",
-        "domain": "productivity",
-        "version": "mermaid@12.4.0",
-        "published": "2026-11-27T13:50:10Z",
-        "url": "https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.0",
-        "repo": "mermaid-js/mermaid"
-      },
-      {
-        "id": "tidb-v8.5.8-20261127-5638a38: planner: push virtual TEXT filters down on common-handle scans (#73887)",
-        "toolId": "tidb",
-        "toolName": "TiDB",
-        "domain": "database",
-        "version": "v8.5.8-20261127-5638a38: planner: push virtual TEXT filters down on common-handl",
-        "published": "2026-11-27T12:21:41Z",
-        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.8-20261127-5638a38",
-        "repo": "pingcap/tidb"
-      },
-      {
-        "id": "cassandra-6.0-alpha3-tentative",
-        "toolId": "cassandra",
-        "toolName": "Apache Cassandra",
-        "domain": "database",
-        "version": "6.0-alpha3-tentative",
-        "published": "2026-11-27T11:11:16Z",
-        "url": "https://github.com/apache/cassandra/releases/tag/6.0-alpha3-tentative",
-        "repo": "apache/cassandra"
-      },
-      {
-        "id": "cassandra-5.0.10-tentative",
-        "toolId": "cassandra",
-        "toolName": "Apache Cassandra",
-        "domain": "database",
-        "version": "5.0.10-tentative",
-        "published": "2026-11-27T10:57:43Z",
-        "url": "https://github.com/apache/cassandra/releases/tag/5.0.10-tentative",
-        "repo": "apache/cassandra"
-      },
-      {
-        "id": "milvus-pkg/v3.0.7",
-        "toolId": "milvus",
-        "toolName": "Milvus",
-        "domain": "database",
-        "version": "pkg/v3.0.7",
-        "published": "2026-11-27T10:36:13Z",
-        "url": "https://github.com/milvus-io/milvus/releases/tag/pkg%2Fv3.0.7",
-        "repo": "milvus-io/milvus"
-      },
-      {
-        "id": "cassandra-4.1.13-tentative",
-        "toolId": "cassandra",
-        "toolName": "Apache Cassandra",
-        "domain": "database",
-        "version": "4.1.13-tentative",
-        "published": "2026-11-27T09:23:27Z",
-        "url": "https://github.com/apache/cassandra/releases/tag/4.1.13-tentative",
-        "repo": "apache/cassandra"
-      },
-      {
-        "id": "cassandra-4.0.22-tentative",
-        "toolId": "cassandra",
-        "toolName": "Apache Cassandra",
-        "domain": "database",
-        "version": "4.0.22-tentative",
-        "published": "2026-11-27T08:45:55Z",
-        "url": "https://github.com/apache/cassandra/releases/tag/4.0.22-tentative",
-        "repo": "apache/cassandra"
-      },
-      {
-        "id": "nacos-3.3.1(Nov 27th, 2026)",
-        "toolId": "nacos",
-        "toolName": "Nacos",
-        "domain": "governance",
-        "version": "3.3.1(Nov 27th, 2026)",
-        "published": "2026-11-27T08:06:20Z",
-        "url": "https://github.com/alibaba/nacos/releases/tag/3.3.1",
-        "repo": "alibaba/nacos"
-      },
-      {
-        "id": "tidb-v26.3.27",
-        "toolId": "tidb",
-        "toolName": "TiDB",
-        "domain": "database",
-        "version": "v26.3.27",
-        "published": "2026-11-27T06:10:06Z",
-        "url": "https://github.com/pingcap/tidb/releases/tag/v26.3.27",
-        "repo": "pingcap/tidb"
-      },
-      {
-        "id": "tidb-v8.5.4-20261127-d31481e",
-        "toolId": "tidb",
-        "toolName": "TiDB",
-        "domain": "database",
-        "version": "v8.5.4-20261127-d31481e",
-        "published": "2026-11-27T02:53:28Z",
-        "url": "https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261127-d31481e",
-        "repo": "pingcap/tidb"
-      },
-      {
-        "id": "fluentbit-Experimental browser SDK 04030dcdb1594d6e4ec8148ea888770f21f1cf44",
-        "toolId": "fluentbit",
-        "toolName": "Fluent Bit",
-        "domain": "observability",
-        "version": "Experimental browser SDK 04030dcdb1594d6e4ec8148ea888770f21f1cf44",
-        "published": "2026-11-26T18:35:38Z",
-        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-04030dcdb1594d6e4ec8148ea888770f21f1cf44",
-        "repo": "fluent/fluent-bit"
       }
     ],
     "errors": 0
