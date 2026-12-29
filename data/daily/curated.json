@@ -701,6 +701,78 @@
       "date": "2026-12-28",
       "domain": "observability",
       "subgroup": "Metrics 与可视化"
+    },
+    "siderolabs/talos": {
+      "id": "talos",
+      "date": "2026-12-29",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "grafana/pyroscope": {
+      "id": "pyroscope",
+      "date": "2026-12-29",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "eclipse-mosquitto/mosquitto": {
+      "id": "mosquitto",
+      "date": "2026-12-29",
+      "domain": "stream",
+      "subgroup": "消息队列"
+    },
+    "pymumu/smartdns": {
+      "id": "smartdns",
+      "date": "2026-12-29",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
+    },
+    "smartdns/smartdns": {
+      "id": "smartdns",
+      "date": "2026-12-29",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
+    },
+    "debug-js/debug": {
+      "id": "debug",
+      "date": "2026-12-29",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "frappe/frappe": {
+      "id": "frappe",
+      "date": "2026-12-29",
+      "domain": "compute",
+      "subgroup": "Web 应用框架"
+    },
+    "dtm-labs/dtm": {
+      "id": "dtm",
+      "date": "2026-12-29",
+      "domain": "data-ai",
+      "subgroup": "调度与编排"
+    },
+    "tyktechnologies/tyk": {
+      "id": "tyk",
+      "date": "2026-12-29",
+      "domain": "traffic",
+      "subgroup": "API 网关"
+    },
+    "tstack/lnav": {
+      "id": "lnav",
+      "date": "2026-12-29",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "cdnjs/cdnjs": {
+      "id": "cdnjs",
+      "date": "2026-12-29",
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘"
+    },
+    "technitiumsoftware/dnsserver": {
+      "id": "dnsserver",
+      "date": "2026-12-29",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度"
     }
   }
 }

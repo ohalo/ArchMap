@@ -1,224 +1,34 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T09:40:35+08:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T10:08:25+08:00",
   "minimumRequired": 3,
   "admittedCount": 12,
   "meetsMinimum": true,
   "admitted": [
     {
-      "name": "openreplay",
-      "repo": "openreplay/openreplay",
-      "url": "https://github.com/openreplay/openreplay",
-      "id": "openreplay",
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "tags": [
-        "可观测性"
-      ],
-      "reason": "主题关键词命中 observability → 归入 observability / Metrics 与可视化",
-      "evidence": {
-        "http": 200,
-        "stars": 13334,
-        "keywordHits": [
-          "observability"
-        ]
-      }
-    },
-    {
-      "name": "CocoaLumberjack",
-      "repo": "CocoaLumberjack/CocoaLumberjack",
-      "url": "https://github.com/CocoaLumberjack/CocoaLumberjack",
-      "id": "cocoalumberjack",
-      "domain": "observability",
-      "subgroup": "Logging",
-      "tags": [
-        "日志"
-      ],
-      "reason": "主题关键词命中 logging → 归入 observability / Logging",
-      "evidence": {
-        "http": 200,
-        "stars": 13334,
-        "keywordHits": [
-          "logging"
-        ]
-      }
-    },
-    {
-      "name": "mongoose",
-      "repo": "cesanta/mongoose",
-      "url": "https://github.com/cesanta/mongoose",
-      "id": "mongoose",
-      "domain": "stream",
-      "subgroup": "消息队列",
-      "tags": [
-        "流处理"
-      ],
-      "reason": "主题关键词命中 mqtt → 归入 stream / 消息队列",
-      "evidence": {
-        "http": 200,
-        "stars": 13194,
-        "keywordHits": [
-          "mqtt"
-        ]
-      }
-    },
-    {
-      "name": "MyIP",
-      "repo": "jason5ng32/MyIP",
-      "url": "https://github.com/jason5ng32/MyIP",
-      "id": "myip",
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "tags": [
-        "反向代理"
-      ],
-      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
-      "evidence": {
-        "http": 200,
-        "stars": 12631,
-        "keywordHits": [
-          "dns"
-        ]
-      }
-    },
-    {
-      "name": "playframework",
-      "repo": "playframework/playframework",
-      "url": "https://github.com/playframework/playframework",
-      "id": "playframework",
-      "domain": "compute",
-      "subgroup": "Web 应用框架",
-      "tags": [
-        "Web服务器"
-      ],
-      "reason": "主题关键词命中 web framework → 归入 compute / Web 应用框架",
-      "evidence": {
-        "http": 200,
-        "stars": 12625,
-        "keywordHits": [
-          "web framework"
-        ]
-      }
-    },
-    {
-      "name": "sliver",
-      "repo": "BishopFox/sliver",
-      "url": "https://github.com/BishopFox/sliver",
-      "id": "sliver",
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "tags": [
-        "反向代理"
-      ],
-      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
-      "evidence": {
-        "http": 200,
-        "stars": 12604,
-        "keywordHits": [
-          "dns"
-        ]
-      }
-    },
-    {
-      "name": "zerolog",
-      "repo": "rs/zerolog",
-      "url": "https://github.com/rs/zerolog",
-      "id": "zerolog",
-      "domain": "observability",
-      "subgroup": "Logging",
-      "tags": [
-        "日志"
-      ],
-      "reason": "主题关键词命中 logging → 归入 observability / Logging",
-      "evidence": {
-        "http": 200,
-        "stars": 12550,
-        "keywordHits": [
-          "logging"
-        ]
-      }
-    },
-    {
-      "name": "register",
-      "repo": "is-a-dev/register",
-      "url": "https://github.com/is-a-dev/register",
-      "id": "register",
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "tags": [
-        "反向代理"
-      ],
-      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
-      "evidence": {
-        "http": 200,
-        "stars": 12220,
-        "keywordHits": [
-          "dns"
-        ]
-      }
-    },
-    {
-      "name": "earthly",
-      "repo": "earthly/earthly",
-      "url": "https://github.com/earthly/earthly",
-      "id": "earthly",
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "tags": [
-        "CI/CD"
-      ],
-      "reason": "主题关键词命中 ci, cd → 归入 cloud / 镜像仓库与 CI/CD",
-      "evidence": {
-        "http": 200,
-        "stars": 12054,
-        "keywordHits": [
-          "ci",
-          "cd"
-        ]
-      }
-    },
-    {
-      "name": "docker-pi-hole",
-      "repo": "pi-hole/docker-pi-hole",
-      "url": "https://github.com/pi-hole/docker-pi-hole",
-      "id": "docker-pi-hole",
+      "name": "talos",
+      "repo": "siderolabs/talos",
+      "url": "https://github.com/siderolabs/talos",
+      "id": "talos",
       "domain": "cloud",
       "subgroup": "容器与编排",
       "tags": [
         "CI/CD"
       ],
-      "reason": "主题关键词命中 container, docker → 归入 cloud / 容器与编排",
+      "reason": "主题关键词命中 kubernetes → 归入 cloud / 容器与编排",
       "evidence": {
         "http": 200,
-        "stars": 11880,
+        "stars": 11775,
         "keywordHits": [
-          "container",
-          "docker"
+          "kubernetes"
         ]
       }
     },
     {
-      "name": "osv-scanner",
-      "repo": "google/osv-scanner",
-      "url": "https://github.com/google/osv-scanner",
-      "id": "osv-scanner",
-      "domain": "security",
-      "subgroup": "供应链安全与扫描",
-      "tags": [],
-      "reason": "主题关键词命中 vulnerability → 归入 security / 供应链安全与扫描",
-      "evidence": {
-        "http": 200,
-        "stars": 11873,
-        "keywordHits": [
-          "vulnerability"
-        ]
-      }
-    },
-    {
-      "name": "sigma",
-      "repo": "SigmaHQ/sigma",
-      "url": "https://github.com/SigmaHQ/sigma",
-      "id": "sigma",
+      "name": "pyroscope",
+      "repo": "grafana/pyroscope",
+      "url": "https://github.com/grafana/pyroscope",
+      "id": "pyroscope",
       "domain": "observability",
       "subgroup": "Metrics 与可视化",
       "tags": [
@@ -227,9 +37,199 @@
       "reason": "主题关键词命中 monitoring → 归入 observability / Metrics 与可视化",
       "evidence": {
         "http": 200,
-        "stars": 11811,
+        "stars": 11774,
         "keywordHits": [
           "monitoring"
+        ]
+      }
+    },
+    {
+      "name": "mosquitto",
+      "repo": "eclipse-mosquitto/mosquitto",
+      "url": "https://github.com/eclipse-mosquitto/mosquitto",
+      "id": "mosquitto",
+      "domain": "stream",
+      "subgroup": "消息队列",
+      "tags": [
+        "流处理"
+      ],
+      "reason": "主题关键词命中 mqtt → 归入 stream / 消息队列",
+      "evidence": {
+        "http": 200,
+        "stars": 11600,
+        "keywordHits": [
+          "mqtt"
+        ]
+      }
+    },
+    {
+      "name": "smartdns",
+      "repo": "pymumu/smartdns",
+      "url": "https://github.com/pymumu/smartdns",
+      "id": "smartdns",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度",
+      "tags": [
+        "反向代理"
+      ],
+      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
+      "evidence": {
+        "http": 200,
+        "stars": 11552,
+        "keywordHits": [
+          "dns"
+        ]
+      }
+    },
+    {
+      "name": "smartdns",
+      "repo": "smartdns/smartdns",
+      "url": "https://github.com/smartdns/smartdns",
+      "id": "smartdns",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度",
+      "tags": [
+        "反向代理"
+      ],
+      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
+      "evidence": {
+        "http": 200,
+        "stars": 11551,
+        "keywordHits": [
+          "dns"
+        ]
+      }
+    },
+    {
+      "name": "debug",
+      "repo": "debug-js/debug",
+      "url": "https://github.com/debug-js/debug",
+      "id": "debug",
+      "domain": "observability",
+      "subgroup": "Logging",
+      "tags": [
+        "日志"
+      ],
+      "reason": "主题关键词命中 logging → 归入 observability / Logging",
+      "evidence": {
+        "http": 200,
+        "stars": 11468,
+        "keywordHits": [
+          "logging"
+        ]
+      }
+    },
+    {
+      "name": "frappe",
+      "repo": "frappe/frappe",
+      "url": "https://github.com/frappe/frappe",
+      "id": "frappe",
+      "domain": "compute",
+      "subgroup": "Web 应用框架",
+      "tags": [
+        "Web服务器"
+      ],
+      "reason": "主题关键词命中 web framework → 归入 compute / Web 应用框架",
+      "evidence": {
+        "http": 200,
+        "stars": 11297,
+        "keywordHits": [
+          "web framework"
+        ]
+      }
+    },
+    {
+      "name": "dtm",
+      "repo": "dtm-labs/dtm",
+      "url": "https://github.com/dtm-labs/dtm",
+      "id": "dtm",
+      "domain": "data-ai",
+      "subgroup": "调度与编排",
+      "tags": [
+        "任务调度"
+      ],
+      "reason": "主题关键词命中 workflow → 归入 data-ai / 调度与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 10928,
+        "keywordHits": [
+          "workflow"
+        ]
+      }
+    },
+    {
+      "name": "tyk",
+      "repo": "TykTechnologies/tyk",
+      "url": "https://github.com/TykTechnologies/tyk",
+      "id": "tyk",
+      "domain": "traffic",
+      "subgroup": "API 网关",
+      "tags": [
+        "反向代理"
+      ],
+      "reason": "主题关键词命中 gateway → 归入 traffic / API 网关",
+      "evidence": {
+        "http": 200,
+        "stars": 10916,
+        "keywordHits": [
+          "gateway"
+        ]
+      }
+    },
+    {
+      "name": "lnav",
+      "repo": "tstack/lnav",
+      "url": "https://github.com/tstack/lnav",
+      "id": "lnav",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "tags": [
+        "可观测性"
+      ],
+      "reason": "主题关键词命中 visualization → 归入 observability / Metrics 与可视化",
+      "evidence": {
+        "http": 200,
+        "stars": 10869,
+        "keywordHits": [
+          "visualization"
+        ]
+      }
+    },
+    {
+      "name": "cdnjs",
+      "repo": "cdnjs/cdnjs",
+      "url": "https://github.com/cdnjs/cdnjs",
+      "id": "cdnjs",
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘",
+      "tags": [
+        "反向代理"
+      ],
+      "reason": "主题关键词命中 cdn → 归入 traffic / CDN 与边缘",
+      "evidence": {
+        "http": 200,
+        "stars": 10738,
+        "keywordHits": [
+          "cdn"
+        ]
+      }
+    },
+    {
+      "name": "DnsServer",
+      "repo": "TechnitiumSoftware/DnsServer",
+      "url": "https://github.com/TechnitiumSoftware/DnsServer",
+      "id": "dnsserver",
+      "domain": "traffic",
+      "subgroup": "DNS 与流量调度",
+      "tags": [
+        "反向代理"
+      ],
+      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
+      "evidence": {
+        "http": 200,
+        "stars": 10686,
+        "keywordHits": [
+          "dns"
         ]
       }
     }
@@ -854,11 +854,26 @@
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "openreplay/openreplay",
+      "name": "openreplay",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "CocoaLumberjack/CocoaLumberjack",
+      "name": "CocoaLumberjack",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
       "repo": "89luca89/distrobox",
       "name": "distrobox",
       "reason": "verify 失败：主题关键词未命中任何已有分组",
       "http": 200,
       "stars": 13202
+    },
+    {
+      "repo": "cesanta/mongoose",
+      "name": "mongoose",
+      "reason": "已在目录或已收录（幂等跳过）"
     },
     {
       "repo": "aws/aws-cdk",
@@ -873,6 +888,26 @@
       "reason": "verify 失败：主题关键词未命中任何已有分组",
       "http": 200,
       "stars": 12664
+    },
+    {
+      "repo": "jason5ng32/MyIP",
+      "name": "MyIP",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "playframework/playframework",
+      "name": "playframework",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "BishopFox/sliver",
+      "name": "sliver",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "rs/zerolog",
+      "name": "zerolog",
+      "reason": "已在目录或已收录（幂等跳过）"
     },
     {
       "repo": "jetify-com/devbox",
@@ -894,6 +929,31 @@
       "reason": "verify 失败：主题关键词未命中任何已有分组",
       "http": 200,
       "stars": 12331
+    },
+    {
+      "repo": "is-a-dev/register",
+      "name": "register",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "earthly/earthly",
+      "name": "earthly",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "pi-hole/docker-pi-hole",
+      "name": "docker-pi-hole",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "google/osv-scanner",
+      "name": "osv-scanner",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "SigmaHQ/sigma",
+      "name": "sigma",
+      "reason": "已在目录或已收录（幂等跳过）"
     },
     {
       "repo": "johnkerl/miller",
@@ -974,18 +1034,172 @@
       "stars": 7355
     },
     {
+      "repo": "RediSearch/RediSearch",
+      "name": "RediSearch",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "lucaong/minisearch",
+      "name": "minisearch",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "pyinfra-dev/pyinfra",
+      "name": "pyinfra",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "inngest/inngest",
+      "name": "inngest",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "vcaesar/riot",
+      "name": "riot",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "twisted/twisted",
+      "name": "twisted",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "goss-org/goss",
+      "name": "goss",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
       "repo": "commixproject/commix",
       "name": "commix",
-      "reason": "verify 失败：主题关键词未命中任何已有分组",
-      "http": 200,
-      "stars": 5953
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "danielgerlag/workflow-core",
+      "name": "workflow-core",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "itsgoingd/clockwork",
+      "name": "clockwork",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "JanusGraph/janusgraph",
+      "name": "janusgraph",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "easegress-io/easegress",
+      "name": "easegress",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "OWASP/Nettacker",
+      "name": "Nettacker",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
     },
     {
       "repo": "vikejs/vike",
       "name": "vike",
-      "reason": "verify 失败：主题关键词未命中任何已有分组",
-      "http": 200,
-      "stars": 5844
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "kgateway-dev/kgateway",
+      "name": "kgateway",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "snailyp/gemini-balance",
+      "name": "gemini-balance",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "pgdogdev/pgdog",
+      "name": "pgdog",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "cubefs/cubefs",
+      "name": "cubefs",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "devtron-labs/devtron",
+      "name": "devtron",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "treeverse/lakeFS",
+      "name": "lakeFS",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "frangoteam/FUXA",
+      "name": "FUXA",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "asyncapi/spec",
+      "name": "spec",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "CodeGenieApp/serverless-express",
+      "name": "serverless-express",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "taubyte/tau",
+      "name": "tau",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "nginx/kubernetes-ingress",
+      "name": "kubernetes-ingress",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "diggerhq/digger",
+      "name": "digger",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "XPoet/picx",
+      "name": "picx",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
+    },
+    {
+      "repo": "deuxfleurs-org/garage",
+      "name": "garage",
+      "reason": "verify 失败：HTTP 0",
+      "http": 0
     },
     {
       "repo": "soruly/trace.moe",
@@ -1032,45 +1246,15 @@
     {
       "repo": "restatedev/restate",
       "name": "restate",
-      "reason": "verify 失败：主题关键词未命中任何已有分组",
-      "http": 200,
-      "stars": 4887
-    },
-    {
-      "repo": "dgiot/dgiot",
-      "name": "dgiot",
-      "reason": "verify 失败：HTTP 0",
-      "http": 0
-    },
-    {
-      "repo": "tidwall/buntdb",
-      "name": "buntdb",
-      "reason": "verify 失败：HTTP 0",
-      "http": 0
-    },
-    {
-      "repo": "infiniflow/infinity",
-      "name": "infinity",
-      "reason": "verify 失败：HTTP 0",
-      "http": 0
-    },
-    {
-      "repo": "werf/werf",
-      "name": "werf",
       "reason": "verify 失败：HTTP 0",
       "http": 0
     },
     {
       "repo": "ergo-services/ergo",
       "name": "ergo",
-      "reason": "verify 失败：HTTP 0",
-      "http": 0
-    },
-    {
-      "repo": "NewFuture/DDNS",
-      "name": "DDNS",
-      "reason": "verify 失败：HTTP 0",
-      "http": 0
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 4717
     },
     {
       "repo": "typestack/routing-controllers",
@@ -1087,108 +1271,33 @@
       "stars": 4375
     },
     {
+      "repo": "Armur-Ai/Pentest-Swarm-AI",
+      "name": "Pentest-Swarm-AI",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 3877
+    },
+    {
+      "repo": "vulnersCom/nmap-vulners",
+      "name": "nmap-vulners",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 3544
+    },
+    {
+      "repo": "rust-cli/config-rs",
+      "name": "config-rs",
+      "reason": "verify 失败：主题关键词未命中任何已有分组",
+      "http": 200,
+      "stars": 3234
+    },
+    {
       "repo": "grantjenks/python-diskcache",
       "name": "python-diskcache",
       "reason": "已在目录或已收录（幂等跳过）"
     }
   ],
   "deferred": [
-    {
-      "repo": "siderolabs/talos",
-      "name": "talos",
-      "stars": 11775,
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "grafana/pyroscope",
-      "name": "pyroscope",
-      "stars": 11774,
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "eclipse-mosquitto/mosquitto",
-      "name": "mosquitto",
-      "stars": 11600,
-      "domain": "stream",
-      "subgroup": "消息队列",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "pymumu/smartdns",
-      "name": "smartdns",
-      "stars": 11552,
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "smartdns/smartdns",
-      "name": "smartdns",
-      "stars": 11551,
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "debug-js/debug",
-      "name": "debug",
-      "stars": 11468,
-      "domain": "observability",
-      "subgroup": "Logging",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "frappe/frappe",
-      "name": "frappe",
-      "stars": 11297,
-      "domain": "compute",
-      "subgroup": "Web 应用框架",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "dtm-labs/dtm",
-      "name": "dtm",
-      "stars": 10928,
-      "domain": "data-ai",
-      "subgroup": "调度与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "TykTechnologies/tyk",
-      "name": "tyk",
-      "stars": 10916,
-      "domain": "traffic",
-      "subgroup": "API 网关",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "tstack/lnav",
-      "name": "lnav",
-      "stars": 10869,
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "cdnjs/cdnjs",
-      "name": "cdnjs",
-      "stars": 10738,
-      "domain": "traffic",
-      "subgroup": "CDN 与边缘",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "TechnitiumSoftware/DnsServer",
-      "name": "DnsServer",
-      "stars": 10686,
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
     {
       "repo": "FalkorDB/FalkorDB",
       "name": "FalkorDB",
@@ -1598,150 +1707,6 @@
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
-      "repo": "RediSearch/RediSearch",
-      "name": "RediSearch",
-      "stars": 6258,
-      "domain": "database",
-      "subgroup": "向量数据库",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "lucaong/minisearch",
-      "name": "minisearch",
-      "stars": 6253,
-      "domain": "database",
-      "subgroup": "文档与 KV",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "pyinfra-dev/pyinfra",
-      "name": "pyinfra",
-      "stars": 6185,
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "inngest/inngest",
-      "name": "inngest",
-      "stars": 6160,
-      "domain": "data-ai",
-      "subgroup": "调度与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "vcaesar/riot",
-      "name": "riot",
-      "stars": 6076,
-      "domain": "database",
-      "subgroup": "向量数据库",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "twisted/twisted",
-      "name": "twisted",
-      "stars": 6022,
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "goss-org/goss",
-      "name": "goss",
-      "stars": 6021,
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "danielgerlag/workflow-core",
-      "name": "workflow-core",
-      "stars": 5944,
-      "domain": "data-ai",
-      "subgroup": "调度与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "itsgoingd/clockwork",
-      "name": "clockwork",
-      "stars": 5938,
-      "domain": "observability",
-      "subgroup": "Logging",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "JanusGraph/janusgraph",
-      "name": "janusgraph",
-      "stars": 5877,
-      "domain": "database",
-      "subgroup": "文档与 KV",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "easegress-io/easegress",
-      "name": "easegress",
-      "stars": 5867,
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "OWASP/Nettacker",
-      "name": "Nettacker",
-      "stars": 5848,
-      "domain": "security",
-      "subgroup": "供应链安全与扫描",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "kgateway-dev/kgateway",
-      "name": "kgateway",
-      "stars": 5809,
-      "domain": "traffic",
-      "subgroup": "API 网关",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "snailyp/gemini-balance",
-      "name": "gemini-balance",
-      "stars": 5753,
-      "domain": "productivity",
-      "subgroup": "调试与压测",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "pgdogdev/pgdog",
-      "name": "pgdog",
-      "stars": 5726,
-      "domain": "traffic",
-      "subgroup": "负载均衡",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "cubefs/cubefs",
-      "name": "cubefs",
-      "stars": 5712,
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "devtron-labs/devtron",
-      "name": "devtron",
-      "stars": 5660,
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "treeverse/lakeFS",
-      "name": "lakeFS",
-      "stars": 5629,
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
       "repo": "fluxcd/flagger",
       "name": "flagger",
       "stars": 5454,
@@ -1750,67 +1715,43 @@
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
-      "repo": "frangoteam/FUXA",
-      "name": "FUXA",
-      "stars": 5436,
-      "domain": "observability",
-      "subgroup": "Metrics 与可视化",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "asyncapi/spec",
-      "name": "spec",
-      "stars": 5368,
+      "repo": "dgiot/dgiot",
+      "name": "dgiot",
+      "stars": 4882,
       "domain": "stream",
       "subgroup": "消息队列",
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
-      "repo": "CodeGenieApp/serverless-express",
-      "name": "serverless-express",
-      "stars": 5251,
-      "domain": "traffic",
-      "subgroup": "API 网关",
+      "repo": "tidwall/buntdb",
+      "name": "buntdb",
+      "stars": 4881,
+      "domain": "database",
+      "subgroup": "文档与 KV",
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
-      "repo": "taubyte/tau",
-      "name": "tau",
-      "stars": 5192,
-      "domain": "traffic",
-      "subgroup": "CDN 与边缘",
+      "repo": "infiniflow/infinity",
+      "name": "infinity",
+      "stars": 4808,
+      "domain": "database",
+      "subgroup": "向量数据库",
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
-      "repo": "nginx/kubernetes-ingress",
-      "name": "kubernetes-ingress",
-      "stars": 5131,
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "diggerhq/digger",
-      "name": "digger",
-      "stars": 5126,
+      "repo": "werf/werf",
+      "name": "werf",
+      "stars": 4739,
       "domain": "cloud",
       "subgroup": "镜像仓库与 CI/CD",
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
-      "repo": "XPoet/picx",
-      "name": "picx",
-      "stars": 5095,
+      "repo": "NewFuture/DDNS",
+      "name": "DDNS",
+      "stars": 4697,
       "domain": "traffic",
       "subgroup": "CDN 与边缘",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "deuxfleurs-org/garage",
-      "name": "garage",
-      "stars": 5092,
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
@@ -1910,6 +1851,14 @@
       "reason": "verify 通过，但超单日上限 12，顺延后续"
     },
     {
+      "repo": "titon/moon",
+      "name": "moon",
+      "stars": 4250,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
       "repo": "moonrepo/moon",
       "name": "moon",
       "stars": 4245,
@@ -1924,9 +1873,297 @@
       "domain": "traffic",
       "subgroup": "CDN 与边缘",
       "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "google/go-containerregistry",
+      "name": "go-containerregistry",
+      "stars": 4202,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "zu1k/nali",
+      "name": "nali",
+      "stars": 4109,
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "evyatarmeged/Raccoon",
+      "name": "Raccoon",
+      "stars": 4094,
+      "domain": "security",
+      "subgroup": "供应链安全与扫描",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "apache/dubbo-admin",
+      "name": "dubbo-admin",
+      "stars": 4050,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "DNSControl/dnscontrol",
+      "name": "dnscontrol",
+      "stars": 4045,
+      "domain": "cloud",
+      "subgroup": "IaC 与配置管理",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "kumahq/kuma",
+      "name": "kuma",
+      "stars": 4027,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "projectcontour/contour",
+      "name": "contour",
+      "stars": 3976,
+      "domain": "traffic",
+      "subgroup": "API 网关",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "slatedb/slatedb",
+      "name": "slatedb",
+      "stars": 3947,
+      "domain": "storage",
+      "subgroup": "对象存储",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "akuity/kargo",
+      "name": "kargo",
+      "stars": 3874,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "octodns/octodns",
+      "name": "octodns",
+      "stars": 3801,
+      "domain": "data-ai",
+      "subgroup": "调度与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "leandromoreira/cdn-up-and-running",
+      "name": "cdn-up-and-running",
+      "stars": 3721,
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "zappa/Zappa",
+      "name": "Zappa",
+      "stars": 3702,
+      "domain": "traffic",
+      "subgroup": "API 网关",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "justjavac/ReplaceGoogleCDN",
+      "name": "ReplaceGoogleCDN",
+      "stars": 3695,
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "networknt/light-4j",
+      "name": "light-4j",
+      "stars": 3671,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "argoproj/argo-rollouts",
+      "name": "argo-rollouts",
+      "stars": 3670,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "kiali/kiali",
+      "name": "kiali",
+      "stars": 3655,
+      "domain": "governance",
+      "subgroup": "服务网格",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "ory/oathkeeper",
+      "name": "oathkeeper",
+      "stars": 3618,
+      "domain": "traffic",
+      "subgroup": "API 网关",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "nutsdb/nutsdb",
+      "name": "nutsdb",
+      "stars": 3590,
+      "domain": "database",
+      "subgroup": "文档与 KV",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "nextflow-io/nextflow",
+      "name": "nextflow",
+      "stars": 3562,
+      "domain": "stream",
+      "subgroup": "流处理",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "terminusdb/terminusdb",
+      "name": "terminusdb",
+      "stars": 3516,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "dorny/paths-filter",
+      "name": "paths-filter",
+      "stars": 3429,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "deepfence/SecretScanner",
+      "name": "SecretScanner",
+      "stars": 3410,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "SQLMesh/sqlmesh",
+      "name": "sqlmesh",
+      "stars": 3402,
+      "domain": "data-ai",
+      "subgroup": "数据湖仓与格式",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "nuver-labs/vps-audit",
+      "name": "vps-audit",
+      "stars": 3384,
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "PeerDB-io/peerdb",
+      "name": "peerdb",
+      "stars": 3353,
+      "domain": "stream",
+      "subgroup": "事件总线与 CDC",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "zalando/skipper",
+      "name": "skipper",
+      "stars": 3336,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "storj/storj",
+      "name": "storj",
+      "stars": 3287,
+      "domain": "storage",
+      "subgroup": "对象存储",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "versity/versitygw",
+      "name": "versitygw",
+      "stars": 3284,
+      "domain": "storage",
+      "subgroup": "对象存储",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "aspnetrun/run-aspnetcore-microservices",
+      "name": "run-aspnetcore-microservices",
+      "stars": 3282,
+      "domain": "traffic",
+      "subgroup": "API 网关",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "zilliztech/attu",
+      "name": "attu",
+      "stars": 3265,
+      "domain": "database",
+      "subgroup": "向量数据库",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "iqiyi/dpvs",
+      "name": "dpvs",
+      "stars": 3253,
+      "domain": "traffic",
+      "subgroup": "负载均衡",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "apache/hugegraph",
+      "name": "hugegraph",
+      "stars": 3243,
+      "domain": "database",
+      "subgroup": "OLTP 关系型",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "envoyproxy/gateway",
+      "name": "gateway",
+      "stars": 3238,
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "apache/devlake",
+      "name": "devlake",
+      "stars": 3231,
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "jaredwray/keyv",
+      "name": "keyv",
+      "stars": 3221,
+      "domain": "database",
+      "subgroup": "OLTP 关系型",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
+    },
+    {
+      "repo": "blockchain-etl/ethereum-etl",
+      "name": "ethereum-etl",
+      "stars": 3126,
+      "domain": "database",
+      "subgroup": "OLAP 分析型",
+      "reason": "verify 通过，但超单日上限 12，顺延后续"
     }
   ],
   "notAdmittedReason": null,
-  "catalogTotalBefore": 239,
-  "catalogTotalAfter": 251
+  "catalogTotalBefore": 251,
+  "catalogTotalAfter": 263
 }
