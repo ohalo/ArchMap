@@ -571,4 +571,15 @@ export const trafficComputeTools: Tool[] = [
     license:'需确认（未获取到）', licenseRisk:'caution', maturity:{since:2020,stars:'~10k',latest:'持续更新',activity:'活跃'},
     production:'GitHub 约 10686 stars，活跃维护，被广泛用于 DNS 与流量调度 场景',
     alternatives:['cloudflare-dns','route53'], url:'https://github.com/TechnitiumSoftware/DnsServer', github:'TechnitiumSoftware/DnsServer', lastVerified:'2026-12', health:'active' },
+
+  // ── 每日自动收录 ──────────────────────────────────────────
+  { id:'higress', name:'higress', domain:'traffic', subgroup:'API 网关',
+    tagline:'higress：API 网关领域的开源实现',
+    problems:['API 网关场景下提供开源、可自托管的实现','在不依赖闭源服务的前提下满足该类需求','Go 技术栈可参与二次开发与定制'],
+    goodWhen:'需要自建 API 网关、对数据驻留或成本有要求，且团队具备 Go 运维能力的中大型场景',
+    badWhen:'已有成熟托管服务且规模很小，或团队不具备该组件的运维能力时，不必自建',
+    specs:[['语言','Go'],['Stars','~10k'],['许可证','Apache-2.0'],['形态','开源自托管']],
+    license:'Apache-2.0', licenseRisk:'safe', maturity:{since:2022,stars:'~10k',latest:'持续更新',activity:'活跃'},
+    production:'GitHub 约 10038 stars，活跃维护，被广泛用于 API 网关 场景',
+    alternatives:['kong','apisix'], url:'https://github.com/higress-group/higress', github:'higress-group/higress', lastVerified:'2026-12', health:'active' },
 ];

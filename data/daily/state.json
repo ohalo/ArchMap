@@ -1,40 +1,8 @@
 {
-  "lastRun": "2026-12-29T01:57:04.863687+00:00",
-  "reposTotal": 447,
-  "reposFetched": 425,
+  "lastRun": "2026-12-30T01:29:21.847198+00:00",
+  "reposTotal": 487,
+  "reposFetched": 471,
   "errors": [
-    {
-      "repo": "0xerr0r/blocky",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "89luca89/distrobox",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "adonisjs/core",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "akuity/kargo",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "alibaba/arthas",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "alibaba/canal",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "alibaba/nacos",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "repo": "alibaba/sentinel",
-      "error": "<urlopen error timed out>"
-    },
     {
       "repo": "aspnetrun/run-aspnetcore-microservices",
       "error": "releases.atom 为空"
@@ -64,11 +32,19 @@
       "error": "releases.atom 为空"
     },
     {
+      "repo": "megamansec/ssh-snake",
+      "error": "releases.atom 为空"
+    },
+    {
       "repo": "openstatushq/openstatus",
       "error": "releases.atom 为空"
     },
     {
       "repo": "qbittorrent/search-plugins",
+      "error": "releases.atom 为空"
+    },
+    {
+      "repo": "safeailab/eagle",
       "error": "releases.atom 为空"
     },
     {
@@ -81,6 +57,14 @@
     },
     {
       "repo": "soruly/trace.moe",
+      "error": "releases.atom 为空"
+    },
+    {
+      "repo": "sottlmarek/devsecops",
+      "error": "releases.atom 为空"
+    },
+    {
+      "repo": "upgundecha/howtheysre",
       "error": "releases.atom 为空"
     }
   ],

@@ -773,6 +773,78 @@
       "date": "2026-12-29",
       "domain": "traffic",
       "subgroup": "DNS 与流量调度"
+    },
+    "falkordb/falkordb": {
+      "id": "falkordb",
+      "date": "2026-12-30",
+      "domain": "data-ai",
+      "subgroup": "LLM 推理与服务化"
+    },
+    "clickhouse/clickstack": {
+      "id": "clickstack",
+      "date": "2026-12-30",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "higress-group/higress": {
+      "id": "higress",
+      "date": "2026-12-30",
+      "domain": "traffic",
+      "subgroup": "API 网关"
+    },
+    "upgundecha/howtheysre": {
+      "id": "howtheysre",
+      "date": "2026-12-30",
+      "domain": "observability",
+      "subgroup": "告警与混沌工程"
+    },
+    "khuedoan/homelab": {
+      "id": "homelab",
+      "date": "2026-12-30",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "flowable/flowable-engine": {
+      "id": "flowable-engine",
+      "date": "2026-12-30",
+      "domain": "data-ai",
+      "subgroup": "调度与编排"
+    },
+    "pocoproject/poco": {
+      "id": "poco",
+      "date": "2026-12-30",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "teslamate-org/teslamate": {
+      "id": "teslamate",
+      "date": "2026-12-30",
+      "domain": "observability",
+      "subgroup": "Metrics 与可视化"
+    },
+    "bitnami/sealed-secrets": {
+      "id": "sealed-secrets",
+      "date": "2026-12-30",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "openstatushq/openstatus": {
+      "id": "openstatus",
+      "date": "2026-12-30",
+      "domain": "observability",
+      "subgroup": "告警与混沌工程"
+    },
+    "bridgecrewio/checkov": {
+      "id": "checkov",
+      "date": "2026-12-30",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "kubernetes-sigs/external-dns": {
+      "id": "external-dns",
+      "date": "2026-12-30",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
     }
   }
 }

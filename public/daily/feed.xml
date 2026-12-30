@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 09:57:04 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:29:21 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-30（67 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-30</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>jx 3.17.161 — https://github.com/jenkins-x/jx/releases/tag/v3.17.161
+viztracer VizTracer 2.0.0 Release — https://github.com/gaogaotiantian/viztracer/releases/tag/2.0.0
+parse-server 9.13.0-alpha.14 — https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.14
+Ollama v0.41.0-rc1 — https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1
+bottom Nightly (2026-12-30) — https://github.com/ClementTsang/bottom/releases/tag/nightly-e18b8554-1798590818
+ProxmoxVE 2026-12-29 — https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-29
+llama.cpp b13810 — https://github.com/ggml-org/llama.cpp/releases/tag/b13810
+llama.cpp b13809 — https://github.com/ggml-org/llama.cpp/releases/tag/b13809
+Ollama v0.41.0-rc0 — https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0
+FUXA v1.3.7 — https://github.com/frangoteam/FUXA/releases/tag/v1.3.7
+FastAPI 0.170.4 — https://github.com/fastapi/fastapi/releases/tag/0.170.4
+llama.cpp b13808 — https://github.com/ggml-org/llama.cpp/releases/tag/b13808
+llama.cpp b13807 — https://github.com/ggml-org/llama.cpp/releases/tag/b13807
+llama.cpp b13806 — https://github.com/ggml-org/llama.cpp/releases/tag/b13806
+fleet windows-sign-in-v1.0.1: Bump windows-sign-in to 1.0.1 (#63050) — https://github.com/fleetdm/fleet/releases/tag/windows-sign-in-v1.0.1
+skipper v0.30.14 — https://github.com/zalando/skipper/releases/tag/v0.30.14
+devbox 0.23.3 — https://github.com/jetify-com/devbox/releases/tag/0.23.3
+beszel v0.22.0 — https://github.com/henrygd/beszel/releases/tag/v0.22.0
+llama.cpp b13805 — https://github.com/ggml-org/llama.cpp/releases/tag/b13805
+llama.cpp b13804 — https://github.com/ggml-org/llama.cpp/releases/tag/b13804
+parse-server 9.13.0-alpha.13 — https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.13
+llama.cpp b13802 — https://github.com/ggml-org/llama.cpp/releases/tag/b13802
+FastAPI 0.170.3 — https://github.com/fastapi/fastapi/releases/tag/0.170.3
+frp v0.73.0 — https://github.com/fatedier/frp/releases/tag/v0.73.0
+llama.cpp b13801 — https://github.com/ggml-org/llama.cpp/releases/tag/b13801
+YugabyteDB 2025.2.10.0-b124 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b124
+NestJS v11.2.16 — https://github.com/nestjs/nest/releases/tag/v11.2.16
+NestJS v12.8.0 — https://github.com/nestjs/nest/releases/tag/v12.8.0
+YugabyteDB 2.33.0.0-b298: [PLAT-23879] YBA: Roll back a failed VM gflags upgrade (#40699) — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b298
+llama.cpp b13800 — https://github.com/ggml-org/llama.cpp/releases/tag/b13800
+YugabyteDB 2026.2.1.0-b63 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b63
+YugabyteDB 2026.1.4.0-b153 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b153
+YugabyteDB 2025.2.10.0-b123 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b123
+werf v3.17.1 [beta] — https://github.com/werf/werf/releases/tag/v3.17.1
+werf v3.17.2 [alpha] — https://github.com/werf/werf/releases/tag/v3.17.2
+ClickHouse v26.8.80.15-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.80.15-lts
+werf v3.16.0 [ea] — https://github.com/werf/werf/releases/tag/v3.16.0
+werf v2.87.0 [stable,rock-solid] — https://github.com/werf/werf/releases/tag/v2.87.0
+werf v3.15.0 [stable,rock-solid] — https://github.com/werf/werf/releases/tag/v3.15.0
+werf v2.88.0 [beta,ea] — https://github.com/werf/werf/releases/tag/v2.88.0
+werf v2.88.1 [alpha] — https://github.com/werf/werf/releases/tag/v2.88.1
+netdata v2.13.2 — https://github.com/netdata/netdata/releases/tag/v2.13.2
+FastAPI 0.170.2 — https://github.com/fastapi/fastapi/releases/tag/0.170.2
+ClickHouse v26.3.87.14-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.87.14-lts
+ChaosBlade v1.8.4 — https://github.com/chaosblade-io/chaosblade/releases/tag/v1.8.4
+aws-sam-cli [Stable] Nightly Release v1.176.0.dev202612290901 - 2026-12-29 — https://github.com/aws/aws-sam-cli/releases/tag/sam-cli-nightly
+ClickHouse v26.12.11.7-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.11.7-stable
+aws-sam-cli v1.176.0.dev202612290901 — https://github.com/aws/aws-sam-cli/releases/tag/v1.176.0.dev202612290901
+ClickHouse v26.11.34.11-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.34.11-stable
+serverless-express v5.2.0 — https://github.com/CodeGenieApp/serverless-express/releases/tag/v5.2.0</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-29（56 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-29</link>
@@ -805,63 +862,6 @@ YugabyteDB 2025.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/rele
 YugabyteDB 2026.1-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE
 Neo4j 2026.11.0 — https://github.com/neo4j/neo4j/releases/tag/2026.11.0
 Ollama v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182) — https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-12-10（76 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-10</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Fluent Bit Experimental browser SDK 7c5e7d609e9f796dc6fd6d152a2c714fee3b6761 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-7c5e7d609e9f796dc6fd6d152a2c714fee3b6761
-Fluent Bit Experimental browser SDK 21fcaac29063094cae0089e42ebbecbc4609ba78 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-21fcaac29063094cae0089e42ebbecbc4609ba78
-Argo CD v3.6.6 — https://github.com/argoproj/argo-cd/releases/tag/v3.6.6
-Argo CD v3.5.12 — https://github.com/argoproj/argo-cd/releases/tag/v3.5.12
-Argo CD v3.4.18 — https://github.com/argoproj/argo-cd/releases/tag/v3.4.18
-Kubernetes v1.38.0-rc.1 — https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1
-Node.js 2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95 — https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0
-sentry api@3.20.0 — https://github.com/getsentry/sentry/releases/tag/api%403.20.0
-sentry api@3.19.0 — https://github.com/getsentry/sentry/releases/tag/api%403.19.0
-Argo CD stable: chore: bump version to 3.6.6 on release-3.6 branch (#31651) — https://github.com/argoproj/argo-cd/releases/tag/stable
-Argo CD gitops-engine/v3.6.6: chore: bump version to 3.6.6 on release-3.6 branch (#31651 — https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.6
-sentry api@3.18.0 — https://github.com/getsentry/sentry/releases/tag/api%403.18.0
-llama.cpp b13132 — https://github.com/ggml-org/llama.cpp/releases/tag/b13132
-llama.cpp b13129 — https://github.com/ggml-org/llama.cpp/releases/tag/b13129
-llama.cpp b13122 — https://github.com/ggml-org/llama.cpp/releases/tag/b13122
-llama.cpp b13121 — https://github.com/ggml-org/llama.cpp/releases/tag/b13121
-sentry api@3.17.0 — https://github.com/getsentry/sentry/releases/tag/api%403.17.0
-llama.cpp b13120 — https://github.com/ggml-org/llama.cpp/releases/tag/b13120
-llama.cpp b13115 — https://github.com/ggml-org/llama.cpp/releases/tag/b13115
-llama.cpp b13111 — https://github.com/ggml-org/llama.cpp/releases/tag/b13111
-YugabyteDB 2025.2.10.0-b88 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b88
-YugabyteDB 2.33.0.0-b148 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b148
-Argo CD v3.5.11: chore: bump version to 3.5.11 on release-3.5 branch (#31630) — https://github.com/argoproj/argo-cd/releases/tag/v3.5.11
-Argo CD v3.6.5: chore: bump version to 3.6.5 on release-3.6 branch (#31631) — https://github.com/argoproj/argo-cd/releases/tag/v3.6.5
-Argo CD v3.4.17: chore: bump version to 3.4.17 on release-3.4 branch (#31629) — https://github.com/argoproj/argo-cd/releases/tag/v3.4.17
-Neovim Nvim v0.13.0 — https://github.com/neovim/neovim/releases/tag/v0.13.0
-Prometheus 3.13.7 / 2026-12-09 — https://github.com/prometheus/prometheus/releases/tag/v3.13.7
-OpenTelemetry v1.73.0/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0
-OpenTelemetry strmatch/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/strmatch%2Fv0.167.0
-OpenTelemetry service/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fv0.167.0
-OpenTelemetry service/telemetry/telemetrytest/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Ftelemetry%2Ftelemetrytest%2Fv0.167.0
-OpenTelemetry service/hostcapabilities/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fhostcapabilities%2Fv0.167.0
-OpenTelemetry scraper/xscraper/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fxscraper%2Fv0.167.0
-OpenTelemetry scraper/scrapertest/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscrapertest%2Fv0.167.0
-OpenTelemetry scraper/scraperhelper/xscraperhelper/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fxscraperhelper%2Fv0.167.0
-OpenTelemetry scraper/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fv0.167.0
-OpenTelemetry scraper/scraperhelper/v0.167.0 — https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fv0.167.0
-ClickHouse v26.9.51.8-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.51.8-stable
-Nginx release-1.30.9 — https://github.com/nginx/nginx/releases/tag/release-1.30.9
-Nginx release-1.31.11 — https://github.com/nginx/nginx/releases/tag/release-1.31.11
-MongoDB r8.0.40 — https://github.com/mongodb/mongo/releases/tag/r8.0.40
-ClickHouse v26.8.60.11-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.60.11-lts
-Fluent Bit Experimental browser SDK 15b023c2a804cec94f2d8ffa9c6e28fd4b1c4bf7 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-15b023c2a804cec94f2d8ffa9c6e28fd4b1c4bf7
-YugabyteDB 2.33.0.0-b147 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b147
-Prometheus v0.313.7 — https://github.com/prometheus/prometheus/releases/tag/v0.313.7
-Fluent Bit Experimental browser SDK e0113750005fcb5445afa511a54017d51957a632 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-e0113750005fcb5445afa511a54017d51957a632
-ClickHouse v26.11.15.10-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.15.10-stable
-YugabyteDB 2026.2.0.0-b64 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b64
-YugabyteDB 2026.2.1.0-b17 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b17
-Neovim Nvim 0.12.7 — https://github.com/neovim/neovim/releases/tag/v0.12.7</description>
       <category>架构选型</category>
     </item>
   </channel>
