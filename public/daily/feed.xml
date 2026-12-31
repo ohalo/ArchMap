@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 09:29:21 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:29:08 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2026-12-31（68 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-31</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>bottom Nightly (2026-12-31) — https://github.com/ClementTsang/bottom/releases/tag/nightly-b13defe7-1798677151
+llama.cpp b13844 — https://github.com/ggml-org/llama.cpp/releases/tag/b13844
+ProxmoxVE 2026-12-30 — https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-30
+Fluent Bit Experimental browser SDK 6fb3d7cd8b84668713d7fa8588a844bcb897acda — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-6fb3d7cd8b84668713d7fa8588a844bcb897acda
+llama.cpp b13843 — https://github.com/ggml-org/llama.cpp/releases/tag/b13843
+hosts 3.16.141 — https://github.com/StevenBlack/hosts/releases/tag/3.16.141
+oneuptime build-number-10329: Merge pull request #22335 from OneUptime/ack/build-number-ma — https://github.com/OneUptime/oneuptime/releases/tag/build-number-10329
+llama.cpp b13842 — https://github.com/ggml-org/llama.cpp/releases/tag/b13842
+llama.cpp b13841 — https://github.com/ggml-org/llama.cpp/releases/tag/b13841
+llama.cpp b13840 — https://github.com/ggml-org/llama.cpp/releases/tag/b13840
+llama.cpp b13839 — https://github.com/ggml-org/llama.cpp/releases/tag/b13839
+FastAPI 0.170.8 — https://github.com/fastapi/fastapi/releases/tag/0.170.8
+llama.cpp b13838 — https://github.com/ggml-org/llama.cpp/releases/tag/b13838
+slatedb v0.19.0 — https://github.com/slatedb/slatedb/releases/tag/v0.19.0
+llama.cpp b13837 — https://github.com/ggml-org/llama.cpp/releases/tag/b13837
+slatedb bindings/go/v0.19.0 — https://github.com/slatedb/slatedb/releases/tag/bindings%2Fgo%2Fv0.19.0
+Apache Airflow providers/2026-12-29 — https://github.com/apache/airflow/releases/tag/providers%2F2026-12-29
+FastAPI 0.170.7 — https://github.com/fastapi/fastapi/releases/tag/0.170.7
+llama.cpp b13836 — https://github.com/ggml-org/llama.cpp/releases/tag/b13836
+dns v1.1.75 — https://github.com/miekg/dns/releases/tag/v1.1.75
+CAS v8.0.6 — https://github.com/apereo/cas/releases/tag/v8.0.6
+CAS v7.3.10 — https://github.com/apereo/cas/releases/tag/v7.3.10
+gost v3.3.4-nightly.20261230 — https://github.com/go-gost/gost/releases/tag/v3.3.4-nightly.20261230
+YugabyteDB 2025.2.10.0-b127 — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b127
+YugabyteDB 2026.1.4.0-b156 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b156
+llama.cpp b13833 — https://github.com/ggml-org/llama.cpp/releases/tag/b13833
+YugabyteDB 2026.2.1.0-b65 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b65
+aws-cdk v2.280.1 — https://github.com/aws/aws-cdk/releases/tag/v2.280.1
+Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release — https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0
+YugabyteDB 2.33.0.0-b302 — https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b302
+FastAPI 0.170.6 — https://github.com/fastapi/fastapi/releases/tag/0.170.6
+ClickHouse v26.8.81.5-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.81.5-lts
+hono @hono/aws-lambda@1.0.5 — https://github.com/honojs/hono/releases/tag/%40hono%2Faws-lambda%401.0.5
+hono v5.0.7 — https://github.com/honojs/hono/releases/tag/v5.0.7
+ClickHouse v26.3.88.4-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.88.4-lts
+seaweedfs Seaweed Block v1.2.2 — https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-block%2Fv1.2.2
+jx 3.17.169 — https://github.com/jenkins-x/jx/releases/tag/v3.17.169
+FastAPI 0.170.5 — https://github.com/fastapi/fastapi/releases/tag/0.170.5
+aws-sam-cli [Stable] Nightly Release v1.176.0.dev202612300901 - 2026-12-30 — https://github.com/aws/aws-sam-cli/releases/tag/sam-cli-nightly
+ClickHouse v26.12.12.6-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.12.6-stable
+TiDB v26.3.31 — https://github.com/pingcap/tidb/releases/tag/v26.3.31
+jx 3.17.168 — https://github.com/jenkins-x/jx/releases/tag/v3.17.168
+aws-sam-cli v1.176.0.dev202612300901 — https://github.com/aws/aws-sam-cli/releases/tag/v1.176.0.dev202612300901
+ublacklist v10.1.4 — https://github.com/iorate/ublacklist/releases/tag/v10.1.4
+jx 3.17.167 — https://github.com/jenkins-x/jx/releases/tag/v3.17.167
+FalkorDB v6.4.2 — https://github.com/FalkorDB/FalkorDB/releases/tag/v6.4.2
+ClickHouse v26.11.35.6-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.35.6-stable
+frappe v15.133.1 — https://github.com/frappe/frappe/releases/tag/v15.133.1
+frappe v16.69.1 — https://github.com/frappe/frappe/releases/tag/v16.69.1
+ClickHouse v26.10.43.7-stable — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.43.7-stable</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2026-12-30（67 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-30</link>
@@ -833,35 +890,6 @@ llama.cpp b13171 — https://github.com/ggml-org/llama.cpp/releases/tag/b13171
 llama.cpp b13170 — https://github.com/ggml-org/llama.cpp/releases/tag/b13170
 Fluent Bit Experimental browser SDK 26af7778b95dcdd148e4abe7afdddc94a7a2dcd7 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-26af7778b95dcdd148e4abe7afdddc94a7a2dcd7
 Fluent Bit Experimental browser SDK 8e931c3e5b827f22d3fbe4f03a97c7e06117e95f — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-8e931c3e5b827f22d3fbe4f03a97c7e06117e95f</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-12-11（22 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-11</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-      <description>snowplow snowplow-rdb-loader/6.10.1 — https://github.com/snowplow/snowplow/releases/tag/snowplow-rdb-loader%2F6.10.1
-Docker v29.10.2 — https://github.com/moby/moby/releases/tag/docker-v29.10.2
-sentry api@3.26.0 — https://github.com/getsentry/sentry/releases/tag/api%403.26.0
-sentry api@3.25.0 — https://github.com/getsentry/sentry/releases/tag/api%403.25.0
-sentry api@3.24.0 — https://github.com/getsentry/sentry/releases/tag/api%403.24.0
-Traefik v3.8.2 — https://github.com/traefik/traefik/releases/tag/v3.8.2
-Traefik v3.7.22 — https://github.com/traefik/traefik/releases/tag/v3.7.22
-Traefik v2.11.66 — https://github.com/traefik/traefik/releases/tag/v2.11.66
-sentry api@3.23.0 — https://github.com/getsentry/sentry/releases/tag/api%403.23.0
-sentry api@3.22.0 — https://github.com/getsentry/sentry/releases/tag/api%403.22.0
-Docker client/v0.6.4 — https://github.com/moby/moby/releases/tag/client%2Fv0.6.4
-Weaviate v1.41.3 - Aggregation on references performance improvement — https://github.com/weaviate/weaviate/releases/tag/v1.41.3
-Weaviate v1.40.12 - Aggregation on references performance improvement — https://github.com/weaviate/weaviate/releases/tag/v1.40.12
-Docker api/v1.57.1 — https://github.com/moby/moby/releases/tag/api%2Fv1.57.1
-sentry icons@0.2.0 — https://github.com/getsentry/sentry/releases/tag/icons%400.2.0
-sentry api@3.21.0 — https://github.com/getsentry/sentry/releases/tag/api%403.21.0
-YugabyteDB 2026.2.0.0-b65 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b65
-YugabyteDB 2026.2.1.0-b18 — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b18
-YugabyteDB 2025.2-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2-LATEST-STABLE
-YugabyteDB 2026.1-LATEST-STABLE — https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1-LATEST-STABLE
-Neo4j 2026.11.0 — https://github.com/neo4j/neo4j/releases/tag/2026.11.0
-Ollama v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182) — https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</description>
       <category>架构选型</category>
     </item>
   </channel>

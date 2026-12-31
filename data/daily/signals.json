@@ -1,5 +1,692 @@
 [
   {
+    "date": "2026-12-31",
+    "count": 68,
+    "signals": [
+      {
+        "id": "bottom-Nightly (2026-12-31)",
+        "toolId": "bottom",
+        "toolName": "bottom",
+        "domain": "observability",
+        "version": "Nightly (2026-12-31)",
+        "published": "2026-12-31T00:32:50Z",
+        "url": "https://github.com/ClementTsang/bottom/releases/tag/nightly-b13defe7-1798677151",
+        "repo": "clementtsang/bottom"
+      },
+      {
+        "id": "llama-cpp-b13844",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13844",
+        "published": "2026-12-31T00:18:19Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13844",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "proxmoxve-2026-12-30",
+        "toolId": "proxmoxve",
+        "toolName": "ProxmoxVE",
+        "domain": "cloud",
+        "version": "2026-12-30",
+        "published": "2026-12-31T00:10:22Z",
+        "url": "https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-30",
+        "repo": "community-scripts/proxmoxve"
+      },
+      {
+        "id": "fluentbit-Experimental browser SDK 6fb3d7cd8b84668713d7fa8588a844bcb897acda",
+        "toolId": "fluentbit",
+        "toolName": "Fluent Bit",
+        "domain": "observability",
+        "version": "Experimental browser SDK 6fb3d7cd8b84668713d7fa8588a844bcb897acda",
+        "published": "2026-12-30T23:19:06Z",
+        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-6fb3d7cd8b84668713d7fa8588a844bcb897acda",
+        "repo": "fluent/fluent-bit"
+      },
+      {
+        "id": "llama-cpp-b13843",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13843",
+        "published": "2026-12-30T23:01:13Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "hosts-Release 3.16.141",
+        "toolId": "hosts",
+        "toolName": "hosts",
+        "domain": "cloud",
+        "version": "3.16.141",
+        "published": "2026-12-30T22:17:13Z",
+        "url": "https://github.com/StevenBlack/hosts/releases/tag/3.16.141",
+        "repo": "stevenblack/hosts"
+      },
+      {
+        "id": "auto-oneuptime-build-number-10329: Merge pull request #22335 from OneUptime/ack/build-number-makes-its-tag",
+        "toolId": "auto-oneuptime",
+        "toolName": "oneuptime",
+        "domain": "observability",
+        "version": "build-number-10329: Merge pull request #22335 from OneUptime/ack/build-number-ma",
+        "published": "2026-12-30T21:56:39Z",
+        "url": "https://github.com/OneUptime/oneuptime/releases/tag/build-number-10329",
+        "repo": "oneuptime/oneuptime"
+      },
+      {
+        "id": "llama-cpp-b13842",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13842",
+        "published": "2026-12-30T20:19:08Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13841",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13841",
+        "published": "2026-12-30T19:56:13Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13840",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13840",
+        "published": "2026-12-30T19:17:28Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "llama-cpp-b13839",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13839",
+        "published": "2026-12-30T18:59:30Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "fastapi-0.170.8",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.170.8",
+        "published": "2026-12-30T18:53:21Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.8",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "llama-cpp-b13838",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13838",
+        "published": "2026-12-30T18:36:35Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13838",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-slatedb-v0.19.0",
+        "toolId": "auto-slatedb",
+        "toolName": "slatedb",
+        "domain": "storage",
+        "version": "v0.19.0",
+        "published": "2026-12-30T17:53:09Z",
+        "url": "https://github.com/slatedb/slatedb/releases/tag/v0.19.0",
+        "repo": "slatedb/slatedb"
+      },
+      {
+        "id": "llama-cpp-b13837",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13837",
+        "published": "2026-12-30T17:16:42Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13837",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-slatedb-bindings/go/v0.19.0",
+        "toolId": "auto-slatedb",
+        "toolName": "slatedb",
+        "domain": "storage",
+        "version": "bindings/go/v0.19.0",
+        "published": "2026-12-30T16:39:51Z",
+        "url": "https://github.com/slatedb/slatedb/releases/tag/bindings%2Fgo%2Fv0.19.0",
+        "repo": "slatedb/slatedb"
+      },
+      {
+        "id": "airflow-providers/2026-12-29",
+        "toolId": "airflow",
+        "toolName": "Apache Airflow",
+        "domain": "data-ai",
+        "version": "providers/2026-12-29",
+        "published": "2026-12-30T16:20:52Z",
+        "url": "https://github.com/apache/airflow/releases/tag/providers%2F2026-12-29",
+        "repo": "apache/airflow"
+      },
+      {
+        "id": "fastapi-0.170.7",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.170.7",
+        "published": "2026-12-30T16:12:43Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.7",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "llama-cpp-b13836",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13836",
+        "published": "2026-12-30T16:03:00Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13836",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "auto-dns-v1.1.75",
+        "toolId": "auto-dns",
+        "toolName": "dns",
+        "domain": "traffic",
+        "version": "v1.1.75",
+        "published": "2026-12-30T15:35:56Z",
+        "url": "https://github.com/miekg/dns/releases/tag/v1.1.75",
+        "repo": "miekg/dns"
+      },
+      {
+        "id": "cas-v8.0.6",
+        "toolId": "cas",
+        "toolName": "CAS",
+        "domain": "security",
+        "version": "v8.0.6",
+        "published": "2026-12-30T15:32:59Z",
+        "url": "https://github.com/apereo/cas/releases/tag/v8.0.6",
+        "repo": "apereo/cas"
+      },
+      {
+        "id": "cas-v7.3.10",
+        "toolId": "cas",
+        "toolName": "CAS",
+        "domain": "security",
+        "version": "v7.3.10",
+        "published": "2026-12-30T15:32:41Z",
+        "url": "https://github.com/apereo/cas/releases/tag/v7.3.10",
+        "repo": "apereo/cas"
+      },
+      {
+        "id": "auto-gost-v3.3.4-nightly.20261230",
+        "toolId": "auto-gost",
+        "toolName": "gost",
+        "domain": "traffic",
+        "version": "v3.3.4-nightly.20261230",
+        "published": "2026-12-30T15:31:24Z",
+        "url": "https://github.com/go-gost/gost/releases/tag/v3.3.4-nightly.20261230",
+        "repo": "go-gost/gost"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b127",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b127",
+        "published": "2026-12-30T15:31:07Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b127",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b156",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b156",
+        "published": "2026-12-30T15:30:49Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b156",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "llama-cpp-b13833",
+        "toolId": "llama-cpp",
+        "toolName": "llama.cpp",
+        "domain": "data-ai",
+        "version": "b13833",
+        "published": "2026-12-30T15:13:12Z",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13833",
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b65",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b65",
+        "published": "2026-12-30T14:47:54Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b65",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "auto-aws-cdk-v2.280.1",
+        "toolId": "auto-aws-cdk",
+        "toolName": "aws-cdk",
+        "domain": "cloud",
+        "version": "v2.280.1",
+        "published": "2026-12-30T14:06:24Z",
+        "url": "https://github.com/aws/aws-cdk/releases/tag/v2.280.1",
+        "repo": "aws/aws-cdk"
+      },
+      {
+        "id": "nodejs-2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+        "toolId": "nodejs",
+        "toolName": "Node.js",
+        "domain": "compute",
+        "version": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+        "published": "2026-12-30T13:59:28Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+        "repo": "nodejs/node"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b302",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b302",
+        "published": "2026-12-30T13:30:57Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b302",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "fastapi-0.170.6",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.170.6",
+        "published": "2026-12-30T12:46:52Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.6",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "clickhouse-Release v26.8.81.5-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.8.81.5-lts",
+        "published": "2026-12-30T12:00:00Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.81.5-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "hono-@hono/aws-lambda@1.0.5",
+        "toolId": "hono",
+        "toolName": "hono",
+        "domain": "compute",
+        "version": "@hono/aws-lambda@1.0.5",
+        "published": "2026-12-30T11:04:22Z",
+        "url": "https://github.com/honojs/hono/releases/tag/%40hono%2Faws-lambda%401.0.5",
+        "repo": "honojs/hono"
+      },
+      {
+        "id": "hono-v5.0.7",
+        "toolId": "hono",
+        "toolName": "hono",
+        "domain": "compute",
+        "version": "v5.0.7",
+        "published": "2026-12-30T11:03:07Z",
+        "url": "https://github.com/honojs/hono/releases/tag/v5.0.7",
+        "repo": "honojs/hono"
+      },
+      {
+        "id": "clickhouse-Release v26.3.88.4-lts",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.3.88.4-lts",
+        "published": "2026-12-30T10:42:26Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.88.4-lts",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "seaweedfs-Seaweed Block v1.2.2",
+        "toolId": "seaweedfs",
+        "toolName": "seaweedfs",
+        "domain": "database",
+        "version": "Seaweed Block v1.2.2",
+        "published": "2026-12-30T10:39:38Z",
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-block%2Fv1.2.2",
+        "repo": "seaweedfs/seaweedfs"
+      },
+      {
+        "id": "auto-jx-3.17.169",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.169",
+        "published": "2026-12-30T10:38:12Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.169",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "fastapi-0.170.5",
+        "toolId": "fastapi",
+        "toolName": "FastAPI",
+        "domain": "compute",
+        "version": "0.170.5",
+        "published": "2026-12-30T10:16:13Z",
+        "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.5",
+        "repo": "fastapi/fastapi"
+      },
+      {
+        "id": "auto-aws-sam-cli-[Stable] Nightly Release v1.176.0.dev202612300901 - 2026-12-30",
+        "toolId": "auto-aws-sam-cli",
+        "toolName": "aws-sam-cli",
+        "domain": "traffic",
+        "version": "[Stable] Nightly Release v1.176.0.dev202612300901 - 2026-12-30",
+        "published": "2026-12-30T09:38:59Z",
+        "url": "https://github.com/aws/aws-sam-cli/releases/tag/sam-cli-nightly",
+        "repo": "aws/aws-sam-cli"
+      },
+      {
+        "id": "clickhouse-Release v26.12.12.6-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.12.12.6-stable",
+        "published": "2026-12-30T09:22:54Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.12.6-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "tidb-v26.3.31",
+        "toolId": "tidb",
+        "toolName": "TiDB",
+        "domain": "database",
+        "version": "v26.3.31",
+        "published": "2026-12-30T09:14:32Z",
+        "url": "https://github.com/pingcap/tidb/releases/tag/v26.3.31",
+        "repo": "pingcap/tidb"
+      },
+      {
+        "id": "auto-jx-3.17.168",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.168",
+        "published": "2026-12-30T09:07:08Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.168",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "auto-aws-sam-cli-v1.176.0.dev202612300901",
+        "toolId": "auto-aws-sam-cli",
+        "toolName": "aws-sam-cli",
+        "domain": "traffic",
+        "version": "v1.176.0.dev202612300901",
+        "published": "2026-12-30T09:01:31Z",
+        "url": "https://github.com/aws/aws-sam-cli/releases/tag/v1.176.0.dev202612300901",
+        "repo": "aws/aws-sam-cli"
+      },
+      {
+        "id": "auto-ublacklist-v10.1.4",
+        "toolId": "auto-ublacklist",
+        "toolName": "ublacklist",
+        "domain": "database",
+        "version": "v10.1.4",
+        "published": "2026-12-30T08:57:05Z",
+        "url": "https://github.com/iorate/ublacklist/releases/tag/v10.1.4",
+        "repo": "iorate/ublacklist"
+      },
+      {
+        "id": "auto-jx-3.17.167",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.167",
+        "published": "2026-12-30T08:44:23Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.167",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "falkordb-v6.4.2",
+        "toolId": "falkordb",
+        "toolName": "FalkorDB",
+        "domain": "data-ai",
+        "version": "v6.4.2",
+        "published": "2026-12-30T08:27:33Z",
+        "url": "https://github.com/FalkorDB/FalkorDB/releases/tag/v6.4.2",
+        "repo": "falkordb/falkordb"
+      },
+      {
+        "id": "clickhouse-Release v26.11.35.6-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.11.35.6-stable",
+        "published": "2026-12-30T08:27:19Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.35.6-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "frappe-v15.133.1",
+        "toolId": "frappe",
+        "toolName": "frappe",
+        "domain": "compute",
+        "version": "v15.133.1",
+        "published": "2026-12-30T08:15:11Z",
+        "url": "https://github.com/frappe/frappe/releases/tag/v15.133.1",
+        "repo": "frappe/frappe"
+      },
+      {
+        "id": "frappe-v16.69.1",
+        "toolId": "frappe",
+        "toolName": "frappe",
+        "domain": "compute",
+        "version": "v16.69.1",
+        "published": "2026-12-30T08:00:12Z",
+        "url": "https://github.com/frappe/frappe/releases/tag/v16.69.1",
+        "repo": "frappe/frappe"
+      },
+      {
+        "id": "clickhouse-Release v26.10.43.7-stable",
+        "toolId": "clickhouse",
+        "toolName": "ClickHouse",
+        "domain": "database",
+        "version": "v26.10.43.7-stable",
+        "published": "2026-12-30T07:29:49Z",
+        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.43.7-stable",
+        "repo": "clickhouse/clickhouse"
+      },
+      {
+        "id": "yugabytedb-2.33.0.0-b301: [#39823] YSQL: Enable LISTEN/NOTIFY in PgRecursiveAbortTest (#41406)",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2.33.0.0-b301: [#39823] YSQL: Enable LISTEN/NOTIFY in PgRecursiveAbortTest (#414",
+        "published": "2026-12-30T07:12:29Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2.33.0.0-b301",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.1.4.0-b155",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.1.4.0-b155",
+        "published": "2026-12-30T07:03:52Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b155",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "auto-jackett-v0.25.360",
+        "toolId": "auto-jackett",
+        "toolName": "Jackett",
+        "domain": "traffic",
+        "version": "v0.25.360",
+        "published": "2026-12-30T05:54:28Z",
+        "url": "https://github.com/Jackett/Jackett/releases/tag/v0.25.360",
+        "repo": "jackett/jackett"
+      },
+      {
+        "id": "yugabytedb-2025.2.10.0-b126",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2025.2.10.0-b126",
+        "published": "2026-12-30T05:46:13Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b126",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "yugabytedb-2026.2.1.0-b64",
+        "toolId": "yugabytedb",
+        "toolName": "YugabyteDB",
+        "domain": "database",
+        "version": "2026.2.1.0-b64",
+        "published": "2026-12-30T05:45:54Z",
+        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.1.0-b64",
+        "repo": "yugabyte/yugabyte-db"
+      },
+      {
+        "id": "auto-jx-3.17.166",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.166",
+        "published": "2026-12-30T04:14:39Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.166",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "frappe-v16.69.0",
+        "toolId": "frappe",
+        "toolName": "frappe",
+        "domain": "compute",
+        "version": "v16.69.0",
+        "published": "2026-12-30T04:11:01Z",
+        "url": "https://github.com/frappe/frappe/releases/tag/v16.69.0",
+        "repo": "frappe/frappe"
+      },
+      {
+        "id": "auto-jx-3.17.165",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.165",
+        "published": "2026-12-30T04:05:18Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.165",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "auto-fabio-v1.8.1",
+        "toolId": "auto-fabio",
+        "toolName": "fabio",
+        "domain": "traffic",
+        "version": "v1.8.1",
+        "published": "2026-12-30T03:54:04Z",
+        "url": "https://github.com/fabiolb/fabio/releases/tag/v1.8.1",
+        "repo": "fabiolb/fabio"
+      },
+      {
+        "id": "auto-jx-3.17.164",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.164",
+        "published": "2026-12-30T03:44:30Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.164",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "auto-jx-3.17.163",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.163",
+        "published": "2026-12-30T03:29:27Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.163",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "pulumi-v3.284.0",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "v3.284.0",
+        "published": "2026-12-30T03:10:54Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/v3.284.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "auto-jx-3.17.162",
+        "toolId": "auto-jx",
+        "toolName": "jx",
+        "domain": "cloud",
+        "version": "3.17.162",
+        "published": "2026-12-30T03:07:07Z",
+        "url": "https://github.com/jenkins-x/jx/releases/tag/v3.17.162",
+        "repo": "jenkins-x/jx"
+      },
+      {
+        "id": "starrocks-4.1.10",
+        "toolId": "starrocks",
+        "toolName": "StarRocks",
+        "domain": "database",
+        "version": "4.1.10",
+        "published": "2026-12-30T02:44:41Z",
+        "url": "https://github.com/StarRocks/starrocks/releases/tag/4.1.10",
+        "repo": "starrocks/starrocks"
+      },
+      {
+        "id": "frappe-v15.133.0",
+        "toolId": "frappe",
+        "toolName": "frappe",
+        "domain": "compute",
+        "version": "v15.133.0",
+        "published": "2026-12-30T02:30:48Z",
+        "url": "https://github.com/frappe/frappe/releases/tag/v15.133.0",
+        "repo": "frappe/frappe"
+      },
+      {
+        "id": "pulumi-sdk/v3.284.0: Update dependency pulumi/pulumi-dotnet to v3.122.3 (#26376)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "sdk/v3.284.0: Update dependency pulumi/pulumi-dotnet to v3.122.3 (#26376)",
+        "published": "2026-12-29T19:30:18Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.284.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "pulumi-pkg/v3.284.0: Update dependency pulumi/pulumi-dotnet to v3.122.3 (#26376)",
+        "toolId": "pulumi",
+        "toolName": "Pulumi",
+        "domain": "cloud",
+        "version": "pkg/v3.284.0: Update dependency pulumi/pulumi-dotnet to v3.122.3 (#26376)",
+        "published": "2026-12-29T19:30:18Z",
+        "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.284.0",
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "id": "auto-convoy-release-cutoff-2026-12: chore(release): prepare v26.11.1 (#2935)",
+        "toolId": "auto-convoy",
+        "toolName": "convoy",
+        "domain": "traffic",
+        "version": "release-cutoff-2026-12: chore(release): prepare v26.11.1 (#2935)",
+        "published": "2026-12-23T10:33:27Z",
+        "url": "https://github.com/frain-dev/convoy/releases/tag/release-cutoff-2026-12",
+        "repo": "frain-dev/convoy"
+      }
+    ],
+    "errors": 32
+  },
+  {
     "date": "2026-12-30",
     "count": 67,
     "signals": [
@@ -13144,193 +13831,6 @@
         "published": "2026-11-30T17:32:15Z",
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12878",
         "repo": "ggml-org/llama.cpp"
-      }
-    ],
-    "errors": 0
-  },
-  {
-    "date": "2026-11-30",
-    "count": 18,
-    "signals": [
-      {
-        "id": "yugabytedb-2026.2.0.0-b51",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.2.0.0-b51",
-        "published": "2026-11-30T15:55:29Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b51",
-        "repo": "yugabyte/yugabyte-db"
-      },
-      {
-        "id": "yugabytedb-2026.2-LATEST-STABLE",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.2-LATEST-STABLE",
-        "published": "2026-11-30T15:55:29Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2-LATEST-STABLE",
-        "repo": "yugabyte/yugabyte-db"
-      },
-      {
-        "id": "clickhouse-Release v26.3.76.2-lts",
-        "toolId": "clickhouse",
-        "toolName": "ClickHouse",
-        "domain": "database",
-        "version": "v26.3.76.2-lts",
-        "published": "2026-11-30T15:01:37Z",
-        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.76.2-lts",
-        "repo": "clickhouse/clickhouse"
-      },
-      {
-        "id": "grafana-@grafana/plugin-compat@0.13.1",
-        "toolId": "grafana",
-        "toolName": "Grafana",
-        "domain": "observability",
-        "version": "@grafana/plugin-compat@0.13.1",
-        "published": "2026-11-30T14:57:32Z",
-        "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.1",
-        "repo": "grafana/grafana"
-      },
-      {
-        "id": "weaviate-v1.40.8 - RBAC & Module related Fixes",
-        "toolId": "weaviate",
-        "toolName": "Weaviate",
-        "domain": "database",
-        "version": "v1.40.8 - RBAC & Module related Fixes",
-        "published": "2026-11-30T14:53:11Z",
-        "url": "https://github.com/weaviate/weaviate/releases/tag/v1.40.8",
-        "repo": "weaviate/weaviate"
-      },
-      {
-        "id": "clickhouse-Release v26.11.6.4-stable",
-        "toolId": "clickhouse",
-        "toolName": "ClickHouse",
-        "domain": "database",
-        "version": "v26.11.6.4-stable",
-        "published": "2026-11-30T14:09:39Z",
-        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.6.4-stable",
-        "repo": "clickhouse/clickhouse"
-      },
-      {
-        "id": "yugabytedb-2025.2.10.0-b59",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2025.2.10.0-b59",
-        "published": "2026-11-30T13:42:01Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2025.2.10.0-b59",
-        "repo": "yugabyte/yugabyte-db"
-      },
-      {
-        "id": "clickhouse-Release v26.10.18.3-stable",
-        "toolId": "clickhouse",
-        "toolName": "ClickHouse",
-        "domain": "database",
-        "version": "v26.10.18.3-stable",
-        "published": "2026-11-30T13:03:31Z",
-        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.10.18.3-stable",
-        "repo": "clickhouse/clickhouse"
-      },
-      {
-        "id": "grpc-Release v1.86.0",
-        "toolId": "grpc",
-        "toolName": "gRPC",
-        "domain": "compute",
-        "version": "v1.86.0",
-        "published": "2026-11-30T11:45:50Z",
-        "url": "https://github.com/grpc/grpc/releases/tag/v1.86.0",
-        "repo": "grpc/grpc"
-      },
-      {
-        "id": "yugabytedb-2026.1.4.0-b91",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.1.4.0-b91",
-        "published": "2026-11-30T11:42:47Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b91",
-        "repo": "yugabyte/yugabyte-db"
-      },
-      {
-        "id": "tdengine-3.4.4.2",
-        "toolId": "tdengine",
-        "toolName": "TDengine",
-        "domain": "database",
-        "version": "3.4.4.2",
-        "published": "2026-11-30T08:52:25Z",
-        "url": "https://github.com/taosdata/TDengine/releases/tag/ver-3.4.4.2",
-        "repo": "taosdata/tdengine"
-      },
-      {
-        "id": "velero-v1.18.5",
-        "toolId": "velero",
-        "toolName": "Velero",
-        "domain": "storage",
-        "version": "v1.18.5",
-        "published": "2026-11-30T06:26:55Z",
-        "url": "https://github.com/velero-io/velero/releases/tag/v1.18.5",
-        "repo": "vmware-tanzu/velero"
-      },
-      {
-        "id": "flink-release-2.2.2-rc3",
-        "toolId": "flink",
-        "toolName": "Apache Flink",
-        "domain": "stream",
-        "version": "release-2.2.2-rc3",
-        "published": "2026-11-30T05:42:06Z",
-        "url": "https://github.com/apache/flink/releases/tag/release-2.2.2-rc3",
-        "repo": "apache/flink"
-      },
-      {
-        "id": "yugabytedb-2026.2.0.0-b50",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.2.0.0-b50",
-        "published": "2026-11-30T05:11:15Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.2.0.0-b50",
-        "repo": "yugabyte/yugabyte-db"
-      },
-      {
-        "id": "milvus-milvus-3.0.7",
-        "toolId": "milvus",
-        "toolName": "Milvus",
-        "domain": "database",
-        "version": "milvus-3.0.7",
-        "published": "2026-11-30T03:56:50Z",
-        "url": "https://github.com/milvus-io/milvus/releases/tag/v3.0.7",
-        "repo": "milvus-io/milvus"
-      },
-      {
-        "id": "fluentbit-Experimental browser SDK 984519cb4e67041bdf1517bd5183cc063aa203e8",
-        "toolId": "fluentbit",
-        "toolName": "Fluent Bit",
-        "domain": "observability",
-        "version": "Experimental browser SDK 984519cb4e67041bdf1517bd5183cc063aa203e8",
-        "published": "2026-11-30T03:17:25Z",
-        "url": "https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-984519cb4e67041bdf1517bd5183cc063aa203e8",
-        "repo": "fluent/fluent-bit"
-      },
-      {
-        "id": "yugabytedb-2026.1.4.0-b90",
-        "toolId": "yugabytedb",
-        "toolName": "YugabyteDB",
-        "domain": "database",
-        "version": "2026.1.4.0-b90",
-        "published": "2026-11-30T03:13:06Z",
-        "url": "https://github.com/yugabyte/yugabyte-db/releases/tag/2026.1.4.0-b90",
-        "repo": "yugabyte/yugabyte-db"
-      },
-      {
-        "id": "clickhouse-Release v26.9.42.15-stable",
-        "toolId": "clickhouse",
-        "toolName": "ClickHouse",
-        "domain": "database",
-        "version": "v26.9.42.15-stable",
-        "published": "2026-11-29T16:36:18Z",
-        "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.42.15-stable",
-        "repo": "clickhouse/clickhouse"
       }
     ],
     "errors": 0
