@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2027-01-01T10:26:49+08:00",
+  "generatedAt": "2027-01-02T09:16:30+08:00",
   "queries": 46,
   "queryTopics": [
-    "observability",
     "stream-processing",
     "vector-database",
     "llm-inference",
@@ -47,7 +46,8 @@
     "service-discovery",
     "configuration-management",
     "web-framework",
-    "database"
+    "database",
+    "observability"
   ],
   "errors": [],
   "poolMode": "growing",
@@ -265,6 +265,7 @@
     "gyulyvgc/sniffnet",
     "habitat-sh/habitat",
     "hagezi/dns-blocklists",
+    "harisekhon/devops-bash-tools",
     "helixdb/helix-db",
     "helm/helm",
     "hemansnation/ai-engineer-headquarters",
@@ -4612,6 +4613,30 @@
       "id": "auto-reconftw",
       "firstSeen": "2026-12-26T09:07:17+08:00",
       "poolSince": "2026-12-26T09:07:17+08:00"
+    },
+    {
+      "repo": "HariSekhon/DevOps-Bash-tools",
+      "name": "DevOps-Bash-tools",
+      "domain": "cloud",
+      "description": "1200+ DevOps Bash Scripts - AWS, GCP, Kubernetes, Docker, CI/CD, APIs, SQL, PostgreSQL, MySQL, Hive, Impala, Kafka, Hadoop, Jenkins, GitHub, GitLab, BitBucket, Azure DevOps, TeamCity, Spotify, MP3, LDAP, Code/Build Linti",
+      "url": "https://github.com/HariSekhon/DevOps-Bash-tools",
+      "stars": 8461,
+      "language": "Shell",
+      "topics": [
+        "api",
+        "automation",
+        "aws",
+        "bash",
+        "ci-cd",
+        "cli",
+        "devops",
+        "devops-tools"
+      ],
+      "pushedAt": "2027-01-01T21:08:08Z",
+      "reason": "topic:ci-cd",
+      "id": "auto-devops-bash-tools",
+      "firstSeen": "2027-01-02T09:16:30+08:00",
+      "poolSince": "2027-01-02T09:16:30+08:00"
     },
     {
       "repo": "metallb/metallb",

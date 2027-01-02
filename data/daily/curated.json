@@ -989,6 +989,78 @@
       "date": "2027-01-01",
       "domain": "cloud",
       "subgroup": "容器与编排"
+    },
+    "harisekhon/devops-bash-tools": {
+      "id": "devops-bash-tools",
+      "date": "2027-01-02",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "kean/pulse": {
+      "id": "pulse",
+      "date": "2027-01-02",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "aquasecurity/tfsec": {
+      "id": "tfsec",
+      "date": "2027-01-02",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "sottlmarek/devsecops": {
+      "id": "devsecops",
+      "date": "2027-01-02",
+      "domain": "cloud",
+      "subgroup": "镜像仓库与 CI/CD"
+    },
+    "luraproject/lura": {
+      "id": "lura",
+      "date": "2027-01-02",
+      "domain": "traffic",
+      "subgroup": "API 网关"
+    },
+    "processone/ejabberd": {
+      "id": "ejabberd",
+      "date": "2027-01-02",
+      "domain": "stream",
+      "subgroup": "消息队列"
+    },
+    "grpc-ecosystem/go-grpc-middleware": {
+      "id": "go-grpc-middleware",
+      "date": "2027-01-02",
+      "domain": "observability",
+      "subgroup": "Logging"
+    },
+    "jetlinks/jetlinks-community": {
+      "id": "jetlinks-community",
+      "date": "2027-01-02",
+      "domain": "stream",
+      "subgroup": "消息队列"
+    },
+    "aws/aws-sam-cli": {
+      "id": "aws-sam-cli",
+      "date": "2027-01-02",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "iorate/ublacklist": {
+      "id": "ublacklist",
+      "date": "2027-01-02",
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘"
+    },
+    "j3ssie/osmedeus": {
+      "id": "osmedeus",
+      "date": "2027-01-02",
+      "domain": "cloud",
+      "subgroup": "容器与编排"
+    },
+    "nlog/nlog": {
+      "id": "nlog",
+      "date": "2027-01-02",
+      "domain": "observability",
+      "subgroup": "Logging"
     }
   }
 }

@@ -1,152 +1,75 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T10:39:06+08:00",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T09:30:34+08:00",
   "minimumRequired": 3,
   "admittedCount": 12,
   "meetsMinimum": true,
   "admitted": [
     {
-      "name": "graylog2-server",
-      "repo": "Graylog2/graylog2-server",
-      "url": "https://github.com/Graylog2/graylog2-server",
-      "id": "graylog2-server",
-      "domain": "observability",
-      "subgroup": "Logging",
-      "tags": [
-        "可观测性"
-      ],
-      "reason": "主题关键词命中 log management → 归入 observability / Logging",
-      "evidence": {
-        "http": 200,
-        "stars": 8201,
-        "keywordHits": [
-          "log management"
-        ]
-      }
-    },
-    {
-      "name": "gost",
-      "repo": "go-gost/gost",
-      "url": "https://github.com/go-gost/gost",
-      "id": "gost-go-gost",
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
-      "tags": [
-        "反向代理"
-      ],
-      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
-      "evidence": {
-        "http": 200,
-        "stars": 8119,
-        "keywordHits": [
-          "dns"
-        ]
-      }
-    },
-    {
-      "name": "iodine",
-      "repo": "yarrick/iodine",
-      "url": "https://github.com/yarrick/iodine",
-      "id": "iodine",
+      "name": "DevOps-Bash-tools",
+      "repo": "HariSekhon/DevOps-Bash-tools",
+      "url": "https://github.com/HariSekhon/DevOps-Bash-tools",
+      "id": "devops-bash-tools",
       "domain": "cloud",
       "subgroup": "镜像仓库与 CI/CD",
       "tags": [
         "CI/CD"
       ],
-      "reason": "主题关键词命中 git → 归入 cloud / 镜像仓库与 CI/CD",
+      "reason": "主题关键词命中 ci, cd, devops → 归入 cloud / 镜像仓库与 CI/CD",
       "evidence": {
         "http": 200,
-        "stars": 8060,
+        "stars": 8461,
         "keywordHits": [
-          "git"
+          "ci",
+          "cd",
+          "devops"
         ]
       }
     },
     {
-      "name": "oneuptime",
-      "repo": "OneUptime/oneuptime",
-      "url": "https://github.com/OneUptime/oneuptime",
-      "id": "oneuptime",
+      "name": "Pulse",
+      "repo": "kean/Pulse",
+      "url": "https://github.com/kean/Pulse",
+      "id": "pulse",
       "domain": "observability",
-      "subgroup": "Metrics 与可视化",
+      "subgroup": "Logging",
       "tags": [
-        "可观测性"
+        "日志"
       ],
-      "reason": "主题关键词命中 monitoring, observability → 归入 observability / Metrics 与可视化",
+      "reason": "主题关键词命中 logging → 归入 observability / Logging",
       "evidence": {
         "http": 200,
-        "stars": 7921,
+        "stars": 7284,
         "keywordHits": [
-          "monitoring",
-          "observability"
+          "logging"
         ]
       }
     },
     {
-      "name": "viztracer",
-      "repo": "gaogaotiantian/viztracer",
-      "url": "https://github.com/gaogaotiantian/viztracer",
-      "id": "viztracer",
-      "domain": "observability",
-      "subgroup": "Tracing 与 APM",
-      "tags": [
-        "可观测性"
-      ],
-      "reason": "主题关键词命中 trace, profiling → 归入 observability / Tracing 与 APM",
-      "evidence": {
-        "http": 200,
-        "stars": 7824,
-        "keywordHits": [
-          "trace",
-          "profiling"
-        ]
-      }
-    },
-    {
-      "name": "evcc",
-      "repo": "evcc-io/evcc",
-      "url": "https://github.com/evcc-io/evcc",
-      "id": "evcc",
-      "domain": "stream",
-      "subgroup": "消息队列",
-      "tags": [
-        "流处理"
-      ],
-      "reason": "主题关键词命中 mqtt → 归入 stream / 消息队列",
-      "evidence": {
-        "http": 200,
-        "stars": 7776,
-        "keywordHits": [
-          "mqtt"
-        ]
-      }
-    },
-    {
-      "name": "kubeedge",
-      "repo": "kubeedge/kubeedge",
-      "url": "https://github.com/kubeedge/kubeedge",
-      "id": "kubeedge",
+      "name": "tfsec",
+      "repo": "aquasecurity/tfsec",
+      "url": "https://github.com/aquasecurity/tfsec",
+      "id": "tfsec",
       "domain": "cloud",
-      "subgroup": "容器与编排",
+      "subgroup": "镜像仓库与 CI/CD",
       "tags": [
         "CI/CD"
       ],
-      "reason": "主题关键词命中 container, kubernetes, docker → 归入 cloud / 容器与编排",
+      "reason": "主题关键词命中 ci, devops → 归入 cloud / 镜像仓库与 CI/CD",
       "evidence": {
         "http": 200,
-        "stars": 7660,
+        "stars": 7055,
         "keywordHits": [
-          "container",
-          "kubernetes",
-          "docker"
+          "ci",
+          "devops"
         ]
       }
     },
     {
-      "name": "gocd",
-      "repo": "gocd/gocd",
-      "url": "https://github.com/gocd/gocd",
-      "id": "gocd",
+      "name": "DevSecOps",
+      "repo": "sottlmarek/DevSecOps",
+      "url": "https://github.com/sottlmarek/DevSecOps",
+      "id": "devsecops",
       "domain": "cloud",
       "subgroup": "镜像仓库与 CI/CD",
       "tags": [
@@ -155,7 +78,7 @@
       "reason": "主题关键词命中 ci, cd → 归入 cloud / 镜像仓库与 CI/CD",
       "evidence": {
         "http": 200,
-        "stars": 7444,
+        "stars": 6999,
         "keywordHits": [
           "ci",
           "cd"
@@ -163,67 +86,87 @@
       }
     },
     {
-      "name": "ecs",
-      "repo": "spiritLHLS/ecs",
-      "url": "https://github.com/spiritLHLS/ecs",
-      "id": "ecs",
+      "name": "lura",
+      "repo": "luraproject/lura",
+      "url": "https://github.com/luraproject/lura",
+      "id": "lura",
       "domain": "traffic",
-      "subgroup": "CDN 与边缘",
+      "subgroup": "API 网关",
       "tags": [
         "反向代理"
       ],
-      "reason": "主题关键词命中 cdn → 归入 traffic / CDN 与边缘",
+      "reason": "主题关键词命中 api gateway, gateway → 归入 traffic / API 网关",
       "evidence": {
         "http": 200,
-        "stars": 7405,
+        "stars": 6807,
         "keywordHits": [
-          "cdn"
+          "api gateway",
+          "gateway"
         ]
       }
     },
     {
-      "name": "Serial-Studio",
-      "repo": "Serial-Studio/Serial-Studio",
-      "url": "https://github.com/Serial-Studio/Serial-Studio",
-      "id": "serial-studio",
+      "name": "ejabberd",
+      "repo": "processone/ejabberd",
+      "url": "https://github.com/processone/ejabberd",
+      "id": "ejabberd",
+      "domain": "stream",
+      "subgroup": "消息队列",
+      "tags": [
+        "流处理"
+      ],
+      "reason": "主题关键词命中 mqtt → 归入 stream / 消息队列",
+      "evidence": {
+        "http": 200,
+        "stars": 6768,
+        "keywordHits": [
+          "mqtt"
+        ]
+      }
+    },
+    {
+      "name": "go-grpc-middleware",
+      "repo": "grpc-ecosystem/go-grpc-middleware",
+      "url": "https://github.com/grpc-ecosystem/go-grpc-middleware",
+      "id": "go-grpc-middleware",
       "domain": "observability",
-      "subgroup": "Metrics 与可视化",
+      "subgroup": "Logging",
       "tags": [
-        "可观测性"
+        "日志"
       ],
-      "reason": "主题关键词命中 dashboard → 归入 observability / Metrics 与可视化",
+      "reason": "主题关键词命中 logging → 归入 observability / Logging",
       "evidence": {
         "http": 200,
-        "stars": 7392,
+        "stars": 6763,
         "keywordHits": [
-          "dashboard"
+          "logging"
         ]
       }
     },
     {
-      "name": "blocky",
-      "repo": "0xERR0R/blocky",
-      "url": "https://github.com/0xERR0R/blocky",
-      "id": "blocky",
-      "domain": "traffic",
-      "subgroup": "DNS 与流量调度",
+      "name": "jetlinks-community",
+      "repo": "jetlinks/jetlinks-community",
+      "url": "https://github.com/jetlinks/jetlinks-community",
+      "id": "jetlinks-community",
+      "domain": "stream",
+      "subgroup": "消息队列",
       "tags": [
-        "反向代理"
+        "流处理"
       ],
-      "reason": "主题关键词命中 dns → 归入 traffic / DNS 与流量调度",
+      "reason": "主题关键词命中 mqtt → 归入 stream / 消息队列",
       "evidence": {
         "http": 200,
-        "stars": 7361,
+        "stars": 6738,
         "keywordHits": [
-          "dns"
+          "mqtt"
         ]
       }
     },
     {
-      "name": "fabio",
-      "repo": "fabiolb/fabio",
-      "url": "https://github.com/fabiolb/fabio",
-      "id": "fabio",
+      "name": "aws-sam-cli",
+      "repo": "aws/aws-sam-cli",
+      "url": "https://github.com/aws/aws-sam-cli",
+      "id": "aws-sam-cli",
       "domain": "cloud",
       "subgroup": "容器与编排",
       "tags": [
@@ -232,9 +175,66 @@
       "reason": "主题关键词命中 docker → 归入 cloud / 容器与编排",
       "evidence": {
         "http": 200,
-        "stars": 7344,
+        "stars": 6736,
         "keywordHits": [
           "docker"
+        ]
+      }
+    },
+    {
+      "name": "ublacklist",
+      "repo": "iorate/ublacklist",
+      "url": "https://github.com/iorate/ublacklist",
+      "id": "ublacklist",
+      "domain": "traffic",
+      "subgroup": "CDN 与边缘",
+      "tags": [
+        "反向代理"
+      ],
+      "reason": "主题关键词命中 edge → 归入 traffic / CDN 与边缘",
+      "evidence": {
+        "http": 200,
+        "stars": 6711,
+        "keywordHits": [
+          "edge"
+        ]
+      }
+    },
+    {
+      "name": "osmedeus",
+      "repo": "j3ssie/osmedeus",
+      "url": "https://github.com/j3ssie/osmedeus",
+      "id": "osmedeus",
+      "domain": "cloud",
+      "subgroup": "容器与编排",
+      "tags": [
+        "CI/CD"
+      ],
+      "reason": "主题关键词命中 orchestration → 归入 cloud / 容器与编排",
+      "evidence": {
+        "http": 200,
+        "stars": 6707,
+        "keywordHits": [
+          "orchestration"
+        ]
+      }
+    },
+    {
+      "name": "NLog",
+      "repo": "NLog/NLog",
+      "url": "https://github.com/NLog/NLog",
+      "id": "nlog",
+      "domain": "observability",
+      "subgroup": "Logging",
+      "tags": [
+        "日志"
+      ],
+      "reason": "主题关键词命中 logging → 归入 observability / Logging",
+      "evidence": {
+        "http": 200,
+        "stars": 6546,
+        "keywordHits": [
+          "logging"
         ]
       }
     }
@@ -1193,8 +1193,43 @@
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
+      "repo": "Graylog2/graylog2-server",
+      "name": "graylog2-server",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "go-gost/gost",
+      "name": "gost",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "yarrick/iodine",
+      "name": "iodine",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
       "repo": "turbot/steampipe",
       "name": "steampipe",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "OneUptime/oneuptime",
+      "name": "oneuptime",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "gaogaotiantian/viztracer",
+      "name": "viztracer",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "evcc-io/evcc",
+      "name": "evcc",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "kubeedge/kubeedge",
+      "name": "kubeedge",
       "reason": "已在目录或已收录（幂等跳过）"
     },
     {
@@ -1205,6 +1240,11 @@
       "stars": 7530
     },
     {
+      "repo": "gocd/gocd",
+      "name": "gocd",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
       "repo": "fleetdm/fleet",
       "name": "fleet",
       "reason": "verify 失败：主题关键词未命中任何已有分组",
@@ -1212,11 +1252,31 @@
       "stars": 7441
     },
     {
+      "repo": "spiritLHLS/ecs",
+      "name": "ecs",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "Serial-Studio/Serial-Studio",
+      "name": "Serial-Studio",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
+      "repo": "0xERR0R/blocky",
+      "name": "blocky",
+      "reason": "已在目录或已收录（幂等跳过）"
+    },
+    {
       "repo": "qbittorrent/search-plugins",
       "name": "search-plugins",
       "reason": "verify 失败：主题关键词未命中任何已有分组",
       "http": 200,
       "stars": 7355
+    },
+    {
+      "repo": "fabiolb/fabio",
+      "name": "fabio",
+      "reason": "已在目录或已收录（幂等跳过）"
     },
     {
       "repo": "commixproject/commix",
@@ -1393,94 +1453,6 @@
     }
   ],
   "deferred": [
-    {
-      "repo": "kean/Pulse",
-      "name": "Pulse",
-      "stars": 7284,
-      "domain": "observability",
-      "subgroup": "Logging",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "aquasecurity/tfsec",
-      "name": "tfsec",
-      "stars": 7055,
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "sottlmarek/DevSecOps",
-      "name": "DevSecOps",
-      "stars": 6999,
-      "domain": "cloud",
-      "subgroup": "镜像仓库与 CI/CD",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "luraproject/lura",
-      "name": "lura",
-      "stars": 6807,
-      "domain": "traffic",
-      "subgroup": "API 网关",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "processone/ejabberd",
-      "name": "ejabberd",
-      "stars": 6768,
-      "domain": "stream",
-      "subgroup": "消息队列",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "grpc-ecosystem/go-grpc-middleware",
-      "name": "go-grpc-middleware",
-      "stars": 6763,
-      "domain": "observability",
-      "subgroup": "Logging",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "jetlinks/jetlinks-community",
-      "name": "jetlinks-community",
-      "stars": 6738,
-      "domain": "stream",
-      "subgroup": "消息队列",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "aws/aws-sam-cli",
-      "name": "aws-sam-cli",
-      "stars": 6736,
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "iorate/ublacklist",
-      "name": "ublacklist",
-      "stars": 6711,
-      "domain": "traffic",
-      "subgroup": "CDN 与边缘",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "j3ssie/osmedeus",
-      "name": "osmedeus",
-      "stars": 6707,
-      "domain": "cloud",
-      "subgroup": "容器与编排",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
-    {
-      "repo": "NLog/NLog",
-      "name": "NLog",
-      "stars": 6546,
-      "domain": "observability",
-      "subgroup": "Logging",
-      "reason": "verify 通过，但超单日上限 12，顺延后续"
-    },
     {
       "repo": "jsdelivr/jsdelivr",
       "name": "jsdelivr",
@@ -2883,6 +2855,6 @@
     }
   ],
   "notAdmittedReason": null,
-  "catalogTotalBefore": 287,
-  "catalogTotalAfter": 299
+  "catalogTotalBefore": 299,
+  "catalogTotalAfter": 311
 }

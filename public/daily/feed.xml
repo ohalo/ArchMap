@@ -6,8 +6,65 @@
     <description>ArchMap 每日追踪已收录架构工具的版本发布，按日期归档。</description>
     <language>zh-CN</language>
     <generator>archmap/scripts/build_daily.py</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 10:35:20 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:27:00 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日信号 · 2027-01-02（64 条）</title>
+      <link>https://archmap.halo26812.eu.org/daily/#day-2027-01-02</link>
+      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0800</pubDate>
+      <description>cacheable 2027-01-01 — https://github.com/jaredwray/cacheable/releases/tag/2027-01-01
+hysteria app/v2.14.2 — https://github.com/HyNetworks/hysteria/releases/tag/app%2Fv2.14.2
+ProxmoxVE 2027-01-01 — https://github.com/community-scripts/ProxmoxVE/releases/tag/2027-01-01
+hysteria extras/v2.14.2: fix(server): notify clients when shutting down (#1760) — https://github.com/HyNetworks/hysteria/releases/tag/extras%2Fv2.14.2
+hysteria core/v2.14.2: fix(server): notify clients when shutting down (#1760) — https://github.com/HyNetworks/hysteria/releases/tag/core%2Fv2.14.2
+parse-server 9.13.0-alpha.17 — https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.17
+llama.cpp b13895 — https://github.com/ggml-org/llama.cpp/releases/tag/b13895
+llama.cpp b13894 — https://github.com/ggml-org/llama.cpp/releases/tag/b13894
+caprover v1.17.2 — https://github.com/caprover/caprover/releases/tag/v1.17.2
+nuclei v3.12.0 — https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0
+seaweedfs Seaweed Block v1.3.3 — https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-block%2Fv1.3.3
+llama.cpp b13893 — https://github.com/ggml-org/llama.cpp/releases/tag/b13893
+llama.cpp b13888 — https://github.com/ggml-org/llama.cpp/releases/tag/b13888
+zerolog v1.36.0 — https://github.com/rs/zerolog/releases/tag/v1.36.0
+Apache Airflow providers-trino/7.1.0rc1 — https://github.com/apache/airflow/releases/tag/providers-trino%2F7.1.0rc1
+Apache Airflow providers-tableau/5.7.3rc1 — https://github.com/apache/airflow/releases/tag/providers-tableau%2F5.7.3rc1
+Apache Airflow providers-snowflake/6.22.2rc1 — https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.2rc1
+Apache Airflow providers-smtp/3.2.4rc1 — https://github.com/apache/airflow/releases/tag/providers-smtp%2F3.2.4rc1
+Apache Airflow providers-sftp/7.0.1rc2 — https://github.com/apache/airflow/releases/tag/providers-sftp%2F7.0.1rc2
+Apache Airflow providers-salesforce/5.15.2rc1 — https://github.com/apache/airflow/releases/tag/providers-salesforce%2F5.15.2rc1
+Apache Airflow providers-presto/6.0.1rc1 — https://github.com/apache/airflow/releases/tag/providers-presto%2F6.0.1rc1
+Apache Airflow providers-postgres/7.1.3rc2 — https://github.com/apache/airflow/releases/tag/providers-postgres%2F7.1.3rc2
+Apache Airflow providers-oracle-oracledb/4.8.0rc1 — https://github.com/apache/airflow/releases/tag/providers-oracle-oracledb%2F4.8.0rc1
+Apache Airflow providers-oracle/4.8.0rc1 — https://github.com/apache/airflow/releases/tag/providers-oracle%2F4.8.0rc1
+llama.cpp b13887 — https://github.com/ggml-org/llama.cpp/releases/tag/b13887
+llama.cpp b13886 — https://github.com/ggml-org/llama.cpp/releases/tag/b13886
+parse-server 9.13.0-alpha.16 — https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.16
+oneuptime 19.1.0 — https://github.com/OneUptime/oneuptime/releases/tag/19.1.0
+create-pull-request Create Pull Request v8.1.6 — https://github.com/peter-evans/create-pull-request/releases/tag/v8.1.6
+create-pull-request v8: fix: log text from Git as plain text (#4616) — https://github.com/peter-evans/create-pull-request/releases/tag/v8
+gost v3.3.4-nightly.20270101 — https://github.com/go-gost/gost/releases/tag/v3.3.4-nightly.20270101
+Fluent Bit Experimental browser SDK d4d935b9580a869dfe2e928c8d8a682f6b499772 — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-d4d935b9580a869dfe2e928c8d8a682f6b499772
+AgileConfig v-2.0.1 — https://github.com/dotnetcore/AgileConfig/releases/tag/v-2.0.1
+llama.cpp b13885 — https://github.com/ggml-org/llama.cpp/releases/tag/b13885
+llama.cpp b13884 — https://github.com/ggml-org/llama.cpp/releases/tag/b13884
+llama.cpp b13883 — https://github.com/ggml-org/llama.cpp/releases/tag/b13883
+llama.cpp b13882 — https://github.com/ggml-org/llama.cpp/releases/tag/b13882
+StarRocks 4.2.2 — https://github.com/StarRocks/starrocks/releases/tag/4.2.2
+hono v5.0.8 — https://github.com/honojs/hono/releases/tag/v5.0.8
+hono @hono/cloudflare-workers@1.0.2 — https://github.com/honojs/hono/releases/tag/%40hono%2Fcloudflare-workers%401.0.2
+hono @hono/bun@1.0.4 — https://github.com/honojs/hono/releases/tag/%40hono%2Fbun%401.0.4
+oneuptime build-number-10333 — https://github.com/OneUptime/oneuptime/releases/tag/build-number-10333
+sqlmap 2.0 — https://github.com/sqlmapproject/sqlmap/releases/tag/2.0
+onedev 18.0.0 — https://github.com/theonedev/onedev/releases/tag/v18.0.0
+ClickHouse v26.8.83.3-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.83.3-lts
+Ollama v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183) — https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3
+seaweedfs seaweed-vfs/v0.2.13: seaweed-vfs: kernel/ is the source of the kernel module (#1 — https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-vfs%2Fv0.2.13
+ClickHouse v26.3.90.4-lts — https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.90.4-lts
+aws-sam-cli [Stable] Nightly Release v1.176.0.dev202701010901 - 2027-01-01 — https://github.com/aws/aws-sam-cli/releases/tag/sam-cli-nightly
+jx 3.17.171 — https://github.com/jenkins-x/jx/releases/tag/v3.17.171</description>
+      <category>架构选型</category>
+    </item>
     <item>
       <title>每日信号 · 2027-01-01（69 条）</title>
       <link>https://archmap.halo26812.eu.org/daily/#day-2027-01-01</link>
@@ -882,14 +939,6 @@ ClickHouse v26.10.29.14-stable — https://github.com/ClickHouse/ClickHouse/rele
 Fluent Bit Experimental browser SDK 36f1fefc4597cd14fe63cb6d05ec486359d28e1b — https://github.com/fluent/fluent-bit/releases/tag/wasm-browser-36f1fefc4597cd14fe63cb6d05ec486359d28e1b
 llama.cpp b13209 — https://github.com/ggml-org/llama.cpp/releases/tag/b13209
 Delta Lake Delta Lake 4.5.0 — https://github.com/delta-io/delta/releases/tag/v4.5.0</description>
-      <category>架构选型</category>
-    </item>
-    <item>
-      <title>每日信号 · 2026-12-13（0 条）</title>
-      <link>https://archmap.halo26812.eu.org/daily/#day-2026-12-13</link>
-      <guid isPermaLink="true">https://archmap.halo26812.eu.org/daily/#day-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
-      <description></description>
       <category>架构选型</category>
     </item>
   </channel>
